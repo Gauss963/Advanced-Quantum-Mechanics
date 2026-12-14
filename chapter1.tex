@@ -1,0 +1,643 @@
+% Source PDF 6
+\chapter{Classical Fields}
+\origpage{1}%
+
+\section{Particles and fields}
+
+Nonrelativistic quantum mechanics, developed in the years from 1923 to 1926, provides a unified and logically consistent picture of numerous phenomena in the atomic and molecular domain. Following P.\,A.\,M. Dirac, we might be tempted to assert: ``The underlying physical laws necessary for the mathematical theory of a large part of physics and the whole of chemistry are completely known.''
+
+There are, however, basically two reasons for believing that the description of physical phenomena based on nonrelativistic quantum mechanics is incomplete. First, since nonrelativistic quantum mechanics is formulated in such a way as to yield the nonrelativistic energy-momentum relation in the classical limit, it is incapable of accounting for the fine structure of a hydrogen-like atom. (This problem was treated earlier by A.~Sommerfeld, who used a relativistic generalization of N.~Bohr's atomic model.) In general, nonrelativistic quantum mechanics makes no prediction about the dynamical behavior of particles moving at relativistic velocities. This defect was amended by the relativistic theory of electrons developed by Dirac in 1928, which will be discussed in Chapter~3. Second, and what is more serious, nonrelativistic quantum mechanics is essentially a single-particle theory in which the probability density for finding a given particle integrated over all space is unity at all times. Thus it is not constructed to describe phenomena such as nuclear beta decay in which an electron and an antineutrino are created as the neutron becomes a proton or to describe even a simpler process in which an excited atom returns to its ground state by ``spontaneously'' emitting a single photon in the absence of any external field. Indeed, it is no accident that many of the most creative theoretical physicists in the past forty years have spent their main efforts on attempts to understand physical phenomena in which various particles are created or annihilated. The major part of this book is devoted to the progress physicists have made along these lines since the historic 1927 paper of Dirac entitled ``The Quantum Theory of the Emission and Absorption of Radiation'' opened up a new subject called the \emph{quantum theory of fields}.
+
+The concept of a field was originally introduced in classical physics to account for the interaction between two bodies separated by a finite distance. In classical physics the electric field $\vect E(\vect x, t)$, for instance, is a three-component function defined at each space-time point, and the interaction between two charged bodies, 1 and 2, is to be viewed as the interaction of body 2 with the electric field created by body 1. In the quantum theory, however, the field concept acquires a new dimen-
+% Source PDF 7
+\origpage{2}%
+sion. As originally formulated in the late 1920's and the early 1930's, the basic idea of quantum field theory is that we associate \emph{particles} with fields such as the electromagnetic field. To put it more precisely, quantum-mechanical excitations of a field appear as particles of definite mass and spin, a notion we shall illustrate in Section~2--2, where the connection between the transverse electromagnetic field and photons is discussed in detail.
+
+Even before the advent of postwar calculational techniques which enabled us to compute quantities such as the $2s$--$2p_{1/2}$ separation of the hydrogen atom to an accuracy of one part in $10^8$, there had been a number of brilliant successes of the quantum theory of fields. First, as we shall discuss in Chapter~2, the quantum theory of radiation developed by Dirac and others provides quantitative understandings of a wide class of phenomena in which real photons are emitted or absorbed. Second, the requirements imposed by quantum field theory, when combined with other general principles such as Lorentz invariance and the probabilistic interpretation of state vectors, severely restrict the class of particles that are permitted to exist in nature. In particular, we may cite the following two rules derivable from \emph{relativistic} quantum field theory:
+\begin{enumerate}[label=\alph*),leftmargin=*,nosep]
+\item For every charged particle there must exist an antiparticle with opposite charge and with the same mass and lifetime.
+\item The particles that occur in nature must obey the spin-statistics theorem (first proved by W.~Pauli in 1940) which states that half-integer spin particles (e.g., electron, proton, $\Lambda$-hyperon) must obey Fermi-Dirac statistics, whereas integer spin particles (e.g., photon, $\pi$-meson, K-meson) must obey Bose-Einstein statistics.
+\end{enumerate}
+Empirically there is no known exception to these rules. Third, the existence of a nonelectromagnetic interaction between two nucleons at short but finite distances prompts us to infer that a field is responsible for nuclear forces; this, in turn, implies the existence of massive particles associated with the field, a point first emphasized by H.~Yukawa in 1935. As is well known, the desired particles, now known as $\pi$-mesons or pions, were found experimentally twelve years after the theoretical prediction of their existence.
+
+These considerations appear to indicate that the idea of associating particles with fields and, conversely, fields with particles is not entirely wrong. There are, however, difficulties with the present form of quantum field theory which must be overcome in the future. First, as we shall show in the last section of Chapter~4, despite the striking success of postwar quantum electrodynamics in calculating various observable effects, the ``unobservable'' modifications in the mass and charge of the electron due to the emission and reabsorption of a virtual photon turn out to diverge logarithmically with the frequency of the virtual photon. Second, the idea of associating a field with each ``particle'' observed in nature becomes ridiculous and distasteful when we consider the realm of strong interactions where many different kinds of ``particles'' are known to interact with one another; we know from experiment that nearly 100 ``particles'' or ``resonances'' participate in the physics of strong interactions. This difficulty became particularly acute in 1961--1964 when a successful classification scheme of strongly interacting
+\origpage{3}%
+particles was formulated which groups together into a single ``family'' highly unstable ``particles'' (lifetimes $10^{-23}$ sec, often called strong interaction resonances) and moderately metastable particles (lifetimes $10^{-10}$ sec).\fn{In fact the one-to-one correspondence between a ``field'' and a ``particle'' appears to be lost in a more modern formulation of the field theory of strong interactions as many (if not all) of the so-called ``elementary'' particles may well be regarded as bound (or resonant) states of each other. The distinction between fundamental particles and composite states, however, is much more clear-cut in the realm of the electromagnetic interactions among electrons, muons, and photons. As an example, in Section~4--4 we shall calculate the lifetime of the ground state of positronium without introducing a field corresponding to the positronium.} Yet, despite these difficulties, it is almost certain that there are many elements in present-day quantum field theory which are likely to survive, say, one hundred years from now.
+
+Before we study quantized fields, we will study classical fields. In part this decision is motivated by the historical fact that prior to the development of quantum electrodynamics there was the classical electrodynamics of Maxwell which, among other things, successfully predicted the existence of Hertzian electromagnetic waves. This chapter is primarily concerned with the elements of \emph{classical} field theory needed for the understanding of \emph{quantized} fields. As a preliminary to the study of quantization we are particularly interested in the dynamical properties of classical fields. For this reason we will follow an approach analogous to Hamilton's formulation of Lagrangian mechanics.
+
+\section{Discrete and continuous mechanical systems}
+
+The dynamical behavior of a single particle, or more precisely, a mass point in classical mechanics, can be inferred from Lagrange's equation of motion
+\begin{equation}
+\frac{d}{dt}\left(\pd{L}{\dot q_i}\right) - \pd{L}{q_i} = 0,
+\end{equation}
+which is derivable from Hamilton's variational principle
+\begin{equation}
+\delta\int_{t_1}^{t_2} L(q_i, \dot q_i)\,dt = 0.
+\end{equation}
+The Lagrangian $L$ (assumed here not to depend explicitly on time) is given by the difference of the kinetic energy $T$ and the potential energy $V$,
+\begin{equation}
+L = T - V,
+\end{equation}
+and the variation in (1.2) is to be taken over an arbitrary path $q_i(t)$ such that $\delta q_i$ vanishes at $t_1$ and $t_2$. The Hamiltonian of the system is
+\begin{equation}
+H = \sum_i p_i\dot q_i - L,
+\end{equation}
+where the momentum $p_i$, canonical conjugate to $q_i$, is given by
+\begin{equation}
+p_i = \pd{L}{\dot q_i}.
+\end{equation}
+% Source PDF 8
+\origpage{4}%
+These considerations can be generalized to a system with many particles. As a concrete example, let us consider a collection of $N$ particles connected with identical springs of force constant $k$ and aligned in one dimension, as shown in Fig.~\ref{fig:1-1}.\fn{This problem is treated in greater detail in Goldstein (1951), Chapter~11.} By calling $\eta_i$ the displacement of the $i$th particle from its equilibrium position we write the Lagrangian $L$ as follows:
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-1}
+  \caption{Particles connected with identical springs.}\label{fig:1-1}
+\end{figure}
+\begin{equation}
+\begin{split}
+L &= \tfrac12\sum_i^N\left[m\dot\eta_i^2 - k(\eta_{i+1}-\eta_i)^2\right]\\
+&= \sum_i^N a\,\frac12\left[\frac{m}{a}\dot\eta_i^2 - ka\left(\frac{\eta_{i+1}-\eta_i}{a}\right)^2\right]\\
+&= \sum_i^N a\Lag_i,
+\end{split}
+\end{equation}
+where $a$ is the separation distance between the equilibrium positions of two neighboring particles and $\Lag_i$ is the linear Lagrangian density, i.e. the Lagrangian density per unit length.
+
+We can pass from the above discrete mechanical system to a continuous mechanical system as the number of degrees of freedom becomes infinite in such a way that the separation distance becomes infinitesimal:
+\begin{equation}
+\begin{gathered}
+a\to dx,\qquad \frac{m}{a}\to\mu = \text{linear mass density},\\
+\frac{\eta_{i+1}-\eta_i}{a}\to\pd{\eta}{x},\qquad ka\to Y = \text{Young's modulus}.
+\end{gathered}
+\end{equation}
+We now have
+\begin{equation}
+L = \int\Lag\,dx,
+\end{equation}
+where
+\begin{equation}
+\Lag = \tfrac12\left[\mu\dot\eta^2 - Y\left(\pd{\eta}{x}\right)^2\right].
+\end{equation}
+We note that $\eta$ itself has become a function of the continuous parameters $x$ and $t$. Yet in the Lagrangian formalism $\eta$ should be treated like a generalized ``coordinate'' just as $q_i$ in $L$ of Eq.~(1.2).
+
+In formulating the variational principle in the continuous case we consider
+\begin{equation}
+\delta\int_{t_1}^{t_2} L\,dt = \delta\int_{t_1}^{t_2} dt\int dx\,\Lag\left(\eta,\dot\eta,\pd{\eta}{x}\right).
+\end{equation}
+The variation on $\eta$ is assumed to vanish at $t_1$ and $t_2$ and also at the extremities of the space integration. (In field theory this latter requirement is not stated explicitly since we are usually considering a field which goes to zero sufficiently rapidly at infinity.) Otherwise the nature of the variation is completely arbitrary. The variational integral becomes
+\begin{equation}
+\begin{split}
+\delta\int L\,dt &= \int dt\int dx\left\{\pd{\Lag}{\eta}\delta\eta + \frac{\partial\Lag}{\partial(\partial\eta/\partial x)}\delta\left(\pd{\eta}{x}\right) + \frac{\partial\Lag}{\partial(\partial\eta/\partial t)}\delta\left(\pd{\eta}{t}\right)\right\}\\
+&= \int dt\int dx\left\{\pd{\Lag}{\eta}\delta\eta - \pd{}{x}\left(\frac{\partial\Lag}{\partial(\partial\eta/\partial x)}\right)\delta\eta - \pd{}{t}\frac{\partial\Lag}{\partial(\partial\eta/\partial t)}\delta\eta\right\},
+\end{split}
+\end{equation}
+\origpage{5}%
+where the integrations by parts of the last two terms can be justified since $\delta\eta$ vanishes at the end points of the space and time intervals. If (1.11) is to vanish for any arbitrary variation satisfying the above requirements, we must have
+\begin{equation}
+\pd{}{x}\frac{\partial\Lag}{\partial(\partial\eta/\partial x)} + \pd{}{t}\frac{\partial\Lag}{\partial(\partial\eta/\partial t)} - \pd{\Lag}{\eta} = 0.
+\end{equation}
+This is called the Euler-Lagrange equation.\fn{In the literature this equation is sometimes written in the form
+\[
+\pd{}{t}\frac{\partial\Lag}{\partial(\partial\eta/\partial t)} - \frac{\delta\Lag}{\delta\eta} = 0,
+\]
+where $\delta\Lag/\delta\eta$ is called the functional derivative of $\Lag$ with respect to $\eta$. This version is not recommended since (a) it obscures the dependence of $\Lag$ on the space coordinate, and (b) it singles out time, which is against the spirit of the covariant approach (to be discussed in the next section).} In our particular example (1.9), Eq.~(1.12) becomes
+\begin{equation}
+Y\pdd{\eta}{x} - \mu\pdd{\eta}{t} = 0.
+\end{equation}
+This is to be identified with the wave equation for the one-dimensional propagation of a disturbance with velocity $\sqrt{Y/\mu}$. We can define the Hamiltonian density $\Ham$ in analogy with (1.5) as
+\begin{equation}
+\begin{split}
+\Ham &= \dot\eta\pd{\Lag}{\dot\eta} - \Lag\\
+&= \tfrac12\mu\dot\eta^2 + \tfrac12 Y\left(\pd{\eta}{x}\right)^2;
+\end{split}
+\end{equation}
+$\partial\Lag/\partial\dot\eta$ is called the canonical momentum conjugate to $\eta$, and is often denoted by $\pi$. The two terms in (1.14) can be identified respectively with the kinetic and potential energy densities.
+
+\section{Classical scalar fields}
+
+\runin{Covariant notation.} The arguments of the preceding section can readily be generalized to three space dimensions. Consider a field which is assumed to be a real function defined at each space-time point, $\vect x$, $t$; $\Lag$ now depends on $\phi$, $\partial\phi/\partial x_k$ ($k = 1, 2, 3$), and $\partial\phi/\partial t$. The Euler-Lagrange equation reads
+\begin{equation}
+\sum_{k=1}^3\pd{}{x_k}\frac{\partial\Lag}{\partial(\partial\phi/\partial x_k)} + \pd{}{t}\frac{\partial\Lag}{\partial(\partial\phi/\partial t)} - \pd{\Lag}{\phi} = 0.
+\end{equation}
+
+We wish to write (1.15) in a relativistically covariant form, but first let us recall some properties of Lorentz transformations. We introduce a four-vector notation in which the four-vector $b_\mu$ with $\mu = 1, 2, 3, 4$ stands for
+\begin{equation}
+b_\mu = (b_1, b_2, b_3, b_4) = (\vect b, ib_0),
+\end{equation}
+where $b_1$, $b_2$, and $b_3$ are real, and $b_4 = ib_0$ is purely imaginary. In general, the Greek indices $\mu$, $\nu$, $\lambda$, etc., run from 1 to 4, whereas the italic indices $i$, $j$, $k$, etc.,
+% Source PDF 9
+\origpage{6}%
+run from 1 to 3. The coordinate vector $x_\mu$ is given by
+\begin{equation}
+\begin{split}
+x_\mu &= (x_1, x_2, x_3, x_4)\\
+&= (\vect x, ict).
+\end{split}
+\end{equation}
+The symbols $x$, $y$, and $z$ may also be used in place of $x_1$, $x_2$, and $x_3$. Under a Lorentz transformation, we have
+\begin{equation}
+x'_\mu = a_{\mu\nu}x_\nu,
+\end{equation}
+where the $a_{\mu\nu}$ satisfy
+\begin{equation}
+a_{\mu\nu}a_{\mu\lambda} = \delta_{\nu\lambda},\qquad (a^{-1})_{\mu\nu} = a_{\nu\mu}.
+\end{equation}
+Hence
+\begin{equation}
+x_\mu = (a^{-1})_{\mu\nu}x'_\nu = a_{\nu\mu}x'_\nu
+\end{equation}
+when $x'$ and $x$ are related by (1.18). The matrix elements $a_{ij}$, $a_{44}$ are purely real, whereas $a_{j4}$ and $a_{4j}$ are purely imaginary. A \emph{four-vector}, by definition, transforms in the same way as $x_\mu$ under Lorentz transformations. Because of (1.20) we have
+\begin{equation}
+\pd{}{x'_\mu} = \pd{x_\nu}{x'_\mu}\pd{}{x_\nu} = a_{\mu\nu}\pd{}{x_\nu};
+\end{equation}
+so the four-gradient $\partial/\partial x_\mu$ is a four-vector. The scalar product $b\cdot c$ is defined by
+\begin{equation}
+\begin{split}
+b\cdot c = b_\mu c_\mu &= \sum_{j=1}^3 b_jc_j + b_4c_4\\
+&= \vect b\cdot\vect c - b_0c_0.
+\end{split}
+\end{equation}
+It is unchanged under Lorentz transformations, since
+\begin{equation}
+\begin{split}
+b'\cdot c' &= a_{\mu\nu}b_\nu a_{\mu\lambda}c_\lambda = \delta_{\nu\lambda}b_\nu c_\lambda\\
+&= b\cdot c.
+\end{split}
+\end{equation}
+A tensor of second rank, $t_{\mu\nu}$, transforms as
+\begin{equation}
+t'_{\mu\nu} = a_{\mu\lambda}a_{\nu\sigma}t_{\lambda\sigma}.
+\end{equation}
+Generalizations to tensors of higher rank are straightforward. Note that we make no distinction between a covariant and a contravariant vector, nor do we define the metric tensor $g_{\mu\nu}$. These complications are absolutely unnecessary in the \emph{special} theory of relativity. (It is regrettable that many textbook writers do not emphasize this elementary point.)
+
+Equation (1.15) can now be written as
+\begin{equation}
+\pd{}{x_\mu}\left[\frac{\partial\Lag}{\partial(\partial\phi/\partial x_\mu)}\right] - \pd{\Lag}{\phi} = 0.
+\end{equation}
+It is seen that the field equation derivable from the Lagrangian density $\Lag$ is covariant (i.e., the equation ``looks the same'' in all Lorentz frames) if the Lagrangian density $\Lag$ is chosen to be a relativistically scalar density. This is an important point because the relativistic invariance of $\Lag$ is so restrictive that it can be used as a guiding principle for ``deriving'' a covariant wave equation.
+
+\runin{Neutral scalar field.} As an illustration let $\phi(x)$ be a scalar field which, by definition, transforms like
+\begin{equation}
+\phi'(x') = \phi(x),
+\end{equation}
+\origpage{7}%
+under a Lorentz transformation, where $\phi'$ is the functional form of the field in the primed system. Now the dependence of $\Lag$ on space-time coordinates is only through the field and its first derivatives, and $x_\mu$ cannot appear explicitly in $\Lag$. This means that $\partial\phi/\partial x_\mu$ is the only four-vector at our disposal; when it appears in $\Lag$ it must be contracted with itself. Moreover, if we are interested in obtaining a linear wave equation, $\Lag$ must be a quadratic function of $\phi$ and $\partial\phi/\partial x_\mu$. A possible candidate for $\Lag$ consistent with the above requirements is
+\begin{equation}
+\Lag = -\frac12\left(\pd{\phi}{x_\mu}\pd{\phi}{x_\mu} + \mu^2\phi^2\right).
+\end{equation}
+From the Euler-Lagrange equation (1.25) we obtain
+\begin{equation}
+-\frac12\pd{}{x_\mu}\left(2\pd{\phi}{x_\mu}\right) + \mu^2\phi = 0,
+\end{equation}
+or
+\begin{equation}
+\Box\phi - \mu^2\phi = 0,
+\end{equation}
+where
+\begin{equation}
+\Box = \nabla^2 - \frac{1}{c^2}\frac{\partial^2}{\partial t^2}.
+\end{equation}
+The wave equation (1.29) is called the Klein-Gordon equation. It was considered in the middle 1920's by E.~Schr\"odinger, as well as by O.~Klein and W.~Gordon, as a candidate for the \emph{relativistic} analog of the \emph{nonrelativistic} Schr\"odinger wave equation for a free particle. The similarity of (1.29) to the relativistic energy momentum relation for a free particle of mass $m$,
+\begin{equation}
+E^2 - |\vect p|^2c^2 = m^2c^4,
+\end{equation}
+becomes apparent as we consider heuristic substitutions:
+\begin{equation}
+E\to i\hbar\pd{}{t},\qquad p_k\to -i\hbar\pd{}{x_k}.
+\end{equation}
+The parameter $\mu$ in (1.29) has the dimension of inverse length, and, using (1.32), we may make the identification
+\begin{equation}
+\mu = mc/\hbar.
+\end{equation}
+Numerically $1/\mu$ is $1.41\times10^{-13}$ cm for a particle of mass 140 MeV$/c^2$ (corresponding to the mass of the charged pion).
+
+\runin{Yukawa potential.} So far we have been concerned with a field in the absence of any source. Such a field is often called a \emph{free field}. The interaction of $\phi$ with a source can easily be incorporated into the Lagrangian formalism by adding
+\begin{equation}
+\Lag_{\text{int}} = -\phi\rho,
+\end{equation}
+to (1.27), where $\rho$ is the source density, which is, in general, a function of space-time coordinates. The field equation now becomes
+\begin{equation}
+\Box\phi - \mu^2\phi = \rho.
+\end{equation}
+% Source PDF 10
+\origpage{8}%
+Let us consider a static (i.e., time-independent) solution to (1.35) where the source is assumed to be a point source at the origin, independent of time. We have
+\begin{equation}
+(\nabla^2 - \mu^2)\phi = G\delta^{(3)}(\vect x),
+\end{equation}
+where $G$, the numerical constant that characterizes the strength of the coupling of the field to the source, is analogous to the constant $e$ in electrodynamics. Although the solution to (1.36) can be guessed immediately, for pedagogical reasons we solve this equation using the Fourier transform method. First, we define $\tilde\phi(\vect k)$ as follows:
+\begin{equation}
+\begin{split}
+\phi(\vect x) &= \frac{1}{(2\pi)^{3/2}}\int d^3k\,e^{i\vect k\cdot\vect x}\tilde\phi(\vect k),\\
+\tilde\phi(\vect k) &= \frac{1}{(2\pi)^{3/2}}\int d^3x\,e^{-i\vect k\cdot\vect x}\phi(\vect x),
+\end{split}
+\end{equation}
+where $d^3k$ and $d^3x$, respectively, stand for volume elements in the three-dimensional $k$-space and the coordinate space. If we multiply both sides of (1.36) by $e^{-i\vect k\cdot\vect x}/(2\pi)^{3/2}$ and integrate with $d^3x$, we obtain, after integrating by parts twice (assuming that $\phi$ and $\nabla\phi$ go to zero sufficiently rapidly at infinity),
+\begin{equation}
+(-|\vect k|^2 - \mu^2)\tilde\phi(\vect k) = \frac{G}{(2\pi)^{3/2}}.
+\end{equation}
+Thus the differential equation (1.36) has been converted into an algebraic equation which can easily be solved:
+\begin{gather}
+\tilde\phi(\vect k) = -\frac{G}{(2\pi)^{3/2}}\frac{1}{|\vect k|^2+\mu^2};\\
+\begin{split}
+\phi(\vect x) &= -\frac{G}{(2\pi)^3}\int d^3k\,\frac{e^{i\vect k\cdot\vect x}}{|\vect k|^2+\mu^2}\\
+&= -\frac{G}{(2\pi)^3}2\pi\int_0^\infty|\vect k|^2d|\vect k|\int_{-1}^1 d(\cos\theta_k)\,\frac{e^{i|\vect k|r\cos\theta_k}}{|\vect k|^2+\mu^2},
+\end{split}
+\end{gather}
+where $r = |\vect x|$ and $\theta_k = \angle(\vect k, \vect x)$. The integration can be performed to give
+\begin{equation}
+\phi(\vect x) = -\frac{G}{4\pi}\frac{e^{-\mu r}}{r}.
+\end{equation}
+
+Yukawa proposed that a nucleon is the source of a force field, called the \emph{meson field}, in the same way as an electrically charged object is the source of an electrostatic field. Suppose that the static meson field around a nucleon located at the origin satisfies (1.36). The strength of the meson field at point $\vect x_2$ due to the presence of a nucleon at point $\vect x_1$ is given by
+\begin{equation}
+\phi(\vect x_2) = -\frac{G}{4\pi}\frac{e^{-\mu|\vect x_2-\vect x_1|}}{|\vect x_2-\vect x_1|}.
+\end{equation}
+Since the interaction Lagrangian density (1.34) does not involve the time derivative of $\phi$, the interaction Hamiltonian density (cf. Eq.~1.14), is given by $\Ham_{\text{int}} = -\Lag_{\text{int}}$. Hence the total interaction Hamiltonian is
+\begin{equation}
+H_{\text{int}} = \int\Ham_{\text{int}}\,d^3x = \int\phi\rho\,d^3x.
+\end{equation}
+\origpage{9}%
+The interaction energy between two nucleons, one located at point $\vect x_2$, the other at point $\vect x_1$, is
+\begin{equation}
+H^{(1,2)}_{\text{int}} = -\frac{G^2}{4\pi}\frac{e^{-\mu|\vect x_2-\vect x_1|}}{|\vect x_2-\vect x_1|}.
+\end{equation}
+Unlike the Coulomb case, this interaction is attractive\fn{The reason for the Coulomb repulsion and the Yukawa attraction will be treated in Section~4--6. The difference stems from the fact that the Coulomb field transforms like the fourth component of a vector, whereas our $\phi$ field is a scalar field.} and short-ranged; it goes to zero very rapidly for
+\begin{equation}
+|\vect x_2 - \vect x_1| \gg 1/\mu.
+\end{equation}
+
+We have seen that by postulating the existence of a field obeying (1.36), we can qualitatively understand the short-ranged force between two nucleons. The mass of a quantum associated with the field was originally estimated by Yukawa to be about 200 times the electron mass. This estimate is not too far from the mass of the \emph{observed} pion (about 270 times the electron mass) discovered by C.\,F. Powell and his coworkers in 1947. To represent the interaction of the pion field with the nucleon in a more realistic way, we must make a few more modifications. First, we must take into account the spin of the nucleon and the intrinsic odd parity of the pion, both of which will be discussed in Sections 3--10 and 3--11. Second, we must note that the pions observed in nature have three charge states ($\pi^+$, $\pi^0$, $\pi^-$). These considerations naturally lead us to a discussion of a complex field.
+
+\runin{Complex scalar field.} Suppose we consider two real fields of identical masses. We can always construct complex fields $\phi$ and $\phi^*$ by\fn{Throughout this book the superscript ${}^*$ stands for \emph{complex conjugation}. The superscript ${}^\dagger$ will be used for \emph{Hermitian conjugation}.}
+\begin{gather}
+\phi = \frac{\phi_1 + i\phi_2}{\sqrt2},\qquad \phi^* = \frac{\phi_1 - i\phi_2}{\sqrt2};\\
+\phi_1 = \frac{\phi+\phi^*}{\sqrt2},\qquad \phi_2 = \frac{\phi-\phi^*}{i\sqrt2}.
+\end{gather}
+The free-field Lagrangian density can be written either in terms of the real fields $\phi_1$ and $\phi_2$ or in terms of the complex fields $\phi$ and $\phi^*$:
+\begin{equation}
+\begin{split}
+\Lag &= -\frac12\left(\pd{\phi_1}{x_\mu}\pd{\phi_1}{x_\mu} + \mu^2\phi_1^2\right) - \frac12\left(\pd{\phi_2}{x_\mu}\pd{\phi_2}{x_\mu} + \mu^2\phi_2^2\right)\\
+&= -\left(\pd{\phi^*}{x_\mu}\pd{\phi}{x_\mu} + \mu^2\phi^*\phi\right).
+\end{split}
+\end{equation}
+The field equations for $\phi$ and $\phi^*$ can be obtained from the variational principle by treating $\phi$ and $\phi^*$ as two independent fields:
+\begin{equation}
+\begin{gathered}
+\pd{}{x_\mu}\frac{\partial\Lag}{\partial(\partial\phi/\partial x_\mu)} - \pd{\Lag}{\phi} = 0 \Rightarrow \Box\phi^* - \mu^2\phi^* = 0,\\
+\pd{}{x_\mu}\frac{\partial\Lag}{\partial(\partial\phi^*/\partial x_\mu)} - \pd{\Lag}{\phi^*} = 0 \Rightarrow \Box\phi - \mu^2\phi = 0.
+\end{gathered}
+\end{equation}
+% Source PDF 11
+\origpage{10}%
+What is the physical interpretation of a complex field? It is not difficult to show that if $\phi$ is a solution to the Klein-Gordon equation in the presence of $A_\mu$ with charge $e$, then $\phi^*$ is a solution to the Klein-Gordon equation in the presence of the same $A_\mu$ but with charge $-e$. This demonstration is left as an exercise (Problem 1--3).
+
+To see further the connection between the complexity of a scalar field and an internal attribute such as electric charge associated with it, we consider the following unitary (actually orthogonal) transformation on $\phi_1$ and $\phi_2$:
+\begin{equation}
+\phi'_1 = \phi_1\cos\lambda - \phi_2\sin\lambda,\qquad \phi'_2 = \phi_1\sin\lambda + \phi_2\cos\lambda,
+\end{equation}
+where $\lambda$ is a real constant independent of space-time points. Since the masses associated with $\phi_1$ and $\phi_2$ are assumed to be strictly the same in (1.48), the free-field Lagrangian (1.48) is clearly invariant under (1.50). In terms of $\phi$ and $\phi^*$, the transformation (1.50) amounts to
+\begin{equation}
+\phi' = e^{i\lambda}\phi,\qquad \phi^{*\prime} = e^{-i\lambda}\phi^*.
+\end{equation}
+Let us consider (1.51) with $\lambda$ taken to be infinitesimally small. We then have
+\begin{equation}
+\delta\phi = i\lambda\phi,\qquad \delta\phi^* = -i\lambda\phi^*,
+\end{equation}
+for the changes in $\phi$ and $\phi^*$. Meanwhile, the variation in $\Lag$ induced by (1.52) is
+\begin{equation}
+\begin{split}
+\delta\Lag &= \left[\pd{\Lag}{\phi}\delta\phi + \frac{\partial\Lag}{\partial(\partial\phi/\partial x_\mu)}\delta\left(\pd{\phi}{x_\mu}\right)\right] + \left[\pd{\Lag}{\phi^*}\delta\phi^* + \frac{\partial\Lag}{\partial(\partial\phi^*/\partial x_\mu)}\delta\left(\pd{\phi^*}{x_\mu}\right)\right]\\
+&= \left[\pd{\Lag}{\phi} - \pd{}{x_\mu}\left(\frac{\partial\Lag}{\partial(\partial\phi/\partial x_\mu)}\right)\right]\delta\phi + \left[\pd{\Lag}{\phi^*} - \pd{}{x_\mu}\left(\frac{\partial\Lag}{\partial(\partial\phi^*/\partial x_\mu)}\right)\right]\delta\phi^*\\
+&\quad + \pd{}{x_\mu}\left[\frac{\partial\Lag}{\partial(\partial\phi/\partial x_\mu)}\delta\phi + \frac{\partial\Lag}{\partial(\partial\phi^*/\partial x_\mu)}\delta\phi^*\right]\\
+&= -i\lambda\pd{}{x_\mu}\left(\pd{\phi^*}{x_\mu}\phi - \phi^*\pd{\phi}{x_\mu}\right),
+\end{split}
+\end{equation}
+where we have used the Euler-Lagrange equation. Since the Lagrangian density is known to be unchanged from our earlier argument, $\delta\Lag$ must be zero. Thus we have the important result
+\begin{equation}
+\pd{s_\mu}{x_\mu} = 0,
+\end{equation}
+where
+\begin{equation}
+s_\mu = i\left(\pd{\phi^*}{x_\mu}\phi - \phi^*\pd{\phi}{x_\mu}\right).
+\end{equation}
+This means that there exists a conserved four-vector current [i.e., a four-vector density that satisfies the continuity equation (1.54)] associated with a complex field $\phi$.
+
+Under the substitution $\phi\rightleftarrows\phi^*$, $s_\mu$ changes its sign. This suggests that $s_\mu$ is to be interpreted as the charge-current density up to a constant, and that if $\phi$ is a field corresponding to a particle with charge $e$, then $\phi^*$ is a field corresponding to a particle with charge $-e$, in agreement with the interpretation suggested in Problem 1--3. It is a remarkable feature of relativistic field theory that it can readily
+\origpage{11}%
+accommodate a pair of particles with the \emph{same} mass but \emph{opposite} charges. In the formalism, however, there is nothing that compels us to relate $s_\mu$ to the charge-current density that appears in electrodynamics. In fact, our formalism can accommodate any conserved internal attribute associated with a complex field.
+
+Let us get back to pions. In order to describe the three charge states observed in nature, we ignore the mass difference between the $\pi^\pm$ and the $\pi^0$ (about 5 MeV out of 140 MeV) and start with
+\begin{equation}
+\Lag = -\frac12\left[\sum_{\alpha=1}^3\left(\pd{\phi_\alpha}{x_\mu}\right)\left(\pd{\phi_\alpha}{x_\mu}\right) + \mu^2\phi_\alpha\phi_\alpha\right],
+\end{equation}
+where the orthogonal linear combinations of $\phi_1$ and $\phi_2$ given by (1.46) correspond to the charged pions, and $\phi_3$ corresponds to the neutral pion. This suggests that we may consider a class of unitary transformations wider than (1.50) in which not only $\phi_1$ and $\phi_2$ but also all three $\phi_\alpha$ are mixed with one another. This is essentially the starting point of isospin formalism, a subject which we shall not discuss in this book.
+
+To sum up, the strict mass degeneracy of $\phi_1$ and $\phi_2$ implies the invariance of $\Lag$ under (1.50) and (1.51) which in turn gives the conservation law of electric charge, or some similar internal attribute, associated with the complex fields $\phi$ and $\phi^*$. The connection between invariance under a certain transformation and an associated conservation law is well known in both classical and quantum mechanics, e.g., the connection between rotational invariance (isotropy of space) and angular momentum conservation. But here we see that the conservation law of a nongeometrical attribute such as electric charge can also be formulated in terms of invariance under a transformation (1.51) which is called, after W.~Pauli, the \emph{gauge transformation of the first kind}.
+
+Perhaps the real significance of what we have accomplished can be appreciated only by considering an example in which the conservation of an internal attribute is approximate. In field theory neutral K mesons created in high-energy collisions must be described by complex fields even though they are electrically neutral. This is because $\mathrm{K}^0$ and its antiparticle $\bar{\mathrm{K}}^0$ carry internal attributes called hypercharge, denoted by $Y$; $Y = +1$ for $\mathrm{K}^0$ with which we may associate a complex field $\phi$, and $Y = -1$ for $\bar{\mathrm{K}}^0$ with which we may associate $\phi^*$. Hypercharge conservation\fn{For an elementary discussion of hypercharge conservation see, for example, Segr\`e (1964), Chapter~15. For a more complete discussion consult Nishijima (1964), Chapter~6, and Sakurai (1964), Chapter~10.} (which is equivalent to the conservation of strangeness, introduced by M.~Gell-Mann and K.~Nishijima in 1953) is a very useful conservation law, but it is broken by a class of interactions about $10^{12}$ times weaker than the kind of interactions responsible for the production of $\mathrm{K}^0$ and $\bar{\mathrm{K}}^0$ with definite hypercharges. As a result, the particle states known as $\mathrm{K}_1$ and $\mathrm{K}_2$ which essentially correspond to our $\phi_1$ and $\phi_2$ turn out to have a very small but measurable mass difference ($\sim10^{-11}$ MeV$/c^2$). Thanks to the nonconservation of hypercharge we have a realistic example that illustrates the connection between the nonconservation of an internal attribute and a removal of the mass degeneracy.
+% Source PDF 12
+\origpage{12}%
+\section{Classical Maxwell fields}
+
+\runin{Basic equations.} We shall now discuss electromagnetic fields within the framework of classical electrodynamics. In this chapter and the next we shall use Heaviside-Lorentz (rationalized) units in which the Maxwell equations read:
+\begin{gather}
+\begin{gathered}
+\nabla\cdot\vect E = \rho,\\
+\nabla\times\vect B - \frac1c\pd{\vect E}{t} = \frac{\vect j}{c};
+\end{gathered}\\
+\begin{gathered}
+\nabla\cdot\vect B = 0,\\
+\nabla\times\vect E + \frac1c\pd{\vect B}{t} = 0.
+\end{gathered}
+\end{gather}
+According to our units the fine-structure constant is given by
+\begin{equation}
+\frac{e^2}{4\pi\hbar c}\approx\frac{1}{137.04},
+\end{equation}
+which is equal to $e^2/\hbar c$ in Gaussian (cgs) units and $e^2/(4\pi\hbar c\epsilon_0)$ in mks rationalized units. The fields and potentials in our units are related to the corresponding fields and potentials in Gaussian units by $1/\sqrt{4\pi}$; for example, $(1/2)(|\vect E|^2 + |\vect B|^2)$ in our units should read $(1/8\pi)(|\vect E|^2 + |\vect B|^2)$ in Gaussian units. Note, however, that expressions such as $\vect p - e\vect A/c$ are the same in both units since
+\[
+(\sqrt{4\pi}\,e)(\vect A/\sqrt{4\pi}) = e\vect A.
+\]
+
+The Maxwell equations can be written more concisely if we introduce the field tensor $F_{\mu\nu}$, antisymmetric in $\mu$ and $\nu$, and the charge-current four-vector $j_\mu$ as follows:
+\begin{gather}
+F_{\mu\nu} = \begin{pmatrix}
+0 & B_3 & -B_2 & -iE_1\\
+-B_3 & 0 & B_1 & -iE_2\\
+B_2 & -B_1 & 0 & -iE_3\\
+iE_1 & iE_2 & iE_3 & 0
+\end{pmatrix},\\
+j_\mu = (\vect j, ic\rho).
+\end{gather}
+Equation (1.57) now becomes
+\begin{equation}
+\pd{F_{\mu\nu}}{x_\nu} = \frac{j_\mu}{c}.
+\end{equation}
+The simplicity of the covariant form of the Maxwell equations should be noted. In fact, what is now known as Lorentz invariance was first noted by H.~Poincar\'e as he examined the transformation properties of the Maxwell equations.
+
+By virtue of the antisymmetry of $F_{\mu\nu}$, we have the continuity equation for the charge-current density. To show this we just take the four-divergence of both sides of (1.62). We have
+\begin{equation}
+\pd{}{x_\mu}\pd{F_{\mu\nu}}{x_\nu} = \frac12\left(\pd{}{x_\mu}\pd{F_{\mu\nu}}{x_\nu} - \pd{}{x_\mu}\pd{F_{\nu\mu}}{x_\nu}\right) = \frac12\left(\pd{}{x_\mu}\pd{F_{\mu\nu}}{x_\nu} - \pd{}{x_\nu}\pd{F_{\mu\nu}}{x_\mu}\right) = 0.
+\end{equation}
+\origpage{13}%
+Hence
+\begin{equation}
+\pd{j_\mu}{x_\mu} = 0.
+\end{equation}
+In other words, the Maxwell theory is constructed in such a way that the charge-current conservation is guaranteed automatically once $F_{\mu\nu}$ is introduced. Historically, the conservation of electric charge played a crucial role in the formulation of classical electrodynamics. C.~Maxwell introduced the notion of displacement current, the $\partial\vect E/\partial t$ term in (1.57), so that the charge would be conserved even in nonsteady-state problems.
+
+The vector potential $A_\mu$ is introduced by
+\begin{equation}
+\pd{A_\nu}{x_\mu} - \pd{A_\mu}{x_\nu} = F_{\mu\nu}.
+\end{equation}
+The second pair of the Maxwell equations (1.58) can be written as
+\begin{equation}
+t_{\lambda\mu,\nu} + t_{\mu\nu,\lambda} + t_{\nu\lambda,\mu} = 0,
+\end{equation}
+where a third-rank tensor $t_{\lambda\mu,\nu}$ is defined by
+\begin{equation}
+t_{\lambda\mu,\nu} = \pd{F_{\lambda\mu}}{x_\nu} = \pd{}{x_\nu}\left(\pd{A_\mu}{x_\lambda} - \pd{A_\lambda}{x_\mu}\right).
+\end{equation}
+We see that once the vector potential is introduced by (1.65), the second pair of the Maxwell equations are automatically satisfied. Conversely, if there were magnetic monopoles analogous to electric charges so that
+\begin{equation}
+\nabla\cdot\vect B = \rho_{\text{mag}}\ne0,\qquad \nabla\times\vect E + \frac1c\pd{\vect B}{t} = -\vect j_{\text{mag}}\ne0,
+\end{equation}
+then the description of $\vect E$ and $\vect B$ in terms of $A_\mu$ \emph{alone} would be untenable.
+
+\runin{Lagrangian and Hamiltonian.} The only true scalar density that can be constructed form the field tensor is\fn{An alternative form, $(i/8)\epsilon_{\mu\nu\lambda\sigma}F_{\mu\nu}F_{\lambda\sigma} = \vect B\cdot\vect E$ (where $\epsilon_{\mu\nu\lambda\sigma}$ is zero unless $\mu,\nu,\lambda,\sigma$ are all different, is 1 for an even permutation of 1, 2, 3, 4, and is $-1$ for an odd permutation of 1, 2, 3, 4), is not considered here because it is not invariant under space inversion (parity).}
+\begin{equation}
+F_{\mu\nu}F_{\mu\nu} = 2(|\vect B|^2 - |\vect E|^2).
+\end{equation}
+We may try the Lagrangian density,
+\begin{equation}
+\Lag = -\tfrac14F_{\mu\nu}F_{\mu\nu} + (j_\mu A_\mu)/c.
+\end{equation}
+By regarding each component of $A_\mu$ as an independent field, we obtain
+\begin{equation}
+\begin{split}
+\pd{}{x_\nu}\frac{\partial\Lag}{\partial(\partial A_\mu/\partial x_\nu)} &= -\frac14\pd{}{x_\nu}\left\{\frac{\partial}{\partial(\partial A_\mu/\partial x_\nu)}\left[\left(\pd{A_\sigma}{x_\lambda} - \pd{A_\lambda}{x_\sigma}\right)\left(\pd{A_\sigma}{x_\lambda} - \pd{A_\lambda}{x_\sigma}\right)\right]\right\}\\
+&= -\frac14\pd{}{x_\nu}\left[\frac{\partial}{\partial(\partial A_\mu/\partial x_\nu)}\left(2\pd{A_\sigma}{x_\lambda}\pd{A_\sigma}{x_\lambda} - 2\pd{A_\sigma}{x_\lambda}\pd{A_\lambda}{x_\sigma}\right)\right]\\
+&= -\frac14\pd{}{x_\nu}\left(4\pd{A_\mu}{x_\nu} - 4\pd{A_\nu}{x_\mu}\right)\\
+&= -\pd{}{x_\nu}F_{\nu\mu},
+\end{split}
+\end{equation}
+% Source PDF 13
+\origpage{14}%
+and
+\begin{equation}
+\pd{\Lag}{A_\mu} = \frac{j_\mu}{c}.
+\end{equation}
+So the Euler-Lagrange equation for each component of $A_\mu$ gives the Maxwell equations (1.62).
+
+The Hamiltonian density $\Ham_{\text{em}}$ for the free Maxwell field can be evaluated from $\Lag_{\text{em}} = -\frac14F_{\mu\nu}F_{\mu\nu}$ as follows:\fn{Strictly speaking, the Lagrangian density (1.70) is not suitable for the Hamiltonian formulation of the Maxwell theory. This is because the canonical momentum conjugate to $A_4$ vanishes identically due to the fact that the Lagrangian density does not contain $\partial A_4/\partial x_4$.}
+\begin{equation}
+\begin{split}
+\Ham_{\text{em}} &= \frac{\partial\Lag_{\text{em}}}{\partial(\partial A_\mu/\partial x_4)}\pd{A_\mu}{x_4} - \Lag_{\text{em}}\\
+&= -F_{4\mu}\left(F_{4\mu} + \pd{A_4}{x_\mu}\right) + \tfrac12(|\vect B|^2 - |\vect E|^2)\\
+&= \tfrac12(|\vect B|^2 + |\vect E|^2) - i\vect E\cdot\nabla A_4.
+\end{split}
+\end{equation}
+In the free-field case the last term of (1.73) has no effect when integrated by parts, since $\nabla\cdot\vect E = \rho = 0$, and $\vect E$ as well as $A_4$ vanish sufficiently rapidly at infinity. In this way we get the familiar expression
+\begin{equation}
+\begin{split}
+H_{\text{em}} &= \int\Ham_{\text{em}}\,d^3x\\
+&= \tfrac12\int(|\vect B|^2 + |\vect E|^2)\,d^3x
+\end{split}
+\end{equation}
+in the free-field case.
+
+\runin{Gauge transformations.} Let us now go back to the covariant form of the Maxwell equations (1.62) which can be written as
+\begin{equation}
+\Box A_\mu - \pd{}{x_\mu}\left(\pd{A_\nu}{x_\nu}\right) = -\frac{j_\mu}{c}.
+\end{equation}
+Suppose that
+\begin{equation}
+\pd{A_\nu}{x_\nu}\ne0.
+\end{equation}
+We may redefine $A_\mu$ without changing $F_{\mu\nu}$ as follows:
+\begin{equation}
+A_\mu^{\text{new}} = A_\mu^{\text{old}} + \pd{\chi}{x_\mu},
+\end{equation}
+where
+\begin{equation}
+\Box\chi = -\pd{A_\mu^{\text{old}}}{x_\mu}.
+\end{equation}
+Then
+\begin{equation}
+\pd{A_\mu^{\text{new}}}{x_\mu} = \pd{A_\mu^{\text{old}}}{x_\mu} + \Box\chi = 0.
+\end{equation}
+\origpage{15}%
+We take the point of view that the $F_{\mu\nu}$ are the only quantities of physical significance; the potential $A_\mu$ is introduced merely to simplify computations. So we may as well work with the simpler equation:
+\begin{equation}
+\Box A_\mu = -j_\mu/c,
+\end{equation}
+where $A_\mu$ satisfies
+\begin{equation}
+\partial A_\mu/\partial x_\mu = 0.
+\end{equation}
+Equation (1.81) is known as the Lorentz condition.
+
+Even if we work within the framework of (1.81), the potential $A_\mu$ is still not unique. We are free to make a further change:
+\begin{equation}
+A_\mu\to A'_\mu = A_\mu + \pd{\Lambda}{x_\mu},
+\end{equation}
+where $\Lambda$ now satisfies the homogeneous D'Alembertian equation [in contrast to the inhomogeneous equation (1.78)]:
+\begin{equation}
+\Box\Lambda = 0.
+\end{equation}
+The transformation (1.82) is known as a \emph{gauge transformation of the second kind.}
+
+\section{Vector potentials in quantum mechanics}
+
+\runin{Charged particles in the Schr\"odinger theory.} We know from classical mechanics that the Hamiltonian of a nonrelativistic mass point of an electronic charge\fn{Throughout this book the constant $e$ is taken to be negative.} $e = -|e|$ is given by\fn{See Goldstein (1951), p.~222.}
+\begin{gather}
+H = \frac{1}{2m}\left(\vect p - \frac{e\vect A}{c}\right)^2 + eA_0,\\
+A_\mu = (\vect A, iA_0),
+\end{gather}
+when it is subject to a Lorentz force
+\begin{equation}
+\vect F = e[\vect E + (1/c)(\dot{\vect x}\times\vect B)].
+\end{equation}
+It is important to note that $p_k$ is the momentum conjugate to $x_k$ and is not equal to $m\dot x_k$. Rather
+\begin{equation}
+m\dot{\vect x} = \vect p - e\vect A/c.
+\end{equation}
+When $\vect A\ne0$, the classical velocity one measures is not $\vect p/m$ but the $\dot{\vect x}$ which occurs in (1.86). A gauge transformation on $\vect A$ must be accompanied by a corresponding change in $\vect p$ so that $m\dot{\vect x}$ is unchanged. To see explicitly how this comes about, let us recall that the Lorentz force (1.86) can be obtained from
+\begin{equation}
+L = T - eA_0 + (e/c)\,\vect A\cdot\dot{\vect x},
+\end{equation}
+and that $p_k$ is equal to $\partial L/\partial\dot x_k$.
+
+In nonrelativistic quantum mechanics, if the interaction of the spin magnetic moment is ignored, one starts with a Hamiltonian operator of the same form as (1.84) with $\vect p$ replaced by the operator $\vect p$. In the coordinate representation this
+% Source PDF 14
+\origpage{16}%
+operator is given by $-i\hbar\nabla$. The time-independent Schr\"odinger equation reads
+\begin{equation}
+\frac{1}{2m}\left(-i\hbar\nabla - \frac{e\vect A}{c}\right)^2\psi + V\psi = E\psi,
+\end{equation}
+where $V = eA_0$, and both $\vect A$ and $V$ are assumed to be time independent.
+
+We now show that in a magnetic-field free region ($\vect B = 0$) the solution $\psi$ when $\vect A(\vect x)\ne0$ can be written in the form
+\begin{equation}
+\psi(\vect x) = \psi^{(0)}(\vect x)\exp\left[\frac{ie}{\hbar c}\int^{\vect s(\vect x)}\vect A(\vect x')\cdot d\vect s'\right],
+\end{equation}
+where $\psi^{(0)}(\vect x)$ satisfies the Schr\"odinger wave equation with the same $V$ but with $\vect A$ set equal to zero. The line integral can be taken along any path so long as the end point $\vect s(\vect x)$ is the point $\vect x$ itself, and the curl of $\vect A$ vanishes. To prove this we first note that
+\begin{equation}
+\begin{split}
+\left(-i\hbar\nabla - \frac{e\vect A}{c}\right)\psi &= \exp\left(\frac{ie}{\hbar c}\int^{\vect s(\vect x)}\vect A\cdot d\vect s'\right)\left[\left(-i\hbar\nabla - \frac{e\vect A}{c}\right)\psi^{(0)} + \psi^{(0)}(-i\hbar)\left(\frac{ie}{\hbar c}\right)\vect A(\vect x)\right]\\
+&= \exp\left(\frac{ie}{\hbar c}\int^{\vect s(\vect x)}\vect A\cdot d\vect s'\right)(-i\hbar\nabla\psi^{(0)}).
+\end{split}
+\end{equation}
+Similarly,
+\begin{equation}
+\left(-i\hbar\nabla - \frac{e\vect A}{c}\right)^2\psi = \exp\left[\frac{ie}{\hbar c}\int^{\vect s(\vect x)}\vect A\cdot d\vect s'\right](-\hbar^2\nabla^2\psi^{(0)}).
+\end{equation}
+Thus $\psi(\vect x)$ satisfies the Schr\"odinger equation with $\vect A\ne0$ so long as $\psi^{(0)}(\vect x)$ satisfies the Schr\"odinger equation with the same $V$ but with $\vect A = 0$.
+
+As an application, let us first consider the gauge transformation
+\begin{equation}
+\vect A\to\vect A' = \vect A + \nabla\Lambda(\vect x).
+\end{equation}
+Since for time-independent fields the noncovariant form of (1.65) reads
+\begin{equation}
+\vect B = \nabla\times\vect A,\qquad \vect E = -\nabla A_0,
+\end{equation}
+neither $\vect B$ nor $\vect E$ is changed. Equation (1.90) tells us that we must change $\psi$ (first emphasized by F.~London):
+\begin{equation}
+\psi' = \psi\exp\left[\frac{ie}{\hbar c}\int^{\vect s(\vect x)}\nabla'\Lambda(\vect x')\cdot d\vect s'\right] = \psi\exp\left[\frac{ie\Lambda(\vect x)}{\hbar c}\right],
+\end{equation}
+apart from an irrelevant space-time independent phase factor. We thus see that the form of the nonrelativistic wave function depends on the particular gauge we happen to use.
+
+\runin{The Aharonov-Bohm effect and flux quantization.} We shall now consider a much more startling example (first treated by Y.~Aharonov and D.~Bohm in 1959) in which a coherent beam of electrons is directed around two sides of a solenoid, as shown in Fig.~\ref{fig:1-2}. The beam is separated into two parts by a double slit but brought together again in an area denoted in the figure as the ``interference region.'' In the interference region the wave function for the electron can be written as
+\begin{equation}
+\psi = \psi_1^{(0)}\exp\left[\frac{ie}{\hbar c}\int^{\vect s(\vect x)}_{\text{Path 1}}\vect A(\vect x')\cdot d\vect s'\right] + \psi_2^{(0)}\exp\left[\frac{ie}{\hbar c}\int^{\vect s(\vect x)}_{\text{Path 2}}\vect A(\vect x')\cdot d\vect s'\right].
+\end{equation}
+\origpage{17}%
+It follows that in the interference region there is an observable effect that depends on
+\begin{equation}
+\begin{split}
+\begin{Bmatrix}\cos\\ \sin\end{Bmatrix}\left[\frac{e}{\hbar c}\oint\vect A\cdot d\vect s\right] &= \begin{Bmatrix}\cos\\ \sin\end{Bmatrix}\left[\frac{e}{\hbar c}\int\vect B\cdot\hat n\,dS\right]\\
+&= \begin{Bmatrix}\cos\\ \sin\end{Bmatrix}\frac{e\Phi}{\hbar c},
+\end{split}
+\end{equation}
+where the closed line integral is along path 1 and then along path 2 in the opposite direction, the surface integral is over an area bounded by paths 1 and 2, and $\Phi$ stands for the total magnetic flux enclosed by paths 1 and 2. Note that the amount of interference can be controlled by varying the magnetic flux. This is most remarkable because in this idealized experimental arrangement the electrons never enter the $\vect B\ne0$ region. Classically, the dynamical behavior of the electron was thought to depend only on the Lorentz force, which is zero when the electrons go through field-free regions; yet in quantum mechanics, observable effects \emph{do} depend on the strength of the magnetic field in a region inaccessible to the electrons. R.\,G. Chambers and others actually performed experiments to detect an effect of this type and experimentally established the existence of the interference phenomena indicated by (1.97).
+
+\begin{figure}[htbp]
+\begin{minipage}[b]{.56\linewidth}\centering
+  \input{figures/fig1-2}
+  \caption{An idealized experimental arrangement to illustrate the Aharonov-Bohm effect.}\label{fig:1-2}
+\end{minipage}\hfill
+\begin{minipage}[b]{.38\linewidth}\centering
+  \input{figures/fig1-3}
+  \caption{Magnetic flux trapped by a superconductor ring.}\label{fig:1-3}
+\end{minipage}
+\end{figure}
+
+Finally, let us consider the quantum-mechanical behavior of a correlated pair of electrons in a superconductor ring. In this example, the ring is assumed to enclose a magnetic flux as shown in Fig.~\ref{fig:1-3}. There is no magnetic field inside the superconductor material itself. (The absence of the magnetic field in a superconducting material is known as the \emph{Meissner effect}.) This time we write the wave function for an electron pair as a quantum-mechanical ``quasi-particle.'' We have
+\begin{equation}
+\psi = \psi^{(0)}\exp\left[\frac{2ie}{\hbar c}\int^{\vect s(\vect x)}\vect A(\vect x')\cdot d\vect s'\right],
+\end{equation}
+since the electric charge of the quasi-particle is $2e$.\fn{Since the paired electrons are correlated not in coordinate ($\vect x$) space but in momentum ($\vect p$) space, some justification is needed to treat them as through they were a single particle of charge $2e$. For a detailed discussion of the pairing effect in a superconductor see, for example, Blatt (1964), Chapter~3.} Now we must have the same
+% Source PDF 15
+\origpage{18}%
+wave function $\psi$, whether or not the path of integration encloses the flux; otherwise, the wave function would be multivalued. This imposes a severe restriction on the flux enclosed by the ring. A line integral enclosing the flux once must satisfy
+\begin{equation}
+(2e/\hbar c)\oint\vect A\cdot d\vect s = 2n\pi,
+\end{equation}
+or
+\begin{equation}
+\Phi = \pi n\hbar c/e,\qquad n = 0, \pm1, \pm2, \ldots
+\end{equation}
+Thus we arrive at the far-reaching conclusion that the magnetic flux trapped by the superconductor ring must exhibit a step behavior in units of
+\begin{equation}
+\frac{\pi\hbar c}{e} = \frac{ch}{2e} = 2.07\times10^{-7}\ \text{gauss-cm}^2,
+\end{equation}
+as first discussed by F.~London and L.~Onsager (apart from the factor 2). The expected behavior was verified experimentally in 1961 by B.\,S. Deaver and W.\,M. Fairbank and by R.~Doll and M.~N\={a}bauer. This experiment also illustrates in a direct and striking manner the existence of pairing effects in superconductors, which forms the basis for currently accepted theories of superconductivity.
+
+We emphasize that throughout this chapter the electromagnetic field has been regarded as \emph{classical}. In particular, the ``quantization'' of magnetic flux we have just discussed \emph{has nothing to do} with the quantization of the electromagnetic field to be discussed in the next chapter.
+
+\problems
+\problem{1--1} (a) Show that the energy-momentum tensor density defined by
+\[
+\mathscr{T}_{\mu\nu} = -\pd{\phi}{x_\nu}\frac{\partial\Lag}{\partial(\partial\phi/\partial x_\mu)} + \Lag\delta_{\mu\nu}
+\]
+satisfies the continuity equation
+\[
+\pd{\mathscr{T}_{\mu\nu}}{x_\mu} = 0,
+\]
+when the Euler-Lagrange equation for $\phi$ is assumed.
+
+(b) Show that each component of the four-vector
+\[
+P_\mu(t) = -i\int\mathscr{T}_{4\mu}\,d^3x
+\]
+is constant in time if $\phi$ vanishes sufficiently rapidly at infinity. (The integration is over three-dimensional space at a given instant $t$.)
+
+(c) Obtain the Hamiltonian density $\Ham = -\mathscr{T}_{44}$ for the real scalar field.
+
+\problem{1--2} Let $\phi(\vect x, t)$ be a solution to the free-field Klein-Gordon equation. Write
+\[
+\phi(\vect x, t) = \psi(\vect x, t)e^{-imc^2t/\hbar}.
+\]
+Under what condition will $\psi$ satisfy the nonrelativistic Schr\"odinger equation? Interpret your condition physically when $\phi$ is given by a plane-wave solution.
+
+\origpage{19}%
+\problem{1--3} Using the prescription
+\[
+-i\hbar\pd{}{x_\mu}\to -i\hbar\pd{}{x_\mu} - \frac{eA_\mu}{c},
+\]
+write the field equation for the charged scalar field interacting with $A_\mu$. Show that if $\phi$ is a solution with $A_\mu = (0, 0, 0, iA_0)$, then $\phi^*$ is a solution with $A_0$ replaced by $-A_0$.
+
+\problem{1--4} The Lagrangian density for a massive vector field interacting with a four-vector density $j_\mu$ is given by
+\[
+\Lag = -\left[\frac14\left(\pd{\phi_\nu}{x_\mu} - \pd{\phi_\mu}{x_\nu}\right)\left(\pd{\phi_\nu}{x_\mu} - \pd{\phi_\mu}{x_\nu}\right) + \tfrac12\mu^2\phi_\mu\phi_\mu\right] + j_\mu\phi_\mu.
+\]
+Obtain the field equation. Show that the continuity equation for $j_\mu$ is not guaranteed by the field equation, as it is in the Maxwell case. Show also that the subsidiary condition
+\[
+\partial\phi_\mu/\partial x_\mu = 0
+\]
+necessarily holds if the source is conserved (that is, if $j_\mu$ satisfies the continuity equation). \emph{Note:} A massive vector field was first considered by A.~Proca.
+
+\problem{1--5} Consider a Klein-Gordon particle subject to the four-vector potential $A_\mu$, assumed to be dependent on both $\vect x$ and $t$. Write a relativistic generalization of Eq.~(1.91). State explicitly what kind of path in four-dimensional (Minkowski) space is considered.

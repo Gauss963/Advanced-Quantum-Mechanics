@@ -1,0 +1,178 @@
+% J. J. Sakurai, ADVANCED QUANTUM MECHANICS (Addison-Wesley, 1967)
+% LaTeX transcription. Compile with: tectonic main.tex
+\documentclass[11pt,a4paper,twoside,openany]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[no-math]{fontspec} % TeX Gyre Termes on the cover only
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{slashed}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,shapes,positioning,angles,quotes}
+% Particle lines, photon lines, field directions and construction lines.
+\definecolor{BodyBlue}{HTML}{145580}
+\definecolor{ForceRed}{HTML}{B33C18}
+\definecolor{FieldTeal}{HTML}{00736D}
+\definecolor{Guide}{HTML}{586778}
+\definecolor{AngleInk}{HTML}{713B82}
+\tikzset{
+  fermion/.style={color=BodyBlue,line width=.95pt,postaction={decorate},
+    decoration={markings,mark=at position .55 with {\arrow{Latex[length=2mm]}}}},
+  photon/.style={color=ForceRed,line width=.8pt,decorate,
+    decoration={snake,amplitude=1.2pt,segment length=5pt}},
+  meson/.style={color=FieldTeal,line width=.8pt,dashed},
+  profile/.style={color=BodyBlue,line width=.95pt},
+  load arrow/.style={color=ForceRed,line width=.95pt,->},
+  direction/.style={color=FieldTeal,line width=.95pt,->},
+  construction/.style={color=Guide,thin,dashed},
+  angle arc/.style={color=AngleInk,semithick},
+  vertex/.style={circle,fill=black,inner sep=1.1pt},
+  section hatch/.style={pattern=north east lines,pattern color=Guide,draw=Guide,thin},
+}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{caption}
+\usepackage{array,booktabs}
+\usepackage{enumitem}
+\usepackage{needspace,multicol}
+\usepackage[perpage,symbol*]{footmisc}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- Layout ----------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\let\cleardoublepage\clearpage
+\raggedbottom
+\setlength{\headheight}{14pt}
+\renewcommand{\sectionmark}[1]{\markright{\thesection.\enspace #1}}
+\captionsetup{font=small,labelfont=sc,labelsep=period}
+
+% The book marks footnotes with \ddag, \S, ... restarted on each page (\dag is reserved for Hermitian conjugation).
+\DefineFNsymbols*{book}{\textdaggerdbl\S\textbardbl\P{\textdaggerdbl\textdaggerdbl}{\S\S}}
+\setfnsymbol{book}
+
+% Chapter heading in the style of the book: "CHAPTER 1" then title
+\makeatletter
+\renewcommand*\l@section[2]{%
+  \begingroup
+  \def\numberline##1{\hb@xt@\@tempdima{##1\hfil}}%
+  \@dottedtocline{1}{1.5em}{2.6em}{#1}{#2}%
+  \endgroup}
+\makeatother
+\titleformat{\chapter}[display]
+  {\normalfont\raggedleft}
+  {\raggedright\large\scshape Chapter \thechapter}
+  {6ex}
+  {\LARGE\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{30pt}{40pt}
+
+% Sections are numbered chapter-section, e.g. 2-3
+\renewcommand{\thesection}{\arabic{chapter}--\arabic{section}}
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}{\thesection.}{0.5em}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{3.5ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+
+% Equations numbered (chapter.number), e.g. (2.60); (A.1) in the appendices
+\numberwithin{equation}{chapter}
+% Figures numbered within chapters (Fig. 2-1, Fig. 2-2, ...)
+\renewcommand{\thefigure}{\thechapter--\arabic{figure}}
+\renewcommand{\figurename}{Fig.}
+
+% Bold run-in paragraph headings, e.g. "Fermion operators."
+\newcommand{\runin}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+
+% ---------- Problems ----------
+\newcommand{\problems}{\par\Needspace{6\baselineskip}\bigskip\noindent{\bfseries PROBLEMS}\par\nobreak\smallskip}
+\newcommand{\problem}[1]{\par\medskip\noindent\textbf{#1.}\ }
+
+% ---------- Notation macros ----------
+\newcommand{\vect}[1]{\mathbf{#1}}
+\newcommand{\bfsym}[1]{\boldsymbol{#1}}
+\newcommand{\dd}{d} % the book sets differentials in italic
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\const}{\text{const}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\braket}[2]{\langle #1\vert #2\rangle}
+\newcommand{\hc}{\text{H.c.}}
+\newcommand{\lambdabar}{{\mkern2mu\bar{\mkern-2mu\lambda}}} % reduced wavelength
+\newcommand{\ka}{\vect k,\alpha} % photon mode label k, alpha
+\newcommand{\fn}[1]{\footnote{#1}}
+\newcommand{\Lag}{\mathscr{L}}
+\newcommand{\Ham}{\mathscr{H}}
+\newcommand{\Mat}{\mathscr{M}}
+\usepackage{mathrsfs}
+% Keep editorial notes distinct from the book's footnotes.
+\newcommand{\ednote}[1]{%
+  \begingroup
+  \renewcommand{\thefootnote}{\ensuremath{\ast}}%
+  \footnote[0]{\emph{Transcription note.} #1}%
+  \endgroup}
+% The index retains the folios of the scanned edition.
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\Real}{Re}
+\DeclareMathOperator{\Imag}{Im}
+
+% Book-style opening
+\newcommand{\lead}[1]{#1}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\title{\Huge ADVANCED QUANTUM MECHANICS}
+\author{J.\,J.~SAKURAI}
+
+\begin{document}
+
+% ================= Front matter =================
+\frontmatter
+\hypersetup{pageanchor=false}
+\include{cover}
+\thispagestyle{empty}\null\clearpage
+\hypersetup{pageanchor=true}
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\Huge ADVANCED\par\medskip QUANTUM MECHANICS\par}
+  \vspace{2.5cm}
+  {\Large J.\,J.~SAKURAI\par}
+  \vspace{.4cm}
+  {\normalsize\itshape The University of Chicago\par}
+  \vfill
+  {\large Addison-Wesley, 1967\par}
+  \vspace{1cm}
+  {\small This \LaTeX{} transcription was prepared for readability; the text follows the 1967 edition.\par}
+\end{titlepage}
+
+\chapter*{Preface}
+\markboth{Preface}{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+\input{preface}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+% ================= Main matter =================
+\mainmatter
+\input{chapter1}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{chapter2}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{chapter3}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{chapter4}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\appendix
+\input{AppendixA}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{AppendixB}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{AppendixC}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{AppendixD}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\input{AppendixE}\typeout{EQCOUNT \thechapter: \arabic{equation}}
+\backmatter
+\input{biography}
+\input{index}
+
+\end{document}

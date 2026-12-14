@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Latex,line cap=round]
+\draw[Guide,thin] (-.4,0)--(0,0);
+\foreach \x in {0,3.2}{
+  \draw[profile,decorate,decoration={coil,aspect=.6,segment length=4.2pt,amplitude=5pt}] (\x,0)--(\x+2.6,0);
+  \fill[ForceRed] (\x+2.9,0) circle (2pt);
+  \draw[Guide,thin] (\x+2.6,0)--(\x+3.2,0);}
+\draw[Guide,thin] (6.1,0)--(6.6,0);
+\end{tikzpicture}

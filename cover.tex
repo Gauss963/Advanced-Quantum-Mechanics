@@ -1,0 +1,53 @@
+% Vector artwork from cover/Advanced-Quantum-Mechanics.tex, drawn directly on page one.
+\thispagestyle{empty}
+\begingroup
+\newfontfamily\tbfont{texgyretermes}[Extension=.otf,UprightFont=*-bold]
+\definecolor{cBg}{RGB}{179,6,10}
+\definecolor{cInk}{RGB}{255,244,240}
+% one reference pixel: 210mm/262 across, 297mm/400 down
+\def\px{0.7425mm}
+% \slot{left x}{baseline y}{size in px}{letter spacing}{text}
+\newcommand\slot[5]{%
+  \node[anchor=base west,inner sep=0pt,text=cInk] at (#1,#2)
+    {\pgfmathsetlengthmacro\fs{#3*2.1047bp}\fontsize{\fs}{\fs}\tbfont\addfontfeature{LetterSpace=#4}#5};}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.north west)},x=210mm/262, y=-297mm/400,
+    line cap=butt,
+    tip/.style={-{Triangle[length=7.5*\px,width=6*\px]}}]
+  \fill[cBg] (0,0) rectangle (262,400);
+  % rules
+  \fill[cInk] (0,23.7) rectangle (262,26.2);
+  \fill[cInk] (0,103.9) rectangle (262,106.4);
+  % text
+  \slot{92}{60}{24.3}{-2.2}{Advanced}
+  \slot{27}{86}{24.3}{3}{Quantum\hspace{0.55em}Mechanics}
+  \slot{72}{140}{24.3}{1.2}{J.\hspace{0.3em}J.\hspace{0.3em}Sakurai}
+  % ---- the scattering diagram ----
+  \begin{scope}[draw=cInk, line width=1.8*\px]
+    \draw plot[smooth,tension=0.6] coordinates {
+      (232,169) (210.7,189.3) (196.7,206.7) (185.5,224.5) (182,238.5)
+      (185.5,249) (195,256) (213,258.9) (240,259.4) (262,259.4)};
+    \draw plot[smooth,tension=0.6] coordinates {
+      (11.7,265.2) (33,265.2) (55,265.6) (72,268.5) (84.5,274.5) (92,283.5)
+      (94.2,293.5) (90.5,307.5) (79.5,322) (64,335) (48.5,346.5)};
+    \draw[dash pattern=on 7.5*\px off 4*\px]
+      plot[smooth,tension=0.6] coordinates {
+      (262,264) (233.3,266.7) (200,272.4) (166.7,279) (140,287.5)
+      (116.7,299) (96.7,313.5) (80,327) (66,339) (53.5,350)};
+    \draw[tip] (206.5,193.6) -- (214.5,185.2);
+    \draw[tip] (26,265.2) -- (36,265.2);
+    \draw[tip] (240,266.1) -- (231,266.9);
+    \draw[tip] (78.5,328.3) -- (71.5,334.3);
+  \end{scope}
+  % angle between the asymptotes
+  \begin{scope}[draw=cInk, line width=1.1*\px]
+    \draw (181.7,218.3) -- (138.3,262.3) -- (203.3,262.3);
+    \draw[{Triangle[length=5.5*\px,width=4.5*\px]}-{Triangle[length=5.5*\px,width=4.5*\px]},
+          line width=0.9*\px]
+      ({138.3+35.3*cos(-4)},{262.3+35.3*sin(-4)})
+      arc[start angle=-4, end angle=-41, x radius=35.3, y radius=35.3];
+  \end{scope}
+\end{scope}
+\end{tikzpicture}
+\par
+\endgroup
