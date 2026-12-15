@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,x={(-.75cm,-.6cm)},y={(1cm,-.18cm)},z={(0cm,1cm)}]
+\coordinate (O) at (0,0,0);
+% shaded plane containing k (z axis) and k'
+\fill[section hatch] (O)--(0,0,2.6)--(1.0,1.6,2.6)--(1.0,1.6,0)--cycle;
+\draw[construction] (O)--(0,4,0) node[right] {$y$};
+\draw[construction] (O)--(2.6,0,0) node[below left] {$x$};
+\draw[direction] (O)--(0,0,3.4) node[above] {$z$};
+\draw[load arrow,line width=1.3pt] (O)--(0,0,2.4) node[left] {$\vect k$};
+\draw[load arrow,line width=1.3pt] (O)--(.8,1.3,2.2) node[right] {$\vect k'$};
+\draw[profile,->] (O)--(1.2,0,0) node[left] {$\bfsym\epsilon^{(\alpha)}$};
+\draw[profile,->] (.45,.7,1.25)--(.45+.55,.7-.35,1.25) node[left] {$\bfsym\epsilon^{(\alpha')}$};
+\draw[angle arc] (0,0,1.4) to[bend left=12] node[above right,pos=.4] {$\theta$} (.45,.75,1.3);
+\draw[construction] (O)--(1.0,1.6,0);
+\draw[angle arc] (1.4,0,0) to[bend right=25] node[below] {$\phi$} (.75,1.2,0);
+\end{tikzpicture}

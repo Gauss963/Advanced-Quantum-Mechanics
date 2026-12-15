@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+% unprimed frame
+\draw[BodyBlue,line width=.8pt] (0,-.3)--(0,3.6);
+\draw[BodyBlue,line width=.8pt] (-.3,0)--(5.6,0) node[right] {$x_3$};
+% primed frame (moving)
+\draw[FieldTeal,line width=.8pt] (1.1,.3)--(1.1,3.6);
+\draw[FieldTeal,line width=.8pt] (.8,.65)--(5.6,.65) node[right] {$x_3'$};
+\draw[load arrow,->] (1.3,3.0)--(2.1,3.0) node[right] {$\dfrac vc=\dfrac{p_3c}{E}$};
+% electron with spin arrow
+\fill[ForceRed] (1.1,.65) circle (2.2pt);
+\draw[-{Latex[length=3mm]},Guide,line width=2.2pt] (.55,.65)--(1.75,.65);
+\end{tikzpicture}

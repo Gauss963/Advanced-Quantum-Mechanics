@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round]
+\coordinate (O) at (0,0);
+\draw[direction] (O)--(0,2.6) node[above] {$\vect k$};
+\draw[direction] (O)--(3.0,-.8) node[right] {$\bfsym\epsilon^{(2)}$};
+\draw[direction] (O)--(-1.1,-1.3) node[below left] {$\bfsym\epsilon^{(1)}$};
+\draw[load arrow,line width=1.4pt] (O)--(1.2,2.1) node[above right] {$\vect x_{BA}$};
+\draw[construction] (1.2,2.1)--(1.2,-.32) (O)--(1.2,-.32);
+\draw[angle arc] (0,.9) arc[start angle=90,end angle=60.3,radius=.9] node[midway,above] {$\theta$};
+\draw[angle arc] (-.5,-.59) arc[start angle=229.8,end angle=60.3,radius=.77];
+\node at (-1.0,.35) {$\Theta^{(1)}$};
+\draw[angle arc] (1.4,-.37) arc[start angle=-14.9,end angle=60.3,radius=1.45];
+\node at (1.9,.6) {$\Theta^{(2)}$};
+\draw[angle arc] (-.35,-.41) arc[start angle=229.8,end angle=344,radius=.54];
+\node at (.25,-.75) {$\phi$};
+\end{tikzpicture}

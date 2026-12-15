@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,lev/.style={color=BodyBlue,line width=.95pt}]
+% (a) Stokes
+\begin{scope}
+\draw[lev] (-.3,0)--(1.0,0) node[pos=0,below right] {$E_A$};
+\draw[lev] (1.4,1.6)--(2.6,1.6) node[pos=0,below right] {$E_B$};
+\draw[construction] (-.3,3)--(2.6,3) node[midway,above] {$E_{\text{tot}}=E_{\text{atom}}+E_{\text{radiation}}$};
+\draw[load arrow,<->] (.35,0)--(.35,3) node[midway,left] {$\hbar\omega$};
+\draw[load arrow,<->] (2.0,1.6)--(2.0,3) node[midway,left] {$\hbar\omega'$};
+\node at (1.15,-.7) {(a)};
+\end{scope}
+% (b) anti-Stokes
+\begin{scope}[xshift=4.4cm]
+\draw[lev] (-.3,1.6)--(1.0,1.6) node[pos=0,below right] {$E_A$};
+\draw[lev] (1.4,0)--(2.6,0) node[pos=0,below right] {$E_B$};
+\draw[construction] (-.3,3)--(2.6,3) node[midway,above] {$E_{\text{tot}}=E_{\text{atom}}+E_{\text{radiation}}$};
+\draw[load arrow,<->] (.35,1.6)--(.35,3) node[midway,left] {$\hbar\omega$};
+\draw[load arrow,<->] (2.0,0)--(2.0,3) node[midway,right] {$\hbar\omega'$};
+\node at (1.15,-.7) {(b)};
+\end{scope}
+\end{tikzpicture}

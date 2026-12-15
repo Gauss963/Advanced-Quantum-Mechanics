@@ -574,3 +574,1175 @@ where $\bar n$ stands for the number of photons per unit volume. For the validit
 \bar n\gg1/\lambdabar^3.
 \end{equation}
 In other words, the description of physical phenomena based on classical electrodynamics is reliable when the number of photons per volume $\lambdabar^3$ is \emph{much greater} than one. As an example, for a Chicago FM station (WFMT), which broadcasts at
+% Source PDF 24
+\origpage{36}%
+98.7 Mc ($\lambdabar\approx48$ cm) with a power of 135,000 watts, the number of photons per volume $\lambdabar^3$ at a distance five miles from the antenna is about $10^{17}$. Thus the classical approximation is an extremely good one.
+
+The historical development of quantum mechanics was guided by an analogy between the electron and the photon both of which were recognized to exhibit the famous wave-particle duality. As Heitler correctly emphasized in his treatise, this similarity can be somewhat misleading. The classical limit of the quantum theory of radiation is achieved when the number of photons becomes so large that the occupation number may as well be regarded as a continuous variable. The space-time development of the classical electromagnetic wave approximates the dynamical behavior of trillions of photons. In contrast, the classical limit of Schr\"odinger's wave mechanics is the mechanics of a \emph{single} mass point obeying Newton's equation of motion. Thus it was no coincidence that in the very beginning only the \emph{wave nature} of light and the \emph{particle nature} of the electron were apparent.
+
+\section{Emission and absorption of photons by atoms}
+
+\runin{Basic matrix elements for emission and absorption.} We now have the necessary machinery to deal with the emission and absorption of photons by nonrelativistic atomic electrons. The interaction Hamiltonian between the atomic electrons and the radiation field is assumed to be obtainable from the standard prescription $\vect p\to\vect p - e\vect A/c$, where $\vect A$ now stands for the quantized radiation field. We have
+\begin{equation}
+H_{\text{int}} = \sum_i\left[-\frac{e}{2mc}(\vect p_i\cdot\vect A(\vect x_i, t) + \vect A(\vect x_i, t)\cdot\vect p_i) + \frac{e^2}{2mc^2}\vect A(\vect x_i, t)\cdot\vect A(\vect x_i, t)\right],
+\end{equation}
+where the summation is over the various atomic electrons that participate in the interaction. The expression $\vect A(\vect x_i, t)$ is now a field operator assumed to act on a photon state or a many-photon state at $\vect x_i$, where $\vect x_i$ refers to the coordinate of the $i$th electron. The operator $\vect p_i$ in $\vect p_i\cdot\vect A$ is a differential operator that acts on everything that stands to the right; however, because of the transversality condition $\nabla\cdot\vect A = 0$, it is legitimate to replace $\vect p_i\cdot\vect A$ by $\vect A\cdot\vect p_i$. Since the spin magnetic moment is known to interact with the magnetic field, there is an additional interaction of the form
+\begin{equation}
+H^{(\text{spin})}_{\text{int}} = -\sum_i\frac{e\hbar}{2mc}\bfsym\sigma_i\cdot[\nabla\times\vect A(\vect x, t)]_{\vect x=\vect x_i}.
+\end{equation}
+As we saw in the previous section, $\vect A(\vect x, t)$ is a linear combination of the creation and annihilation operators for photons. The question of which particular creation or annihilation operator gives rise to a nonvanishing matrix element depends entirely on the nature of the initial and final states in question.
+
+From the time-dependent perturbation theory (which we will review shortly), it is well known that the transition matrix element for $A\to B$ (where $A$ and $B$ may, for example, be atomic states) can be computed to first order in the interaction Hamiltonian $H_I$ by simply taking the matrix element of $H_I$ between $A$ and
+\origpage{37}%
+$B$. The $H_{\text{int}}$ that appears in (2.94) and (2.95), however, acts not only on atomic states but also on photon states. In a typical process appearing in the quantum theory of radiation the state vector for the initial (or final) state is the \emph{direct product} of the state vector for an atomic state (denoted by $A$, $B$, etc.) and the state vector for a single- or a multi-photon state (characterized by $n_{\ka}$). With this point in mind we can still evaluate the transition matrix element to lowest order by taking the matrix element of (2.94) or (2.95) between the initial and final states.
+
+Let us first consider the absorption of a light quantum characterized by $\vect k$, $\alpha$. An atom which is initially in state $A$ makes a radiative transition to state $B$. For simplicity we shall assume that there are only photons of the kind $(\vect k, \alpha)$ present. If there are $n_{\ka}$ photons in the initial state, then there are $n_{\ka} - 1$ photons in the final state. Although $\vect A$ contains both $a_{\ka}$ and $a^\dagger_{\ka}$, only $a_{\ka}$ gives rise to a nonvanishing matrix element so long as we are computing the absorption process to lowest order. The quadratic term $\vect A\cdot\vect A$ makes no contribution to this process in lowest order since it changes the total number of photons by either 0 or $\pm2$. So, ignoring the spin magnetic moment interaction, we have
+\begin{equation}
+\begin{split}
+\langle B; n_{\ka} - 1|H_{\text{int}}|A; n_{\ka}\rangle
+&= -\frac{e}{mc}\langle B; n_{\ka} - 1|\sum_i c\sqrt{\frac{\hbar}{2\omega V}}a_{\ka}(0)e^{i\vect k\cdot\vect x_i - i\omega t}\vect p_i\cdot\bfsym\epsilon^{(\alpha)}|A; n_{\ka}\rangle\\
+&= -\frac{e}{m}\sqrt{\frac{n_{\ka}\hbar}{2\omega V}}\sum_i\langle B|e^{i\vect k\cdot\vect x_i}\vect p_i\cdot\bfsym\epsilon^{(\alpha)}|A\rangle e^{-i\omega t},
+\end{split}
+\end{equation}
+where we have used (2.36) and (2.79). Note that the annihilation operator for a photon with momentum and polarization different from $\hbar\vect k$ and $\bfsym\epsilon^{(\alpha)}$ gives a zero matrix element.
+
+It is instructive to compare this expression with the expression we obtain using the semiclassical theory of radiation in which the vector potential $\vect A$ is treated classically. Within the framework of the semiclassical theory we may define an equivalent classical vector potential denoted by $\vect A^{(\text{abs})}$ such that when it is used for an absorption process we obtain a matrix element identical to (2.96). Evidently
+\begin{equation}
+\vect A^{(\text{abs})} = \vect A^{(\text{abs})}_0e^{i\vect k\cdot\vect x - i\omega t}
+\end{equation}
+will do, where
+\begin{equation}
+\vect A^{(\text{abs})}_0 = c\sqrt{\frac{n_{\ka}\hbar}{2\omega V}}\,\bfsym\epsilon^{(\alpha)}.
+\end{equation}
+According to the semiclassical theory the absorption probability is proportional to the intensity $|\vect A_0|^2$; in the quantum theory it is proportional to $n_{\ka}$. We expect on general grounds that the semiclassical theory approximates reality for large values of $n_{\ka}$, but since the matrix element (2.96) is linear in $\sqrt{n_{\ka}}$, the semiclassical theory gives the correct answer even for small values of $n_{\ka}$ or for weak radiation.
+
+The above happy accident no longer takes place for emission processes which we will now discuss. This time it is the creation operator $a^\dagger_{\ka}$ that gives rise to a nonvanishing contribution since the photon occupation number is increased by
+% Source PDF 25
+\origpage{38}%
+one. We have (cf. Eqs.~2.36 and 2.79):
+\begin{equation}
+\langle B; n_{\ka} + 1|H_{\text{int}}|A; n_{\ka}\rangle = -\frac{e}{m}\sqrt{\frac{(n_{\ka}+1)\hbar}{2\omega V}}\sum_i\langle B|e^{-i\vect k\cdot\vect x_i}\vect p_i\cdot\bfsym\epsilon^{(\alpha)}|A\rangle e^{i\omega t}.
+\end{equation}
+If $n_{\ka}$ is very large, the semiclassical treatment based on the complex conjugate of the equivalent potential, (2.97) and (2.98), is adequate since, in practice, there is no difference between $\sqrt{n_{\ka}+1}$ and $\sqrt{n_{\ka}}$.\fn{We recall that the total time-dependent potential that appears in nonrelativistic quantum mechanics must be Hermitian. In our particular case, the classical vector potential $\vect A$ must be real anyway.} Therefore, for very intense radiation, the problem can again be treated using the semiclassical theory. On the other hand, for small values of $n_{\ka}$ the correspondence with the semiclassical description fails completely. In particular, the transition matrix element for emission need not be zero when there are no photons at all present initially ($n_{\ka} = 0$). This accounts for the emission of a photon by an isolated excited atom when there are no electromagnetic waves incident on it, a phenomenon known as ``spontaneous emission.'' In contrast, the emission of a photon in the case where $n_{\ka}\ne0$ is known as ``induced (or stimulated) emission.'' Note that in the quantum field-theoretic treatment \emph{spontaneous} emission and \emph{induced} emission are discussed on the same footing. The single expression (2.99) suffices for both.
+
+The fact that we can account for spontaneous emission in such a natural way is one of the triumphs of the quantum theory of radiation as opposed to the semiclassical theory of radiation. So long as the electromagnetic field is described by a \emph{classical} potential, the transition matrix element for emission is zero when there is no electromagnetic wave incident on the atom; $\vect A\cdot\vect p = 0$ when $\vect A = 0$, and that is that. In the \emph{quantum} theory of radiation this is not the case because the matrix element of the field operator $\vect A(\vect x, t)$ taken between the vacuum state and the one-photon state does not vanish.
+
+In general, in the classical theory, $\vect A$ is an externally applied potential that influences the charged particles but is not influenced by them; $\vect A$ itself does not change as an atom makes a radiative transition. This description is satisfactory, even within the framework of quantum theory, whenever the occupation number is so large that the radiation field can be regarded as an inexhaustible source and sink of photons. It should be clear that, for intense radiation, taking one photon away from the radiation field or adding one photon to it does not make much practical difference. On the other hand, for weak or no incident radiation the classical description runs into difficulty because the change in the radiation field brought about by the emission and absorption of a photon by an atom is quite noticeable.
+
+With the above limitations in mind, we may still define an equivalent classical potential appropriate for emission processes as follows:
+\begin{equation}
+\vect A^{(\text{emis})} = \vect A^{(\text{emis})}_0e^{-i\vect k\cdot\vect x + i\omega t},
+\end{equation}
+\origpage{39}%
+with
+\begin{equation}
+\vect A^{(\text{emis})}_0 = c\sqrt{(n_{\ka}+1)\hbar/2\omega V}\,\bfsym\epsilon^{(\alpha)}.
+\end{equation}
+By treating (2.100) as the time-dependent vector potential that appears in the Schr\"odinger equation we can obtain the correct matrix elements (2.99) for emission processes (including spontaneous emission). The fact that $\vect A^{(\text{emis})}$ is no longer linear in $\sqrt{n_{\ka}}$ and is not quite the complex conjugate of $\vect A^{(\text{abs})}$ given by (2.97) and (2.98), reflects the failure of the classical concepts.
+
+To sum up, starting with the quantum theory of radiation, we have rigorously derived the following very useful rule.
+\begin{quote}
+The emission or absorption of a light quantum by a charged particle is completely equivalent to an interaction of the charged particle with the equivalent unquantized vector potential given below:
+\begin{equation}
+\begin{aligned}
+\text{absorption:}&\quad c\sqrt{\frac{n_{\ka}\hbar}{2\omega V}}\,\bfsym\epsilon^{(\alpha)}e^{i\vect k\cdot\vect x - i\omega t},\\
+\text{emission:}&\quad c\sqrt{\frac{(n_{\ka}+1)\hbar}{2\omega V}}\,\bfsym\epsilon^{(\alpha)}e^{-i\vect k\cdot\vect x + i\omega t},
+\end{aligned}
+\end{equation}
+where $n_{\ka}$ is the photon occupation number in the initial state.
+\end{quote}
+This simple rule is one of the most important results of this book.\fn{We again emphasize that in Gaussian unrationalized units $c\sqrt{\hbar/2\omega}$ is to be replaced by $c\sqrt{2\pi\hbar/\omega}$.}
+
+\runin{Time-dependent perturbation theory.} Before we start computing the transition probabilities for various processes let us briefly review the time-dependent perturbation theory developed by Dirac. An atomic wave function $\psi$ can be expanded as
+\begin{equation}
+\psi = \sum_k c_k(t)u_k(\vect x)e^{-iE_kt/\hbar},
+\end{equation}
+where $u_k(\vect x)$ is the energy eigenfunction with energy $E_k$ satisfying
+\begin{equation}
+H_0u_k(\vect x) = E_ku_k(\vect x)
+\end{equation}
+in the absence of a time-dependent perturbation. The time-dependent Schr\"odinger equation in the presence of a time-dependent potential $H_I(t)$ is
+\begin{equation}
+\begin{split}
+(H_0 + H_I)\psi &= i\hbar(\partial\psi/\partial t)\\
+&= i\hbar\sum_k(\dot c_ku_ke^{-iE_kt/\hbar} - i(E_k/\hbar)c_ku_ke^{-iE_kt/\hbar}).
+\end{split}
+\end{equation}
+In our case, in addition to the kinetic energies of the electrons the unperturbed Hamiltonian $H_0$ contains the Coulomb interactions between the electrons and the nucleus, whereas $H_I(t)$ accounts for the interaction of the atomic electrons with the equivalent vector potential (2.102). Using (2.104), we have
+\begin{equation}
+\sum_kH_Ic_ku_ke^{-iE_kt/\hbar} = i\hbar\sum_l\dot c_lu_le^{-iE_lt/\hbar}.
+\end{equation}
+% Source PDF 26
+\origpage{40}%
+Multiplying $u^*_me^{iE_mt/\hbar}$ and integrating over the space coordinates, we obtain the differential equation
+\begin{equation}
+\dot c_m = \sum_k(1/i\hbar)\langle m|H_I(t)|k\rangle e^{i(E_m-E_k)t/\hbar}c_k(t).
+\end{equation}
+Suppose only state $l$ is populated when the time-dependent perturbation is turned on at $t = 0$; then
+\begin{equation}
+c_k(0) = \delta_{kl}.
+\end{equation}
+We may then approximate $c_m$ by
+\begin{equation}
+c^{(1)}_m(t) = \frac{1}{i\hbar}\int_0^tdt'\langle m|H_I(t')|l\rangle e^{i(E_m-E_l)t'/\hbar}.
+\end{equation}
+If $c^{(1)}_m$ vanishes for some reason or if a better approximation is called for, we use
+\begin{equation}
+c_m\simeq c^{(1)}_m + c^{(2)}_m,
+\end{equation}
+where
+\begin{equation}
+\begin{split}
+c^{(2)}_m(t) &= \frac{1}{i\hbar}\sum_n\int_0^tdt''\langle m|H_I(t'')|n\rangle e^{i(E_m-E_n)t''/\hbar}c^{(1)}_n(t'')\\
+&= \frac{1}{(i\hbar)^2}\sum_n\int_0^tdt''\int_0^{t''}dt'\langle m|H_I(t'')|n\rangle e^{i(E_m-E_n)t''/\hbar}\langle n|H_I(t')|l\rangle e^{i(E_n-E_l)t'/\hbar},
+\end{split}
+\end{equation}
+and so on.
+
+When we are dealing with the emission and absorption of a photon by an atom, we may work with just $c^{(1)}_m$. The time-dependent potential $H_I$ can be written as
+\begin{equation}
+H_I(t) = H'_Ie^{\mp i\omega t}\qquad\text{for}\qquad\begin{Bmatrix}\text{absorption}\\ \text{emission}\end{Bmatrix},
+\end{equation}
+where $H'_I$ is a time-independent operator. Hence
+\begin{equation}
+c^{(1)}_m = \frac{1}{i\hbar}\langle m|H'_I|l\rangle\int_0^tdt'e^{i(E_m-E_l\mp\hbar\omega)t'/\hbar}.
+\end{equation}
+We can readily perform the time integration and obtain
+\begin{equation}
+|c^{(1)}_m(t)|^2 = (2\pi/\hbar)|\langle m|H'_I|l\rangle|^2t\,\delta(E_m - E_l\mp\hbar\omega),
+\end{equation}
+where we have used
+\begin{equation}
+\lim_{\alpha\to\infty}\frac1\pi\frac{\sin^2\alpha x}{\alpha x^2} = \delta(x).
+\end{equation}
+Note that the transition probability per unit time is $|c^{(1)}_m(t)|^2/t$, which is independent of $t$.
+
+Let us now apply our formalism to emission processes. The photon states allowed by the periodic boundary conditions form a continuous energy spectrum as the normalization volume becomes infinite (cf. Eq.~2.11). For a photon emitted into a solid angle element $d\Omega$, the number of allowed states in an energy interval $[\hbar\omega, \hbar(\omega + d\omega)]$ can be written as $\rho_{\hbar\omega,d\Omega}d(\hbar\omega)$, where
+\begin{equation}
+\rho_{\hbar\omega,d\Omega} = \frac{V|\vect k|^2d|\vect k|\,d\Omega}{(2\pi)^3d(\hbar\omega)} = \frac{V\omega^2d\Omega}{(2\pi)^3\hbar c^3}.
+\end{equation}
+\origpage{41}%
+So for the transition probability per unit time into a solid angle element $d\Omega$ we obtain the famous \emph{Golden Rule}
+\begin{equation}
+\begin{split}
+w_{d\Omega} &= \int(|c^{(1)}_m|^2/t)\rho_{\hbar\omega,d\Omega}\,d(\hbar\omega)\\
+&= (2\pi/\hbar)|\langle m|H'_I|l\rangle|^2\rho_{\hbar\omega,d\Omega},
+\end{split}
+\end{equation}
+where $\hbar\omega$ must satisfy
+\begin{equation}
+E_m - E_l + \hbar\omega = 0.
+\end{equation}
+
+\runin{Spontaneous emission in the dipole approximation.} In the case of spontaneous emission, an atomic state $A$ makes a radiative transition to a state $B$ in the absence of any incident electromagnetic wave. The matrix element $\langle B|H'_I|A\rangle$ in this case is just (2.99) with $e^{i\omega t}$ omitted and $n_{\ka}$ set equal to zero. Hence for $w_{d\Omega}$ we obtain
+\begin{equation}
+w_{d\Omega} = \frac{2\pi}{\hbar}\frac{e^2\hbar}{2m^2\omega V}\left|\sum_i\langle B|e^{-i\vect k\cdot\vect x_i}\bfsym\epsilon^{(\alpha)}\cdot\vect p_i|A\rangle\right|^2\frac{V\omega^2d\Omega}{(2\pi)^3\hbar c^3},
+\end{equation}
+where $\omega$ satisfies the energy conservation $E_A = E_B + \hbar\omega$. The normalization volume $V$ cancels out as it should.
+
+In a typical atomic transition in the optical region the wavelength of the emitted photon is much greater than the linear dimension of the atom:
+\begin{equation}
+\lambdabar_{\text{photon}} = 1/|\vect k|\gg r_{\text{atom}},
+\end{equation}
+since $\lambdabar_{\text{photon}}$ is typically of the order of several thousand angstrom units whereas the atomic radius is of the order of one angstrom unit. This means that we can replace
+\begin{equation}
+e^{-i\vect k\cdot\vect x_i} = 1 - i\vect k\cdot\vect x_i - (\vect k\cdot\vect x_i)^2/2 + \cdots
+\end{equation}
+by its leading term 1. It turns out that the spin-magnetic-moment interaction is also negligible. To see this, just note that the matrix element of $(e/mc)\bfsym\epsilon^{(\alpha)}\cdot\vect p_i$ is larger than that of $(e\hbar/2mc)\bfsym\sigma_i\cdot(\vect k\times\bfsym\epsilon^{(\alpha)})$, again by $\lambdabar_{\text{photon}}/r_{\text{atom}}$, since the matrix element of $\vect p_i$ is of the order of $\hbar/r_{\text{atom}}$. An approximation in which only the $\bfsym\epsilon^{(\alpha)}\cdot\vect p_i$ term is kept is called the electric dipole ($E1$) approximation.
+
+To further simplify the problem let us assume that only one of the atomic electrons participates in spontaneous emission, as in the case of a hydrogen-like atom (an atom in which there is only one valence electron).\fn{Many of the results we derive for one-electron atoms can readily be generalized to many-electron atoms.} Omitting the sum over $i$ we have
+\begin{equation}
+w_{d\Omega} = \frac{e^2\omega}{8\pi^2m^2\hbar c^3}|\langle B|\vect p|A\rangle\cdot\bfsym\epsilon^{(\alpha)}|^2d\Omega.
+\end{equation}
+Meanwhile, using the commutation relation between $\vect p^2$ and $\vect x$,
+\begin{equation}
+[\vect p^2, \vect x] = -2i\hbar\vect p,
+\end{equation}
+% Source PDF 27
+\origpage{42}%
+we can rewrite the matrix element $\langle B|\vect p|A\rangle$ as follows:
+\begin{equation}
+\begin{split}
+\langle B|\vect p|A\rangle &= \left\langle B\left|\frac{im}{\hbar}[H_0, \vect x]\right|A\right\rangle\\
+&= \frac{im(E_B - E_A)}{\hbar}\langle B|\vect x|A\rangle\\
+&= -im\omega\vect x_{BA}.
+\end{split}
+\end{equation}
+This matrix element is precisely what we would directly compute if the interaction Hamiltonian were replaced as follows:
+\begin{equation}
+-\frac{e\vect A\cdot\vect p}{mc}\to-\frac ec\vect x\cdot\pd{\vect A}{t} = -e\vect x\cdot\vect E,
+\end{equation}
+provided that we again kept only the leading term in the plane-wave expansion of $\vect E$. The origin of the term ``electric dipole transition'' is now evident.
+
+The angular momentum selection rule for $E1$ is
+\begin{equation}
+|J_B - J_A| = 1, 0;\qquad\text{no }0\to0.
+\end{equation}
+To derive this we first note that the components of $\vect x$ can be rearranged as follows:
+\begin{equation}
+\begin{gathered}
+V^{\pm1} = \mp\frac{1}{\sqrt2}(x\pm iy) = r\sqrt{\frac{4\pi}{3}}Y_1^{\pm1},\\
+V^0 = z = r\sqrt{\frac{4\pi}{3}}Y_1^0.
+\end{gathered}
+\end{equation}
+Then the Wigner-Eckart theorem gives
+\begin{equation}
+\langle J_B, m_B|V^q|J_A, m_A\rangle = \frac{1}{\sqrt{2J_A+1}}\langle J_A1m_Aq|J_Bm_B\rangle\langle B\|V^q\|A\rangle,
+\end{equation}
+where $\langle J_A1m_Aq|J_Bm_B\rangle$ is a Clebsch-Gordan coefficient.\fn{Those who are unfamiliar with the Wigner-Eckart theorem and Clebsch-Gordan coefficients may consult Merzbacher (1961), Chapter~22; Messiah (1962), Chapter~13.} The condition that the Clebsch-Gordan coefficient shall not vanish leads immediately to the angular momentum selection rule (2.126). Physically this selection rule is a consequence of the fact that one unit of angular momentum is carried away by the spin of the emitted photon in an $E1$ transition.
+
+We also must consider the parity selection rule: parity change ``yes.'' To prove this merely note that
+\begin{equation}
+\begin{split}
+\langle B|\vect x|A\rangle &= -\langle B|\Pi^{-1}\vect x\Pi|A\rangle\\
+&= -\Pi_B\Pi_A\langle B|\vect x|A\rangle,
+\end{split}
+\end{equation}
+where $\Pi$ and $\Pi_{A,B}$ stand for the parity operator and its eigenvalue.
+
+Equation (2.122) can also be written as
+\begin{equation}
+w_{d\Omega} = \frac{e^2\omega^3}{8\pi^2\hbar c^3}|\vect x_{BA}|^2\cos^2\Theta^{(\alpha)}\,d\Omega,
+\end{equation}
+where we have defined the angle $\Theta^{(\alpha)}$ by
+\begin{equation}
+\cos\Theta^{(\alpha)} = |\vect x_{BA}\cdot\bfsym\epsilon^{(\alpha)}|/|\vect x_{BA}|.
+\end{equation}
+\origpage{43}%
+Note that
+\begin{equation}
+\begin{split}
+|\vect x_{BA}|^2 &= |x_{BA}|^2 + |y_{BA}|^2 + |z_{BA}|^2\\
+&= \left|-\frac{(x_{BA} + iy_{BA})}{\sqrt2}\right|^2 + \left|\frac{x_{BA} - iy_{BA}}{\sqrt2}\right|^2 + |z_{BA}|^2.
+\end{split}
+\end{equation}
+So far we have been concerned with a radiative transition in which a photon with definite $\vect k$, $\alpha$ is emitted. We must now sum over two independent polarization states for given $\vect k$ and integrate over all propagation directions. From Fig.~\ref{fig:2-1} it is evident that
+\begin{equation}
+\cos\Theta^{(1)} = \sin\theta\cos\phi,\qquad\cos\Theta^{(2)} = \sin\theta\sin\phi.
+\end{equation}
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-1}
+  \caption{The orientation of $\vect x_{BA}$.}\label{fig:2-1}
+\end{figure}
+The sum over the two polarization states just gives $\sin^2\theta$. Integrating over all possible propagation directions with the direction of $\vect x_{BA}$ fixed in space, we obtain
+\begin{equation}
+2\pi\int_{-1}^1\sin^2\theta\,d(\cos\theta) = 8\pi/3.
+\end{equation}
+Finally, for the integrated transition probability for spontaneous emission we have
+\begin{equation}
+\begin{split}
+w &= \frac{e^2\omega^3}{3\pi\hbar c^3}|\vect x_{BA}|^2\\
+&= \left(\frac{e^2}{4\pi\hbar c}\right)\frac43\frac{\omega^3}{c^2}|\vect x_{BA}|^2,
+\end{split}
+\end{equation}
+with $(e^2/4\pi\hbar c)\simeq1/137$. Note that the dimension of $w$ is $(\text{time})^{-1}$ as expected. This expression was obtained prior to the advent of quantum field theory by W.~Heisenberg, who used the correspondence principle.
+
+In order to compute the mean lifetime $\tau$ of state $A$ we must sum the transition probabilities into all possible final states allowed by the selection rule and energy conservation:
+\begin{equation}
+1/\tau_A = \sum_iw_{A\to B_i}.
+\end{equation}
+In particular, it is important to sum over the magnetic quantum number of the final state.
+
+As a concrete example, we may mention that the mean lifetime of a radiative $E1$ transition from the state having the quantum numbers $(n, l, m)$ to the state having $(n', l', m')$ where $m' = m, m\pm1$, is given by the reciprocal\fn{See Merzbacher (1961), p.~481, for a detailed derivation of this formula.} of
+\begin{multline}
+\sum_{m'}w[(nlm)\to(n'l'm')]\\
+= \frac{e^2\omega^3}{3\pi\hbar c^3}\begin{Bmatrix}(l+1)/(2l+1)\\ l/(2l+1)\end{Bmatrix}\left|\int_0^\infty R_{n'l'}(r)R_{nl}(r)r^3dr\right|^2\qquad\text{for}\qquad l' = \begin{Bmatrix}l+1\\ l-1\end{Bmatrix}
+\end{multline}
+% Source PDF 28
+\origpage{44}%
+where $R_{nl}(r)$ is the normalized radial wave function of a hydrogen-like atom characterized by $n$ and $l$. Note that the lifetime is independent of $m$. This result, which can be proved using the orthogonality properties of the Clebsch-Gordan coefficients (cf. Eq.~2.128), is reasonable in view of rotational invariance; the lifetime of an excited state in the absence of an external field should not depend on its orientation in space. In general, because the lifetime of an isolated state is independent of its $m$ value, in computing the lifetime we can either sum over \emph{just the final} magnetic quantum numbers for a fixed initial magnetic quantum number or sum over \emph{both} the \emph{initial and} the \emph{final} magnetic quantum numbers and divide by the multiplicity of the initial state. For instance, in (2.137) we are free to make the replacement
+\begin{equation}
+\sum_{m'}\to\frac{1}{2J+1}\sum_{m'}\sum_m,
+\end{equation}
+where $J$ (in this case, just $l$) is the angular momentum of the decaying state.
+
+As an application of (2.137) we may compute the lifetime of the $2p$ state of the hydrogen atom which decays into the ground ($1s$) state. The radial wave functions are
+\begin{equation}
+R_{nl} = \frac{1}{\sqrt{24a_0^3}}\frac{r}{a_0}e^{-r/2a_0}\qquad\text{and}\qquad R_{n'l'} = \frac{2}{\sqrt{a_0^3}}e^{-r/a_0},
+\end{equation}
+where $a_0$ is the Bohr radius. We obtain
+\begin{equation}
+\tau(2p\to1s) = 1.6\times10^{-9}\text{ sec}.
+\end{equation}
+The mean lifetimes of other excited states of the hydrogen atom are tabulated in the literature.\fn{Bethe and Salpeter (1957), p.~266.} In general, the lifetime of an excited hydrogen-like atom goes up with increasing $n$, roughly as $n^3$ for a fixed value of $l$, and as
+\begin{equation}
+\tau_n\propto\left(\sum_l\frac{(2l+1)}{n^5}\right)^{-1}\sim n^{4.5}
+\end{equation}
+for the average over $l$.
+
+Occasionally the symmetry of atomic states may be such that the electric dipole emission of a photon is forbidden. This occurs when $\vect x_{BA} = 0$ for every state $B$ with an energy lower than $A$. It is then necessary to go back to the plane-wave expansion (2.121) and take seriously the term $\vect k\cdot\vect x$ which we previously ignored. The matrix element we must evaluate can be decomposed as follows:
+\begin{equation}
+\begin{split}
+\langle B|(\vect k\cdot\vect x)(\bfsym\epsilon^{(\alpha)}\cdot\vect p)|A\rangle &= \tfrac12\langle B|(\vect k\cdot\vect x)(\bfsym\epsilon^{(\alpha)}\cdot\vect p) + (\vect k\cdot\vect p)(\bfsym\epsilon^{(\alpha)}\cdot\vect x)|A\rangle\\
+&\quad + \tfrac12\langle B|(\vect k\cdot\vect x)(\bfsym\epsilon^{(\alpha)}\cdot\vect p) - (\vect k\cdot\vect p)(\bfsym\epsilon^{(\alpha)}\cdot\vect x)|A\rangle.
+\end{split}
+\end{equation}
+The first term can be rewritten using
+\begin{equation}
+\tfrac12[(\vect k\cdot\vect x)(\bfsym\epsilon^{(\alpha)}\cdot\vect p) + (\vect k\cdot\vect p)(\bfsym\epsilon^{(\alpha)}\cdot\vect x)] = \tfrac12\vect k\cdot(\vect x\vect p + \vect p\vect x)\cdot\bfsym\epsilon^{(\alpha)},
+\end{equation}
+where $\vect x\vect p + \vect p\vect x$ is a symmetric dyadic. The radiative transition due to this term is known as an \emph{electric quadrupole} ($E2$) transition since
+\begin{equation}
+\vect x\vect p + \vect p\vect x = (im/\hbar)[H_0, \vect x\vect x],
+\end{equation}
+\origpage{45}%
+and
+\begin{equation}
+\frac{\vect k}{2}\cdot\langle B|\vect x\vect p + \vect p\vect x|A\rangle\cdot\bfsym\epsilon^{(\alpha)} = -\frac{im\omega}{2}\vect k\cdot\langle B|\vect x\vect x|A\rangle\cdot\bfsym\epsilon^{(\alpha)}.
+\end{equation}
+Because of the transversality condition $\vect k\cdot\bfsym\epsilon^{(\alpha)} = 0$, it is legitimate to replace $\vect x\vect x$ by its traceless part whose individual components are
+\begin{equation}
+T_{ij} = x_ix_j - (\delta_{ij}/3)|\vect x|^2.
+\end{equation}
+Note that it has five independent components which can be written as linear combinations of $Y_2^m$. It then follows from the Wigner-Eckart theorem that the angular momentum selection rule for an $E2$ transition is
+\begin{equation}
+|J_B - J_A|\le2\le J_B + J_A.
+\end{equation}
+
+The second term in (2.142) can be written as follows:
+\begin{equation}
+(\vect k\cdot\vect x)(\bfsym\epsilon^{(\alpha)}\cdot\vect p) - (\vect k\cdot\vect p)(\bfsym\epsilon^{(\alpha)}\cdot\vect x) = (\vect k\times\bfsym\epsilon^{(\alpha)})\cdot(\vect x\times\vect p).
+\end{equation}
+Now $\vect k\times\bfsym\epsilon^{(\alpha)}$ is the leading term in the plane-wave expansion of the magnetic field $\vect B$ while $\vect x\times\vect p$ is just the orbital angular momentum operator of the atomic electron which gives the orbital magnetic moment operator when combined with $e/(2mc)$. Hence the radiative transition due to this term is called a \emph{magnetic dipole} ($M1$) \emph{transition}. Together with this term we should consider the term from the spin magnetic moment interaction (2.95) $(e\hbar/2mc)\,\bfsym\sigma\cdot(\vect k\times\bfsym\epsilon^{(\alpha)})$, which is of the same order. The angular momentum selection rule for an $M1$ transition is $|J_B - J_A|\le1$, no $0\to0$, just as in the $E1$ case. In contrast to an $E1$ transition, the parity of the atomic states changes neither in an $M1$ nor in an $E2$ transition.
+
+We can treat higher multipole transitions by considering the higher powers of $\vect k\cdot\vect x$ in (2.121). However, it is better to use a formalism that employs \emph{vector spherical harmonics}, a more powerful technique based on an expansion of $\bfsym\epsilon^{(\alpha)}e^{i\vect k\cdot\vect x}$ in terms of the eigenfunctions of the angular momentum operator of the radiation field. We shall not discuss this method; it is treated in standard textbooks on nuclear physics.\fn{Consult, for example, Blatt and Weisskopf (1952), Chapter~12.}
+
+The atomic states for which electric dipole transitions are forbidden have long lifetimes. In contrast to the lifetime of order $10^{-8}$ sec characteristic of a typical $E1$ transition, the lifetimes of typical $M1$ or $E2$ transitions are of the order of $10^{-3}$ sec, roughly $(\lambdabar/r_{\text{atom}})^2$ times the typical $E1$ lifetime, as expected. As an example in which $E1$, $M1$, $E2$, etc., are all forbidden for practical purposes, we may mention the radiative transition between the metastable $2s$ state and the ground ($1s$) state of the hydrogen atom. For this transition $E1$ is forbidden by parity, the $M1$ matrix element vanishes when the nonrelativistic wave functions are used, and $E2$ and all other higher multipole transitions are forbidden by angular momentum conservation. Its decay mode turns out to be the simultaneous emission of two photons which can be calculated to be $\frac17$ sec (cf. Problem 2--6). Note that this lifetime is extremely long compared to the lifetime of the $2p$ state, $1.6\times10^{-9}$ sec.
+% Source PDF 29
+\origpage{46}%
+\runin{Planck's radiation law.} We wish to conclude this section with a derivation of Planck's radiation law from the point of view of quantum field theory. Suppose we have atoms and a radiation field which can freely exchange energy by the reversible process
+\begin{equation}
+\mathrm A\rightleftarrows\gamma + \mathrm B
+\end{equation}
+in such a way that thermal equilibrium is established. If the populations of the upper and lower atomic levels are denoted by $N(A)$ and $N(B)$ respectively, we have the equilibrium condition
+\begin{gather}
+N(B)w_{\text{abs}} = N(A)w_{\text{emis}},\\
+\frac{N(B)}{N(A)} = \frac{e^{-E_B/kT}}{e^{-E_A/kT}} = e^{\hbar\omega/kT},
+\end{gather}
+where $w_{\text{abs}}$ and $w_{\text{emis}}$ are respectively the transition probabilities for $B + \gamma\to A$ and $A\to B + \gamma$. According to (2.96), (2.99), and (2.114) we have
+\begin{equation}
+\frac{w_{\text{emis}}}{w_{\text{abs}}} = \frac{(n_{\ka} + 1)|\sum_i\langle B|e^{-i\vect k\cdot\vect x_i}\bfsym\epsilon^{(\alpha)}\cdot\vect p_i|A\rangle|^2}{n_{\ka}|\sum_i\langle A|e^{i\vect k\cdot\vect x_i}\bfsym\epsilon^{(\alpha)}\cdot\vect p_i|B\rangle|^2}.
+\end{equation}
+But
+\begin{equation}
+\langle B|e^{-i\vect k\cdot\vect x_i}\bfsym\epsilon^{(\alpha)}\cdot\vect p_i|A\rangle = \langle A|\vect p_i\cdot\bfsym\epsilon^{(\alpha)}e^{i\vect k\cdot\vect x_i}|B\rangle^* = \langle A|e^{i\vect k\cdot\vect x_i}\bfsym\epsilon^{(\alpha)}\cdot\vect p_i|B\rangle^*.
+\end{equation}
+Hence
+\begin{equation}
+\frac{N(B)}{N(A)} = \frac{w_{\text{emis}}}{w_{\text{abs}}} = \frac{n_{\ka} + 1}{n_{\ka}}.
+\end{equation}
+Using (2.151) and (2.154) we obtain
+\begin{equation}
+n_{\ka} = \frac{1}{e^{\hbar\omega/kT} - 1}.
+\end{equation}
+
+All this is for photon states which satisfy $\hbar\omega = E_A - E_B$. Suppose the radiation field is enclosed by ``black'' walls which are made up of various kinds of atoms and are capable of absorbing and re-emitting photons of any energy. The energy of the radiation field, per volume, in the angular frequency interval $(\omega, \omega + d\omega)$ is given by (cf. Eq.~2.116)
+\begin{equation}
+\begin{split}
+U(\omega)\,d\omega &= \frac{1}{L^3}\left(\frac{\hbar\omega}{e^{\hbar\omega/kT} - 1}\right)2\left(\frac{L}{2\pi}\right)^34\pi k^2\,dk\\
+&= \frac{8\pi\hbar}{c^3}\left(\frac{\omega}{2\pi}\right)^3\left(\frac{1}{e^{\hbar\omega/kT} - 1}\right)d\omega.
+\end{split}
+\end{equation}
+The energy distribution per frequency per volume is
+\begin{equation}
+U(\nu) = U(\omega)\frac{d\omega}{d\nu} = \frac{8\pi h\nu^3}{c^3}\frac{1}{e^{h\nu/kT} - 1}.
+\end{equation}
+This is Planck's famous law which opened up the twentieth-century physics of the quantum domain.
+\origpage{47}%
+
+It is instructive to compare our derivation of Planck's law with Einstein's 1917 derivation.\fn{See, for example, Kittel (1958), pp.~175--176.} They are both based on thermal equilibrium between the atoms and the radiation field. In Einstein's derivation the principle of detailed balance is \emph{explicitly} invoked; by contrast, in our derivation the physics of detailed balance is contained in (2.153) which is an automatic consequence of the hermiticity of the Hamiltonian used in the quantum theory of radiation. Note also that in our derivation we do not distinguish between the contributions from spontaneous emission and induced emission.
+
+Although our attention has been focused in this section on the radiative transitions between two atomic states, the techniques we have acquired can readily be applied to a host of other phenomena. For instance, the reader may calculate the cross section for the photoelectric effect (Problem 2--4) or the lifetime of the $\Sigma^0$ hyperon (Problem 2--5):
+\[
+\Sigma^0\xrightarrow{M1}\Lambda + \gamma.
+\]
+
+\section{Rayleigh scattering, Thomson scattering, and the Raman effect}
+
+\runin{Kramers-Heisenberg formula.} Let us now examine the field-theoretic treatment of the scattering of photons by atomic electrons. Before the scattering, the atom is in state $A$, and the incident photon is characterized by $(\vect k, \bfsym\epsilon^{(\alpha)})$. After the scattering, the atom is left in state $B$, and the outgoing photon is characterized by $(\vect k', \bfsym\epsilon^{(\alpha')})$. For simplicity let us again consider a one-electron atom and neglect the spin-magnetic-moment interaction.
+
+The interaction Hamiltonian (2.94) is made up of a linear $(\vect A\cdot\vect p)$ term and a quadratic $(\vect A\cdot\vect A)$ term. Since $\vect A$ changes the number of photons by one, $\vect A\cdot\vect p$ makes no contribution in first order to a scattering process in which there is no \emph{net} change in the number of photons. On the other hand, the $\vect A\cdot\vect A$ term contains $aa^\dagger$, $a^\dagger a$, $aa$, and $a^\dagger a^\dagger$, the first two of which \emph{do} give nonvanishing contributions provided that $a^\dagger$ and $a$, respectively, represent the creation operator for $(\vect k', \alpha')$ and the annihilation operator for $(\vect k, \alpha)$, e.g., $\langle\vect k', \alpha'|a_{\ka}a^\dagger_{\vect k',\alpha'}|\vect k, \alpha\rangle = 1$. Hence
+\begin{equation}
+\begin{split}
+\langle B; \vect k', \bfsym\epsilon^{(\alpha')}|H_{\text{int}}|A; \vect k, \bfsym\epsilon^{(\alpha)}\rangle
+&= \left\langle B; \vect k', \bfsym\epsilon^{(\alpha')}\left|\frac{e^2}{2mc^2}\vect A(\vect x, t)\cdot\vect A(\vect x, t)\right|A; \vect k, \bfsym\epsilon^{(\alpha)}\right\rangle\\
+&= \left\langle B; \vect k', \bfsym\epsilon^{(\alpha')}\left|\frac{e^2}{2mc^2}(a_{\ka}a^\dagger_{\vect k',\alpha'} + a^\dagger_{\vect k',\alpha'}a_{\ka})\frac{c^2\hbar}{2V\sqrt{\omega\omega'}}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}\right.\right.\\
+&\qquad\times\exp[i(\vect k - \vect k')\cdot\vect x - i(\omega - \omega')t]\biggr|A; \vect k, \bfsym\epsilon^{(\alpha)}\biggr\rangle\\
+&= \frac{e^2}{2mc^2}\frac{c^2\hbar}{2V\sqrt{\omega\omega'}}2\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}\exp[-i(\omega - \omega')t]\langle B|A\rangle,
+\end{split}
+\end{equation}
+% Source PDF 30
+\origpage{48}%
+where we have replaced $e^{i\vect k\cdot\vect x}$ and $e^{-i\vect k'\cdot\vect x}$ by 1, since in the long-wave approximation the atomic electron may be assumed to be situated at the origin. For the first-order transition amplitude $c^{(1)}(t)$ we have
+\begin{equation}
+c^{(1)}(t) = \frac{1}{i\hbar}\frac{e^2}{2mc^2}\frac{c^2\hbar}{2V\sqrt{\omega\omega'}}2\delta_{AB}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}\int_0^t\exp[i(\hbar\omega' + E_B - \hbar\omega - E_A)t_1/\hbar]\,dt_1,
+\end{equation}
+with $\omega = |\vect k|c$ and $\omega' = |\vect k'|c$ as usual.
+
+Although the $\vect A\cdot\vect p$ term makes no contribution in first order, the $\vect A\cdot\vect p$ term taken \emph{twice} is of the same order as the $\vect A\cdot\vect A$ term, so far as powers of $e$ are concerned. Therefore we must treat a double $\vect A\cdot\vect p$ interaction and a single $\vect A\cdot\vect A$ interaction simultaneously. The $\vect A\cdot\vect p$ interaction acting at $t_1$ can either annihilate the incident photon $(\vect k, \alpha)$ or create the outgoing photon $(\vect k', \alpha')$. When the $\vect A\cdot\vect p$ interaction acts again at a time $t_2$ which is later than $t_1$ it must necessarily create the outgoing photon $(\vect k', \alpha')$ if the outgoing photon has not yet been created. Otherwise we would end up with a zero matrix element. On the other hand, if the outgoing photon has already been created but the incoming photon has not yet been annihilated, the $\vect A\cdot\vect p$ interaction acting at $t_2 > t_1$ must annihilate the incoming photon $(\vect k, \alpha)$. Between $t_1$ and $t_2$ the atom is in state $I$ which is, in general, different from $A$ and $B$. To summarize, two types of intermediate states are possible. In the first type the atom is in state $I$ and no photons are present. In the second type the atom is in state $I$ and both the incident and the outgoing photon are present.\fn{Strictly speaking, we should also consider the case where $I$ stands for a continuum state. The relevant matrix element then corresponds to a photo-effect matrix element (cf. Problem 2--4). In practice such ``distant'' intermediate states are not important because the energy denominators become large (cf. Eq.~2.160 below).}
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-2}
+  \caption{Space-time diagram for scattering of light.}\label{fig:2-2}
+\end{figure}
+
+All this can best be visualized if we draw a space-time diagram (Feynman diagram) in which a solid line represents the atom, and a wavy line represents a photon. Time is assumed to run upward (Fig.~\ref{fig:2-2}). For a type 1 process, represented by Fig.~\ref{fig:2-2}(a), the atomic state $A$ first absorbs the incident photon at $t_1$ and becomes state $I$; subsequently at $t_2$ the atomic state $I$ emits the outgoing photon and changes
+\origpage{49}%
+into state $B$. For a type 2 process, represented by Fig.~\ref{fig:2-2}(b), state $A$ first emits the outgoing photon at $t_1$ and changes into state $I$; subsequently at $t_2$ state $I$ absorbs the incident photon (which has not yet been annihilated) and becomes state $B$. In contrast, the lowest-order $\vect A\cdot\vect A$ interaction, discussed earlier, is represented by Fig.~\ref{fig:2-2}(c) (``seagull graph'').
+
+As emphasized in the previous section, the emission and absorption of a photon by an atomic electron are equivalent to interactions of the atomic electron with the time-dependent potentials (2.102). Using this rule, we can readily write down the second-order transition amplitude $c^{(2)}(t)$ as follows:
+\begin{equation}
+\begin{split}
+c^{(2)}(t) &= \frac{1}{(i\hbar)^2}\frac{c^2\hbar}{2V\sqrt{\omega\omega'}}\left(-\frac{e}{mc}\right)^2\int_0^tdt_2\int_0^{t_2}dt_1\\
+&\quad\times\Bigl[\sum_I\langle B|\vect p\cdot\bfsym\epsilon^{(\alpha')}|I\rangle\exp[i(E_B - E_I + \hbar\omega')t_2/\hbar]\\
+&\qquad\times\langle I|\vect p\cdot\bfsym\epsilon^{(\alpha)}|A\rangle\exp[i(E_I - E_A - \hbar\omega)t_1/\hbar]\\
+&\quad+\sum_I\langle B|\vect p\cdot\bfsym\epsilon^{(\alpha)}|I\rangle\exp[i(E_B - E_I - \hbar\omega)t_2/\hbar]\\
+&\qquad\times\langle I|\vect p\cdot\bfsym\epsilon^{(\alpha')}|A\rangle\exp[i(E_I - E_A + \hbar\omega')t_1/\hbar]\Bigr]\\
+&= -\frac{c^2\hbar}{i\hbar2V\sqrt{\omega\omega'}}\left(\frac{e}{mc}\right)^2\sum_I\left(\frac{(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}}{E_I - E_A - \hbar\omega} + \frac{(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}}{E_I - E_A + \hbar\omega'}\right)\\
+&\quad\times\int_0^tdt_2\exp[i(E_B - E_A + \hbar\omega' - \hbar\omega)t_2/\hbar],
+\end{split}
+\end{equation}
+where we have made the dipole approximation and ignored a term that depends on the artificial sudden turning of the perturbation (which is negligible if the energy conservation, $E_B - E_A + \hbar\omega' - \hbar\omega = 0$, is nearly satisfied). Combining $c^{(1)}(t)$ and $c^{(2)}(t)$, we have the transition probability
+\begin{multline}
+w_{d\Omega} = \int(|c^{(1)} + c^{(2)}|^2/t)\rho_{E,d\Omega}\,dE
+= \frac{2\pi}{\hbar}\left(\frac{c^2\hbar}{2V\sqrt{\omega\omega'}}\right)^2\left(\frac{e^2}{mc^2}\right)^2\frac{V}{(2\pi)^3}\frac{\omega'^2}{\hbar c^3}d\Omega\\
+\times\left|\delta_{AB}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')} - \frac1m\sum_I\left(\frac{(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}}{E_I - E_A - \hbar\omega} + \frac{(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}}{E_I - E_A + \hbar\omega'}\right)\right|^2.
+\end{multline}
+To obtain the differential cross section we must divide this transition probability by the flux density which is just $c/V$, since initially there is one photon in the normalization box of volume $V$. Finally, we have for the differential cross section
+\begin{multline}
+\frac{d\sigma}{d\Omega} = r_0^2\left(\frac{\omega'}{\omega}\right)\biggl|\delta_{AB}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')} - \frac1m\sum_I\biggl(\frac{(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}}{E_I - E_A - \hbar\omega}\\
++ \frac{(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}}{E_I - E_A + \hbar\omega'}\biggr)\biggr|^2,
+\end{multline}
+where $r_0$ stands for the classical radius of the electron, and
+\begin{equation}
+r_0 = \frac{e^2}{4\pi mc^2}\simeq\frac{1}{137}\frac{\hbar}{mc}\simeq2.82\times10^{-13}\text{ cm}.
+\end{equation}
+% Source PDF 31
+\origpage{50}%
+A formula equivalent to (2.162) was first obtained by H.\,A. Kramers and W.~Heisenberg using the correspondence principle in 1925; hence it is called the Kramers-Heisenberg formula.
+
+\runin{Rayleigh scattering.} There are certain special cases of (2.162) worth examining in detail. Let us first discuss the case in which $A = B$, $\hbar\omega = \hbar\omega'$. This situation corresponds to elastic scattering of light. It is also called Rayleigh scattering because this problem was treated classically by Lord Rayleigh. To simplify (2.162) we rewrite $\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}$, using the commutation relation between $\vect x$ and $\vect p$, the completeness of the intermediate states $I$, and (2.124):\fn{The intermediate states $I$ form a complete set only when we include the continuum states as well as the discrete (bound) states.}
+\begin{equation}
+\begin{split}
+\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')} &= \frac{1}{i\hbar}\sum_I[(\vect x\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA} - (\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect x\cdot\bfsym\epsilon^{(\alpha)})_{IA}]\\
+&= \frac{1}{m\hbar}\sum_I\frac{1}{\omega_{IA}}[(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA} + (\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}]
+\end{split}
+\end{equation}
+where $\omega_{IA} = (E_I - E_A)/\hbar$. We now see that the three terms in (2.162) combine so that
+\begin{equation}
+\begin{split}
+&\delta_{AA}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')} - \frac{1}{m\hbar}\sum_I\left[\frac{(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}}{\omega_{IA} - \omega} + \frac{(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}}{\omega_{IA} + \omega}\right]\\
+&\qquad= -\frac{1}{m\hbar}\sum_I\left[\frac{\omega(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}}{\omega_{IA}(\omega_{IA} - \omega)} - \frac{\omega(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}}{\omega_{IA}(\omega_{IA} + \omega)}\right].
+\end{split}
+\end{equation}
+Using the expansion $1/(\omega_{IA}\mp\omega)\simeq[1\pm(\omega/\omega_{IA})]/\omega_{IA}$, valid for small values of $\omega$, and
+\begin{equation}
+\begin{split}
+&\sum_I\frac{1}{\omega^2_{IA}}[(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA} - (\vect p\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}]\\
+&\qquad= m^2\sum_I[(\vect x\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect x\cdot\bfsym\epsilon^{(\alpha)})_{IA} - (\vect x\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect x\cdot\bfsym\epsilon^{(\alpha')})_{IA}]\\
+&\qquad= m^2([\vect x\cdot\bfsym\epsilon^{(\alpha')}, \vect x\cdot\bfsym\epsilon^{(\alpha)}])_{AA}\\
+&\qquad= 0,
+\end{split}
+\end{equation}
+we obtain the Rayleigh cross section for $\omega\ll\omega_{IA}$:
+\begin{equation}
+\begin{split}
+\frac{d\sigma}{d\Omega} &= \left(\frac{r_0}{m\hbar}\right)^2\omega^4\left|\sum_I\left(\frac{1}{\omega_{IA}}\right)^3[(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA} + (\vect p\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}]\right|^2\\
+&= \left(\frac{r_0m}{\hbar}\right)^2\omega^4\left|\sum_I\left(\frac{1}{\omega_{IA}}\right)[(\vect x\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect x\cdot\bfsym\epsilon^{(\alpha)})_{IA} + (\vect x\cdot\bfsym\epsilon^{(\alpha)})_{AI}(\vect x\cdot\bfsym\epsilon^{(\alpha')})_{IA}]\right|^2.
+\end{split}
+\end{equation}
+Thus we see that \emph{the scattering cross section at long wavelengths varies as the inverse fourth power of the wavelength} (Rayleigh's law). For atoms in ordinary colorless gases the light wave corresponding to a typical $\omega_{IA}$ is in the ultraviolet region.
+\origpage{51}%
+Hence the approximation $\omega\ll\omega_{IA}$ is good for $\omega$ in the visible optical region. This theory explains why the sky is blue and the sunset is red.
+
+\runin{Thomson scattering.} Let us now consider the opposite case in which the incident photon energy is much larger than the atomic binding energy. It is then legitimate to ignore the second and third term of (2.162), since $\hbar\omega({}=\hbar\omega')$ is much larger than $(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{AI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}/m$, so the scattering is due solely to the matrix element corresponding to the ``seagull graph'' (Fig.~\ref{fig:2-2}c). Now the $\delta_{AB}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}$ term is insensitive to the nature of the binding of the atomic electron. The cross section we compute in this case coincides with the cross section for the scattering of light by a free (unbound) electron, first obtained classically by J.\,J. Thomson:
+\begin{equation}
+\frac{d\sigma}{d\Omega} = r_0^2|\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}|^2.
+\end{equation}
+Note that this expression is independent of $\omega$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-3}
+  \caption{Polarization in Thomson scattering.}\label{fig:2-3}
+\end{figure}
+
+To study the polarization dependence of Thomson scattering we consider a coordinate system in which $\bfsym\epsilon^{(\alpha)}$ and $\vect k$ are taken along the $x$-and the $z$-axes respectively, as shown in Fig.~\ref{fig:2-3}. The orientation of $\vect k'$ is characterized by the spherical coordinate angles $\theta$ and $\phi$. The final polarization vector $\bfsym\epsilon^{(\alpha')}$ may be taken to be \emph{normal} to the shaded plane (the plane determined by $\vect k$ and $\vect k'$) for $\alpha' = 1$; $\bfsym\epsilon^{(\alpha')}$ with $\alpha' = 2$ must then lie \emph{in} the shaded plane. The Cartesian components of $\bfsym\epsilon^{(\alpha')}$ are given by
+\begin{equation}
+\bfsym\epsilon^{(\alpha')} = \begin{cases}(\sin\phi, -\cos\phi, 0) & \text{for }\alpha' = 1,\\ (\cos\theta\cos\phi, \cos\theta\sin\phi, -\sin\theta) & \text{for }\alpha' = 2.\end{cases}
+\end{equation}
+Hence
+\begin{equation}
+\frac{d\sigma}{d\Omega} = r_0^2\begin{cases}\sin^2\phi & \text{for }\alpha' = 1,\\ \cos^2\theta\cos^2\phi & \text{for }\alpha' = 2.\end{cases}
+\end{equation}
+% Source PDF 32
+\origpage{52}%
+For initially unpolarized photons we may either integrate (2.170) over the angle $\phi$ and divide by $2\pi$ or evaluate
+\begin{equation}
+\left(\frac{d\sigma}{d\Omega}\right)_{\text{unpolarized}} = \frac12\left[\frac{d\sigma}{d\Omega}(\phi = 0) + \frac{d\sigma}{d\Omega}\left(\phi = \frac\pi2\right)\right].
+\end{equation}
+The two procedures are completely equivalent. Note that even if the initial polarization vector is randomly oriented, the final photon emitted with $\cos\theta\ne\pm1$ is polarized, since the differential cross section is $r_0^2/2$ for $\bfsym\epsilon^{(\alpha')}$ normal to the plane determined by $\vect k$ and $\vect k'$ and $(r_0^2/2)\cos^2\theta$ for $\bfsym\epsilon^{(\alpha')}$ lying in the plane. It is remarkable that the polarization of the scattered photon is complete for $\theta = \pi/2$. We find, then, that a completely unpolarized light beam, when scattered through $90^\circ$, results in a 100\,\% linearly polarized beam whose polarization vector is normal to the plane determined by $\vect k$ and $\vect k'$.
+
+If the initial photon is polarized but the final photon polarization is not observed, we must sum over the two possible states of polarization. We have
+\begin{equation}
+\left.\frac{d\sigma}{d\Omega}\right|_{\substack{\text{final}\\ \text{polarization}\\ \text{summed}}} = r_0^2(\sin^2\phi + \cos^2\theta\cos^2\phi).
+\end{equation}
+If the initial photon is not polarized and the final photon polarization is not measured, we have
+\begin{equation}
+\left.\frac{d\sigma}{d\Omega}\right|_{\substack{\text{unpolarized;}\\ \text{final polarization}\\ \text{summed}}} = \frac{r_0^2}{2}(1 + \cos^2\theta).
+\end{equation}
+The total cross section for Thomson scattering is
+\begin{equation}
+\sigma_{\text{tot}} = \frac{8\pi r_0^2}{3} = 6.65\times10^{-25}\text{ cm}^2.
+\end{equation}
+As we emphasized earlier, this expression for the cross section is valid at photon energies much greater than the atomic binding energy. However, the foregoing derivation breaks down if the photon energy is so high that it actually becomes comparable to the rest energy of the electron. We must then take into account the relativistic nature of the electron, as we shall do in Section~4--4, discussing Compton scattering.
+
+The quantum-theoretic treatment of Rayleigh and Thomson scattering can be compared to the classical counterpart. The scattering of an electromagnetic wave can be visualized in classical mechanics by the following two-step process:
+\begin{enumerate}[label=\alph*),leftmargin=*,nosep]
+\item A bound electron oscillates when it is exposed to a time-dependent electric field.
+\item The oscillating charge in turn radiates an electromagnetic wave.
+\end{enumerate}
+For a model of the electron bound by a force obeying Hooke's law, the displacement $\vect x$ of the electron in the presence of an applied electric field $\vect E_0e^{-i\omega t}$ satisfies the differential equation
+\begin{equation}
+\ddot{\vect x} + \omega_0^2\vect x = (e/m)\vect E_0e^{-i\omega t},
+\end{equation}
+where $\omega_0$ is the characteristic angular frequency of the oscillator. Knowing that the acceleration of the electron is given by
+\begin{equation}
+\ddot{\vect x} = -\left(\frac em\right)\left(\frac{\omega^2}{\omega_0^2 - \omega^2}\right)\vect E_0e^{-i\omega t},
+\end{equation}
+\origpage{53}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-4}
+  \caption{(a) Stokes' line, (b) anti-Stokes' line.}\label{fig:2-4}
+\end{figure}
+we can readily compute the total scattering cross section in a straightforward manner.\fn{Panofsky and Phillips (1955), p.~326; Jackson (1962), pp.~602--604.} We obtain
+\begin{equation}
+\sigma_{\text{tot}} = \frac{8\pi r_0^2}{3}\frac{\omega^4}{(\omega_0^2 - \omega^2)^2}.
+\end{equation}
+For $\omega\ll\omega_0$ we have the $\omega^4$ dependence of (2.167), whereas for $\omega\gg\omega_0$ we recover the frequency independent cross section (2.174).
+
+\runin{The Raman effect.} The Kramers-Heisenberg formula (2.162) can also be applied to inelastic scattering of light in which $\omega\ne\omega'$ and $A\ne B$. In atomic physics this phenomenon is called the \emph{Raman effect} after C.\,V. Raman who observed a shift in the frequency of radiation scattered in liquid solutions, an effect predicted earlier by A.~Smekal. If the initial atomic state $A$ is the ground state, then the energy of the final photon $\hbar\omega'$ cannot be greater than the incident photon energy $\hbar\omega$ because $\hbar\omega + E_A = \hbar\omega' + E_B$ (Fig.~\ref{fig:2-4}a). This accounts for the presence of a \emph{Stokes' line} in atomic spectra, a spectral line more reddish than that of incident radiation. On the other hand, if the atom is in an excited state, $\omega'$ can be larger than $\omega$ (Fig.~\ref{fig:2-4}b). This leads to an \emph{anti-Stokes' line} which is more violet than the spectral line of the incident radiation.
+
+\section{Radiation damping and resonance fluorescence}
+
+The Kramers-Heisenberg formula we derived in the previous section is clearly inadequate if $\hbar\omega$ becomes equal to $E_I - E_A$ for some state $I$. The cross section according to (2.162) is then infinite, a phenomenon not observable in nature, of course. It is nevertheless true that the scattering cross section becomes very large and goes through a very sharp maximum in the neighborhood of $E_I - E_A = \hbar\omega$. This is a phenomenon known as resonance scattering of light or \emph{resonance fluorescence}.
+
+Where did our theory go wrong? When we use the second-order time-dependent perturbation theory, we assumed that the intermediate state $I$ is a stationary state with an infinitely long lifetime. In other words, we did not take into account the
+% Source PDF 33
+\origpage{54}%
+instability of state $I$ due to spontaneous emission. In this connection, it is amusing to note that the classical expression for the Rayleigh scattering cross section (2.177) also blows up for $\omega\approx\omega_0$. This catastrophe can be avoided by introducing a damping force in the differential equation (2.175) as follows:
+\begin{equation}
+\ddot{\vect x} + \gamma\dot{\vect x} + \omega_0^2\vect x = (e/m)\vect E_0e^{-i\omega t}.
+\end{equation}
+The scattering cross section is then given by
+\begin{equation}
+\sigma_{\text{tot}} = \frac{8\pi r_0^2}{3}\frac{\omega^4}{(\omega_0^2 - \omega^2)^2 + \gamma^2/4},
+\end{equation}
+which is large but finite at $\omega = \omega_0$. As we shall see in a moment, in the quantum-theoretic treatment the depletion of state $I$ due to spontaneous emission plays a role analogous to the damping force in the classical treatment; hence it is known as \emph{radiation damping}. The quantum theory of unstable states was first developed by V.\,F. Weisskopf and E.\,P. Wigner precisely in this connection.
+
+To simplify, let us assume that the initial atomic state $A$ is a stable (ground) state. As the light beam hits the atom, the coefficient $c_I(t)$ builds up because state $A$ makes a transition to state $I$ as it absorbs the incident photon. Mathematically the differential equation for $c_I(t)$ due to this absorption process is (cf. Eq.~2.107)
+\begin{equation}
+\dot c_I = \frac{1}{i\hbar}H^{(\text{abs})}_{IA}(t)c_Ae^{i(E_I-E_A)t/\hbar},
+\end{equation}
+where $H^{(\text{abs})}_{IA}(t)$ is the time-dependent matrix element characteristic of the photon absorption. But this is not the whole story. The amplitude $c_I(t)$ changes with time because of spontaneous emission even if state $I$ is left alone in the absence of any incident radiation. The probability of finding the excited state $I$ decreases with time as $e^{-\Gamma_It/\hbar}$, where $\Gamma_I = \hbar/\tau_I$, $\tau_I$ being the mean life of state $I$ given by (2.135) and (2.136). Since the amplitude for state $I$ must vary as $e^{-\Gamma_It/2\hbar}$ in the absence of any incident radiation, we can take into account the depletion of state $I$ by adding to the right-hand side of the differential equation (2.180) a new term as follows:
+\begin{equation}
+\dot c_I = \frac{1}{i\hbar}H^{(\text{abs})}_{IA}(t)c_Ae^{i(E_I-E_A)t/\hbar} - \frac{\Gamma_I}{2\hbar}c_I.
+\end{equation}
+The first term of (2.181) characterizes the growth of state $I$ due to the absorption of light, while the second term describes the depletion of state $I$ due to spontaneous emission. Admittedly our approach is somewhat phenomenological; a more rigorous justification of the second term will be given in Section~2--8 when we discuss the second-order level shift due to the emission and absorption of a virtual photon.
+
+We solve the differential equation (2.181) subject to the initial condition $c_I(0) = 0$, $c_A(0) = 1$. By direct substitution we find that the solution to this differential equation satisfying the above initial condition is
+\begin{equation}
+c^{(1)}_I(t) = \frac{H'_{IA}(\exp[-\Gamma_It/2\hbar] - \exp[i(E_I - E_A - \hbar\omega)t/\hbar])}{E_I - E_A - \hbar\omega - i\Gamma_I/2},
+\end{equation}
+where $H'_{IA}$ is the time-independent matrix element given by
+\begin{equation}
+H^{(\text{abs})}_{IA}(t) = H'_{IA}e^{-i\omega t} = -(e/mc)\langle I|c\sqrt{\hbar/2\omega V}\,\vect p\cdot\bfsym\epsilon^{(\alpha)}|A\rangle e^{-i\omega t}.
+\end{equation}
+\origpage{55}%
+The lowest-order probability for finding state $I$ is just $|c^{(1)}_I(t)|^2$. Note that, unlike (2.114) of Section~2--4, it is \emph{not} proportional to $t$ times $\delta(E_I - E_A - \hbar\omega)$ as $t\to\infty$. Whether (2.182) or (2.113) is the more realistic expression for describing a given absorption process depends on whether the lifetime of state $I$ is short or long compared to the observation time. From (2.182) we obtain
+\begin{equation}
+|c^{(1)}_I(\infty)|^2 = \frac{|H'_{IA}|^2}{(E_I - E_A - \hbar\omega)^2 + \Gamma_I^2/4}.
+\end{equation}
+State $I$ is found copiously in abundance when the resonance condition $E_I - E_A\approx\hbar\omega$ is satisfied. If (2.184) is regarded as a function of the incident photon energy $\hbar\omega$, it has the familiar Lorentz shape whose full width at half maximum is given by $\Gamma_I = \hbar/\tau_I$. When the atom is irradiated by a continuous spectrum of radiation, we expect an absorption line whose width corresponds in the energy scale to $\Gamma_I$, often called the \emph{natural width}. Using a similar argument, we can show that the frequency dependence of an emission line for an excited state $I$ returning to the ground state $A$ is also given by the same form, as we would expect from considerations based on equilibrium (Kirchhoff's law).\fn{The foregoing discussion of line width ignores the broadenings of spectral lines due to the Doppler effect and atomic collisions which, in many instances, are more important than the broadening due to spontaneous emission. However, our phenomenological treatment can easily be generalized to the case where the depletion of state $I$ is due to inelastic collisions. Compare our treatment with the discussion on absorption of radiation found in Dicke and Wittke (1960), pp.~273--275, where the main depletion is assumed to be due to atomic collisions rather than spontaneous emission.}
+
+Let us now return to the scattering problem. To compute the scattering cross section for $\gamma + A\to\gamma + B$, where $\hbar\omega\simeq E_I - E_A$ for some $I$, we must re-evaluate $c^{(2)}_B$ using our modified $c^{(1)}_I$ in the general formula (cf. Eq.~2.111).
+\begin{equation}
+c^{(2)}_B(t) = \frac{1}{i\hbar}\sum_I\int_0^tdt''\langle B|H_I(t'')|I\rangle e^{i(E_B-E_I)t''/\hbar}c^{(1)}_I(t'').
+\end{equation}
+For a sufficiently large value of $t$ we can omit the transient term $e^{-\Gamma_It/2\hbar}$ in (2.182). Denoting by $R$ those intermediate states $I$ for which the resonance condition $\hbar\omega\simeq E_I - E_A$ is satisfied, we obtain the second-order amplitude $c^{(2)}_B$ as follows:
+\begin{multline}
+c^{(2)}_B(t) = -\frac{1}{i\hbar}\left(-\frac{e}{mc}\right)^2\sum_R\frac{\langle B|c\sqrt{\hbar/2\omega'V}\,\vect p\cdot\bfsym\epsilon^{(\alpha')}|R\rangle\langle R|c\sqrt{\hbar/2\omega V}\,\vect p\cdot\bfsym\epsilon^{(\alpha)}|A\rangle}{E_R - E_A - \hbar\omega - i\Gamma_R/2}\\
+\times\int_0^tdt''\exp[i(E_B - E_A + \hbar\omega' - \hbar\omega)t''/\hbar] + \text{nonresonant terms},
+\end{multline}
+where the ``nonresonant terms'' stand for (2.160) except that in the sum over $I$ for the type 1 intermediate states those states ($R$) which satisfy the resonance condition are missing. We see that the only change necessary is the substitution
+\begin{equation}
+E_I\to E_I - i(\Gamma_I/2)
+\end{equation}
+% Source PDF 34
+\origpage{56}%
+for the type 1 intermediate states satisfying the resonance condition. Hence for any arbitrary $\omega$ we have the modified Kramers-Heisenberg formula
+\begin{multline}
+\frac{d\sigma}{d\Omega} = r_0^2\left(\frac{\omega'}{\omega}\right)\biggl|\delta_{AB}\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')}\\
+- \frac1m\sum_I\left[\frac{(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}}{E_I - E_A - \hbar\omega - i\Gamma_I/2} + \frac{(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{BI}(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{IA}}{E_I - E_A + \hbar\omega'}\right]\biggr|^2.
+\end{multline}
+In practice $\Gamma_I$ can be ignored except when $E_I - E_A\simeq\hbar\omega$.
+
+In general, the resonant amplitude is much larger than the sum of the nonresonant amplitudes. This is because the magnitude of the resonant amplitude is of the order of $\lambdabar = c/\omega$ (cf. Problem 2--8) while the magnitude of the nonresonant amplitude is of the order of $r_0$. Ignoring the nonresonant amplitudes, we can obtain a single-level resonance formula applicable to the scattering of light in the vicinity of a nondegenerate resonance state:
+\begin{equation}
+\frac{d\sigma}{d\Omega} = r_0^2\left(\frac{\omega'}{\omega}\right)\left(\frac{1}{m^2}\right)\frac{|(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{BR}|^2|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{RA}|^2}{(E_R - E_A - \hbar\omega)^2 + \Gamma_R^2/4}.
+\end{equation}
+It is amusing to note that this expression is identical with the probability of finding state $R$ formed by the absorption of photon $(\vect k, \alpha)$, multiplied by the spontaneous emission probability per solid angle for $R\to B$ with the emission of photon $(\vect k', \alpha)$, and divided by the flux density. To prove this statement we merely note that from (2.184) and (2.119) we obtain
+\begin{multline}
+\frac{(\text{absorption probability})\times(\text{emission probability per solid angle})}{\text{flux density}}\\
+= \frac{\left[\dfrac{e^2\hbar}{2\omega m^2V}\dfrac{|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{RA}|^2}{(E_R - E_A - \hbar\omega)^2 + \Gamma_R^2/4}\right]\left[\dfrac{2\pi}{\hbar}\dfrac{e^2\hbar}{2m^2\omega'V}|(\vect p\cdot\bfsym\epsilon^{(\alpha')})_{BR}|^2\dfrac{V\omega'^2}{(2\pi)^3\hbar c^3}\right]}{c/V},
+\end{multline}
+which is identical to (2.189). Thus resonance scattering can be visualized as the formation of the resonance state $R$ due to the absorption of the incident photon followed by the spontaneous emission of the outgoing photon.
+
+The above simple interpretation of resonance fluorescence as the formation of resonance followed by its decay is subject to the usual peculiarities of quantum mechanics. First of all, if the nonresonant amplitudes are appreciable, (2.188) tells us that they can interfere with the resonant amplitude. Interference between the nonresonant amplitudes and the resonant amplitude is frequently observed in nuclear resonance fluorescence. Further, if the resonant state has spin or, more generally, if there are several resonant states of the same or approximately the same energy, it is important to sum over the amplitudes corresponding to the various resonant states as indicated in (2.186) before squaring the amplitude. This point will be illustrated in Problem 2--8.
+
+These considerations naturally lead to the following question: How can we decide whether a particular physical phenomenon is best described as a single quantum-mechanical process of resonance scattering or as two independent quantum-mechanical processes of absorption followed by emission? The answer to this
+\origpage{57}%
+question depends critically on how the lifetime of the metastable state compares with the collision time, that is, the time interval during which the atom is exposed to the incident beam. To illustrate this point, let us first consider an experimental arrangement in which the temporal duration of the incident photon beam is short compared to the lifetime of the resonance. The energy resolution of such a photon beam is necessarily ill-defined, $\Delta(\hbar\omega)\gg\Gamma_R$, because of the uncertainty principle. It is then possible to select the excited resonant state by observing the exponential decay of the resonance long after the irradiation of the atom has stopped. In such a case, it is legitimate to regard the formation of the metastable state and its subsequent decay as \emph{two independent} quantum-mechanical processes.
+
+On the other hand, the situation is very different with scattering of a photon beam of a very well-defined energy. If the energy resolution of the incident beam is so good (or if the lifetime of the resonant state is so short) that the relation $\Delta(\hbar\omega)\ll\Gamma_R$ is satisfied, it is not possible to select the excited resonant state by a delayed lifetime measurement or any other measurement without disturbing the system. This is because the uncertainty principle demands that such a monochromatic photon beam must last for a time interval \emph{much longer} than the lifetime of the resonance. We can still determine the lifetime of the resonance by measuring the decay width $\Gamma_R$ through the variation of the scattering cross section as a function of $\omega$, using \emph{monochromatic} beams of \emph{variable} energies. Under such a circumstance the interference effect between the nonresonant amplitudes and the resonant amplitude discussed earlier can become important. In such a case, it is meaningless to ask whether or not a particular photon has come from the resonance state. If we are considering an everlasting, monochromatic, incident beam, resonance fluorescence must be regarded as a single quantum-mechanical process so long as the atom is undisturbed, or so long as no attempt is made to determine the nature of the intermediate states.
+
+In nuclear physics it is sometimes possible to obtain a sufficiently monochromatic photon beam so that we can study the Lorentzian energy dependence of the cross section in the vicinity of a resonance whose lifetime is $\lesssim10^{-10}$ sec. For a resonance with lifetime $\gtrsim10^{-10}$ sec, the mean life may be more readily determined by observing the exponential decay. For a nuclear level with lifetime ${\sim}10^{-10}$ sec (corresponding to a decay width of about $10^{-7}$ eV) we can determine the lifetime both by a delayed lifetime measurement and by a study of the energy dependence of the cross section. Whenever both procedures are available, the agreement between the lifetimes determined by the two entirely different methods is quite satisfactory.
+
+\section{Dispersion relations and causality}
+
+\runin{Real and imaginary parts of the forward scattering amplitude.} In this section we shall discuss the analytic properties of the amplitude for the elastic scattering of photons by atoms in the forward direction, with no change in polarization. We defined the coherent forward scattering amplitude $f(\omega)$ by
+\begin{equation}
+(d\sigma/d\Omega)_{\theta=0,\bfsym\epsilon^{(\alpha)}=\bfsym\epsilon^{(\alpha')}} = |f(\omega)|^2.
+\end{equation}
+% Source PDF 35
+\origpage{58}%
+The sign of $f(\omega)$ is taken to be opposite to that of the amplitude inside the absolute value sign of (2.188). This is because the amplitude computed in Born approximation is positive if the interaction is attractive and negative if it is repulsive.\fn{Merzbacher (1961), pp.~491--493.}
+
+The explicit form of $f(\omega)$ can be obtained directly from (2.188) if the scatterer is assumed to be the ground state of a single-electron atom:
+\begin{equation}
+f(\omega) = -r_0\left[1 - \frac1m\sum_I\left(\frac{|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2}{E_I - E_A - \hbar\omega - i\Gamma_I/2} + \frac{|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2}{E_I - E_A + \hbar\omega}\right)\right].
+\end{equation}
+We now evaluate the real and imaginary parts of $f(\omega)$. In atomic physics the level width $\Gamma_I$ is of the order of $10^{-7}$ eV, while the level spacing is of the order of 1 eV. Hence in computing the real part we may as well ignore the presence of $\Gamma_I$. This approximation breaks down only in very narrow intervals near $\hbar\omega = E_I - E_A$. Using the trick already employed in obtaining (2.165), we have
+\begin{equation}
+\Real[f(\omega)] = \sum_I\frac{2r_0\omega^2}{m\hbar\omega_{IA}}\frac{|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2}{(\omega^2_{IA} - \omega^2)},
+\end{equation}
+where $\hbar\omega_{IA} = E_I - E_A$. In computing the imaginary part we can make a narrow-width approximation in which the very sharp peak at $\hbar\omega\simeq E_I - E_A$ is replaced by a $\delta$-function. Thus
+\begin{equation}
+\begin{split}
+\Imag[f(\omega)] &= \frac{r_0}{m}\sum_I\frac{|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2(\Gamma_I/2)}{(E_I - E_A - \hbar\omega)^2 + \Gamma_I^2/4}\\
+&= \sum_I\frac{\pi r_0}{m\hbar}|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2\delta(\omega_{IA} - \omega),
+\end{split}
+\end{equation}
+where we have used
+\begin{equation}
+\lim_{\epsilon\to0}\frac{\epsilon}{x^2 + \epsilon^2} = \pi\delta(x).
+\end{equation}
+We note that $f(\omega)$ acquires an imaginary part only when there is an intermediate state into which the initial system $\gamma + A$ can make a transition \emph{without violating energy conservation}.
+
+Because of (2.193) and (2.194) the real and imaginary parts of $f(\omega)$ satisfy the relation
+\begin{equation}
+\Real[f(\omega)] = \frac{2\omega^2}{\pi}\int_0^\infty\frac{\Imag[f(\omega')]\,d\omega'}{\omega'(\omega'^2 - \omega^2)}.
+\end{equation}
+This relation is known as the \emph{dispersion relation for scattering of light}. It is equivalent to a similar relation for the complex index of refraction (to be discussed later) written by H.\,A. Kramers and R.~Kronig in 1926--1927; hence it is sometimes referred to as the \emph{Kramers-Kronig relation}.\fn{The history of the Kramers-Kronig relation was traced back by M.\,L. Goldberger to an 1871 paper by Sellmeier.} The relation (2.196) can be shown to be a direct consequence of a very general principle, loosely referred to as the \emph{causality principle} which we shall discuss presently. Its validity is independent of the various approximations we have made, such as the narrow width approximation for states $I$, the dipole approximation for the emission and absorption matrix elements, and the perturbation-theoretic expansion.
+\origpage{59}%
+
+\runin{Causality and analyticity.} What do we mean by the causality principle? In the classical wave theory it simply means that \emph{no signal can travel with a velocity faster than that of light}. When applied to a scattering problem, it amounts to the requirement that no outgoing disturbance shall start until the incoming disturbance hits the scatterer. In quantum field theory ``causality'' is often equated with the vanishing of the commutator of two field operators taken at two space-time points separated by a spacelike distance (cf. Eq.~2.85). As mentioned in Section~2--3, this requirement, technically referred to as local commutativity, is directly related to the notion that two measurements cannot influence each other if they are made at a spacelike separation. Historically, the connection between the classical causality principle and the Kramers-Kronig relation was discussed by R.~Kronig, N.\,G. van Kampen, and J.\,S. Toll. In 1953 M.~Gell-Mann, M.\,L. Goldberger, and W.~Thirring proved the dispersion relation for the scattering of light within the framework of quantum field theory.
+
+The derivation of the dispersion relation from the requirement of local commutativity in quantum field theory is beyond the scope of this book. Instead, we shall now demonstrate how the dispersion relation can be obtained from the causality principle in the classical wave theory.
+
+In studying the properties of the coherent forward amplitude for scattering of light, we find that the photon spin is an inessential complication. So we shall consider a scattering problem within the framework of the classical field theory of a scalar zero-mass field $\phi$. Let us suppose that there is an incident monochromatic wave whose propagation vector $\vect k$ is oriented along the $z$-axis. The asymptotic form of the wave at large $r$ is
+\begin{equation}
+\phi\sim e^{i\vect k\cdot\vect x - i\omega t} + f(\omega; \theta)e^{i|\vect k|r - i\omega t}/r = e^{i\omega[(z/c)-t]} + f(\omega; \theta)e^{i\omega[(r/c)-t]}/r,
+\end{equation}
+where $f(\omega; \theta)$ is the scattering amplitude. We also use the notation $f(\omega)$ for the forward scattering amplitude as in (2.191),
+\begin{equation}
+f(\omega) = f(\omega; \theta)|_{\theta=0}.
+\end{equation}
+
+If we are to take advantage of the causal connection between the outgoing wave and the incident wave, it is not so convenient to use a plane wave for the incident disturbance. This is because the plane wave is everlasting both in space and time. It is much better to use an incident wave train with a very sharp front. For this reason we consider a $\delta$-function pulse moving in the positive $z$-direction with the property that the disturbance vanishes everywhere except at $z = ct$. Because of the well-known relation
+\begin{equation}
+\delta\left(\frac zc - t\right) = \frac{1}{2\pi}\int_{-\infty}^\infty e^{i\omega[(z/c)-t]}\,d\omega,
+\end{equation}
+the $\delta$-function pulse contains negative as well as positive frequency components. To obtain the scattering amplitude for negative values of $\omega$ we exploit the reality of the wave equation which tells us that, if $\phi$ is a solution to the scattering problem, then $\phi^*$ is also a solution with the same scatterer. Clearly, the form (2.197) is preserved if we set
+\begin{equation}
+f(-\omega; \theta) = f^*(\omega; \theta).
+\end{equation}
+% Source PDF 36
+\origpage{60}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-5}
+  \caption{Causal relation between the scattered wave and the incident pulse: (a) before scattering, (b) after scattering.}\label{fig:2-5}
+\end{figure}
+Using the superposition principle, we can write an asymptotic solution to the scattering problem when the incident wave is given by a $\delta$-function pulse instead of a plane wave. All we have to do is integrate (2.197) with respect to $\omega$. Denoting by $F(\vect x, t)$ the outgoing wave at $\vect x$ (characterized by $r$, $\theta$, and $\phi$), we have the asymptotic form
+\begin{equation}
+\delta\left(\frac zc - t\right) + F(\vect x, t)\sim\frac{1}{2\pi}\int_{-\infty}^\infty e^{i\omega[(z/c)-t]}\,d\omega + \frac1r\int_{-\infty}^\infty f(\omega; \theta)e^{i\omega[(r/c)-t]}\,d\omega.
+\end{equation}
+Initially, we have only the first term, the incident $\delta$-function pulse whose ``trajectory'' is given by $z = ct$. The scattered wave or the outgoing disturbance should not start until the incident pulse hits the scatterer; otherwise the causality principle would be violated (Fig.~\ref{fig:2-5}). This requirement takes a particularly simple form in the strictly forward direction $r = z$, $\cos\theta = 1$. We have
+\begin{equation}
+F(\vect x, t)|_{\vect x\text{ on the }z\text{-axis}} = 0\qquad\text{for}\qquad z > ct,
+\end{equation}
+which because of (2.201) implies the following very stringent requirement for the Fourier transform of the forward scattering amplitude:
+\begin{equation}
+\tilde f(\tau) = [1/(2\pi)^{1/2}]\int_{-\infty}^\infty f(\omega)e^{-i\omega\tau}\,d\omega = 0\qquad\text{for}\qquad\tau < 0.
+\end{equation}
+Assuming that $\tilde f(\tau)$ is square integrable, we can invert the Fourier transform as follows:
+\begin{equation}
+f(\omega) = [1/(2\pi)^{1/2}]\int_{-\infty}^\infty\tilde f(\tau)e^{i\omega\tau}\,d\tau = [1/(2\pi)^{1/2}]\int_0^\infty\tilde f(\tau)e^{i\omega\tau}\,d\tau.
+\end{equation}
+In other words, $f(\omega)$ is the Fourier transform of a function which vanishes for $\tau < 0$.
+
+So far $f(\omega)$ is defined only for real values of $\omega$. To study its analytic properties we now \emph{define} $f(\omega)$ in the entire upper half of a complex $\omega$-plane by (2.204), that is,
+\begin{equation}
+f(\omega_r + i\omega_i) = [1/(2\pi)^{1/2}]\int_0^\infty\tilde f(\tau)e^{i(\omega_r+i\omega_i)\tau}\,d\tau\qquad\text{for}\qquad\begin{cases}-\infty < \omega_r < +\infty,\\ 0\le\omega_i < +\infty,\end{cases}
+\end{equation}
+\origpage{61}%
+where $\omega_r$ and $\omega_i$ are the real and imaginary parts, respectively, of the complex angular frequency $\omega$. Clearly, $f(\omega)$ with $\omega_i > 0$ is better behaved than $f(\omega)$ with $\omega$ purely real because of the exponential damping factor $e^{-\omega_i\tau}$ with $\tau > 0$. Thus $f(\omega)$ is a function analytic in the entire upper half of the $\omega$-plane.
+
+We now consider a line integral
+\begin{equation}
+\oint\frac{f(\omega')\,d\omega'}{\omega' - \omega_r},
+\end{equation}
+whose contour is shown in Fig.~\ref{fig:2-6}. The point $\omega_r$ is an arbitrary point on the real axis, and the line integral along the real axis is to be understood as the principal value integral
+\begin{equation}
+\int_{-\infty}^\infty = \lim_{\epsilon\to0}\left[\int_{-\infty}^{\omega_r-\epsilon} + \int_{\omega_r+\epsilon}^\infty\right].
+\end{equation}
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-6}
+  \caption{Contour of the line integral (2.206).}\label{fig:2-6}
+\end{figure}
+There is no contribution from the semicircular path if $|f(\omega)|\to0$ at infinity faster than $1/|\omega|$. Using the Cauchy relation we obtain\fn{In (2.208), $1/\pi i$ rather than $1/2\pi i$ appears because the point $\omega_r$ lies right on the contour; see Morse and Feshbach (1953), p.~368.}
+\begin{equation}
+f(\omega_r) = \frac{1}{\pi i}\int_{-\infty}^\infty\frac{f(\omega'_r)\,d\omega'_r}{\omega'_r - \omega_r}.
+\end{equation}
+This leads to a pair of relations
+\begin{equation}
+\begin{aligned}
+\Real[f(\omega)] &= \frac1\pi\int_{-\infty}^\infty\frac{\Imag[f(\omega')]\,d\omega'}{\omega' - \omega},\\
+\Imag[f(\omega)] &= -\frac1\pi\int_{-\infty}^\infty\frac{\Real[f(\omega')]\,d\omega'}{\omega' - \omega},
+\end{aligned}
+\end{equation}
+where, although we have dropped subscripts $r$, the frequencies $\omega$ and $\omega'$ are to be understood as real. Whenever a function $f(\omega)$ satisfies (2.209), the real and imaginary parts of $f(\omega)$ are said to be the \emph{Hilbert transforms} of each other.\fn{Titchmarsh (1937), pp.~119--128, gives a mathematically rigorous discussion of the connection among (a) the vanishing of the Fourier transform for $\tau < 0$, (b) the analytical extension of the function of a real variable into the entire upper half plane, and (c) the Hilbert transform relation.}
+
+In the realistic case of the scattering of light by atoms the coherent forward scattering amplitude $f(\omega)$ does not vanish at infinity. But we can repeat the foregoing analyticity argument for the function $f(\omega)/\omega$. Provided that $f(0) = 0$ [which is satisfied for the scattering of light by a \emph{bound} electron; cf. Rayleigh's law (2.167)] we have
+\begin{equation}
+\Real[f(\omega)] = \frac\omega\pi\int_{-\infty}^\infty\frac{\Imag[f(\omega')]\,d\omega'}{\omega'(\omega' - \omega)}.
+\end{equation}
+% Source PDF 37
+\origpage{62}%
+Because of the reality condition (2.200) this can be rewritten as
+\begin{equation}
+\begin{split}
+\Real[f(\omega)] &= \frac\omega\pi\int_0^\infty\frac{\Imag[f(\omega')]}{\omega'}\left[\frac{1}{\omega' - \omega} - \frac{1}{\omega' + \omega}\right]d\omega'\\
+&= \frac{2\omega^2}{\pi}\int_0^\infty\frac{\Imag f(\omega')\,d\omega'}{\omega'(\omega'^2 - \omega^2)},
+\end{split}
+\end{equation}
+which is identical to (2.196).\fn{If $f(\omega)$ does not vanish at $\omega = 0$, simply replace $\Real[f(\omega)]$ by $\Real[f(\omega) - f(0)]$. In this connection we mention that $f(0)$ for the scattering of light by \emph{any free} particle of mass $M$ and electric charge $q$ can rigorously be shown to be given by the Thomson amplitude $-(q^2/4\pi Mc^2)$.}
+
+\runin{Index of refraction; the optical theorem.} The above relation for the scattering amplitude can be converted into an equivalent relation for the \emph{complex index of refraction}. To demonstrate this, we first derive a relation between the forward scattering amplitude and the index of refraction. Let us consider a plane wave $e^{i\omega z/c}$ normally incident on a slab of an infinitesimal thickness $\delta$. (We are omitting the time dependence $e^{-i\omega t}$ throughout.) The slab, assumed to be in the $xy$-plane, is made up of $N$ scatterers per unit volume. It is not difficult to show that the transmitted wave at $z = l$ is given by
+\begin{equation}
+e^{i\omega l/c}\left[1 + \frac{2\pi ic}{\omega}N\delta f(\omega)\right],
+\end{equation}
+for sufficiently large $l\gg c/\omega$. The first term, of course, is due to the original incident wave. To prove that the waves scattered in the various parts of the slab actually add up to the second term, we simply note that the expression
+\begin{equation}
+N\delta\int_0^\infty\frac{e^{i(\omega/c)\sqrt{\rho^2+l^2}}}{\sqrt{\rho^2 + l^2}}f(\omega, \theta)2\pi\rho\,d\rho
+\end{equation}
+[where $\rho^2 = x^2 + y^2$, $\theta = \tan^{-1}(\rho/l)$] can be integrated by parts to give the second term of (2.212) plus a term that varies as $(c/\omega l)$, which is negligible for large $l$.\fn{Strictly speaking, the integral (2.213) is ill defined because the integrand oscillates with a finite amplitude even for large values of $\rho$. Such an integral can be made convergent by setting $\omega\to\omega + i\epsilon$, where $\epsilon$ is an infinitesimal real positive parameter.} Consider now a slab of finite thickness $D$. The phase change of the transmitted wave can be computed by compounding the infinitesimal phase change given by (2.212). We have
+\begin{equation}
+\lim_{n\to\infty}\left[1 + \frac{2\pi icNDf(\omega)}{\omega n}\right]^n = e^{i(2\pi icN/\omega)f(\omega)D}.
+\end{equation}
+This should be compared to $e^{i\omega n(\omega)D/c}$, where $n(\omega)$ is recognized to be the complex index of refraction. In this manner, we obtain an equation that relates the microscopic quantity, the forward scattering amplitude, to the macroscopically measurable quantity, the complex index of refraction:
+\begin{equation}
+n(\omega) = 1 + 2\pi(c/\omega)^2Nf(\omega)
+\end{equation}
+(first derived by H.\,A. Lorentz).
+\origpage{63}%
+
+It is now evident that we can write an integral representation for $n(\omega)$ analogous to (2.211):
+\begin{equation}
+\Real[n(\omega)] = 1 + \frac2\pi\int_0^\infty\frac{\omega'\Imag[n(\omega')]\,d\omega'}{\omega'^2 - \omega^2} = 1 + \frac c\pi\int_0^\infty\frac{\alpha(\omega')\,d\omega'}{\omega'^2 - \omega^2},
+\end{equation}
+where $\alpha(\omega)$ is the absorption coefficient defined by
+\begin{equation}
+\alpha(\omega) = (2\omega/c)\Imag[n(\omega)].
+\end{equation}
+The relation (2.216) is precisely the original dispersion relation derived by Kramers and Kronig.
+
+As another useful application of (2.215) we can show that the imaginary part of $f(\omega)$ is related to the total cross section $\sigma_{\text{tot}}$. First let us note that the intensity of the transmitted wave attenuates as
+\begin{equation}
+e^{-\sigma_{\text{tot}}Nz} = |e^{i(\omega nz/c)}|^2 = e^{-(2\omega/c)z\Imag(n)}.
+\end{equation}
+It then follows from (2.215) that
+\begin{equation}
+\Imag[f(\omega)] = (1/4\pi)(\omega/c)\sigma_{\text{tot}}(\omega).
+\end{equation}
+If we write it as
+\begin{equation}
+\sigma_{\text{tot}}(\omega) = \frac{4\pi\Imag[f(\omega)]}{|\vect k|},
+\end{equation}
+we see that it is identical in form to the \emph{optical theorem} (the Bohr-Peierls-Placzek relation) in wave mechanics which can be derived from the requirement of the conservation law of probability.\fn{Merzbacher (1961), p.~499.} Because of this theorem we can rewrite the dispersion relation as
+\begin{equation}
+\Real[f(\omega)] = \frac{\omega^2}{2\pi^2c}\int_0^\infty\frac{\sigma_{\text{tot}}(\omega')\,d\omega'}{\omega'^2 - \omega^2}.
+\end{equation}
+
+To avoid any possible misunderstanding we emphasize that the optical theorem (2.219) is exact, whereas the expression for the imaginary part given by (2.194), being based on perturbation theory, is approximate. According to (2.194) the imaginary part of $f(\omega)$ vanishes when $\omega\ne\omega_{IA}$; yet (2.188) tells us that there must be a finite amount of scattering even when $\omega\ne\omega_{IA}$. There is no inconsistency here. The nonresonant cross section obtained by squaring the perturbation amplitude is of the order of $e^4$; hence within the framework of an approximation in which only terms of order $e^2$ are kept, $\sigma_{\text{tot}}$, or equivalently, $\Imag[f(\omega)]$, does vanish except at $\omega\approx\omega_{IA}$. In this connection we may recall that when we originally inferred the validity of the dispersion relation using (2.193) and (2.194), we were merely equating terms of order $e^2$, ignoring the $e^4$ contributions. In any event, the approximation implied in (2.194) is a very good one, since the cross section at resonance is greater, by many orders of magnitude, than the nonresonant cross section.
+
+The utility of relations such as (2.209) and (2.211) is not limited to the scattering of light. Similar relations can be written for a wide class of problems in physics whenever there is a causal connection between the input and the output, or, more
+% Source PDF 38
+\origpage{64}%
+precisely, whenever (a) the response (the output) of a system to a disturbance (the input) vanishes before the disturbance is applied, and (b) the output is a linear functional of the input. For example, in ac network theory where the input and the output are an impressed current and the resulting voltage, respectively, the real and imaginary parts of the complex impedance are the Hilbert transforms of each other. In ferromagnetism it is the magnetic susceptibility (which relates an applied magnetic field to the resulting magnetization) that satisfies a Kramers-Kronig relation. Similar relations are valid for the dielectric constant, the electrical conductivity, and so forth.
+
+Finally, we should mention that the real and imaginary parts of the amplitudes for the forward scattering of $\pi^\pm$ mesons on protons satisfy relations somewhat similar to (2.221), as proved by M.\,L. Goldberger and others on the basis of very general principles of quantum field theory.\fn{For the proof of the pion-nucleon dispersion relation see, for example, K\"all\'en (1964), Chapter~5.} These relations are particularly useful since they supply nontrivial connections among directly observable quantities (the real part of the forward scattering amplitude and the total cross section) in a domain where not much is known about the detailed form of the dynamics.
+
+\section{The self-energy of a bound electron; the Lamb shift}
+
+\runin{Self-energy problem.} Suppose we consider an electron (bound or free). The very presence of the electron implies that there is an electromagnetic field accompanying the electron. Classically the electromagnetic field due to the presence of the electron can react on the electron itself, a point discussed extensively by H.~Poincar\'e, M.~Abraham, and H.\,A. Lorentz.\fn{Jackson (1962), pp.~578--597.} In the quantum theory of radiation there is an analogous effect which can be visualized as the following two-step process:
+\begin{enumerate}[label=\alph*),leftmargin=*,nosep]
+\item the electron emits a (virtual) photon, and
+\item the photon is subsequently absorbed by the same electron.
+\end{enumerate}
+The interaction energy between the electron and the electromagnetic field (classical or quantized) due to the presence of the electron itself is called the \emph{self-energy} of the electron. For all practical purposes the self-energy forms an inseparable part of the observable rest energy of the electron since there is no way of turning off the electromagnetic interaction. We intend to show in this section that the dynamical mechanisms that give rise to the (unobservable) self-energy have profound consequences on the (observable) energy levels of atomic states.
+
+The problem of self-energy can be discussed at several levels. To start with, this problem arises even in classical electrostatics. Suppose we consider a model of the electron which has a charge distribution $\rho$. Let $\phi$ be the electrostatic potential due to the presence of the electron. The interaction energy is then given by
+\begin{equation}
+E_{\text{int}} = \frac12\int\rho\phi\,d^3x.
+\end{equation}
+\origpage{65}%
+If the electron were a point particle of charge $e$ located at the origin, we would have $\rho = e\delta^{(3)}(\vect x)$ and $\phi = e/4\pi r$; hence $E_{\text{int}}$ would be infinite. Instead, we may consider a spherical charge distribution of uniform density. In such a model, if a substantial part of the electron rest energy is to be attributed to the self-energy, then the ``radius'' of the electron must be of the order of the classical radius of the electron $r_0 = (e^2/4\pi mc^2)$. If the self-energy of the electron is computed quantum-mechanically using the relativistic electron theory of Dirac, it is still infinite, but the divergence involved can be shown to be much weaker. We shall come back to this point in Section~4--7.
+
+\runin{Atomic level shifts.} We shall now discuss the self-energy of a bound, atomic electron within the framework of the quantum theory of radiation we have developed in which the transverse electromagnetic field is quantized but the electron is treated nonrelativistically. Consider an atomic state $A$ (which is not necessarily assumed to be a stable ground state). The self-energy of the bound electron manifests itself as the energy shift of state $A$ due to its interaction with the quantized radiation field. As we emphasized earlier, according to the quantum theory of radiation, even if there is no incident radiation present, the atomic state $A$ can emit a photon. Let us now suppose that the atom subsequently absorbs the emitted photon and returns to state $A$. To order $e^2$ there are two classes of processes, as represented by Fig.~\ref{fig:2-7}. Of the two diagrams, the result shown in Fig.~\ref{fig:2-7}(a) due to the $\vect A\cdot\vect A$ interaction term in the interaction Hamiltonian can be shown to be uninteresting from the point of view of atomic level shifts (cf. Problem 2--11). The basic perturbation matrix elements in Fig.~\ref{fig:2-7}(b) are the \emph{emission} matrix element
+\begin{equation}
+H^{(\text{emis})}_{IA} = H'_{IA}e^{i\omega t}
+\end{equation}
+for $A\to I + \gamma$ and the \emph{absorption} matrix element
+\begin{equation}
+H^{(\text{abs})}_{AI} = H'_{AI}e^{-i\omega t}
+\end{equation}
+for $I + \gamma\to A$, where the time-independent matrix elements $H'_{IA}$ and $H'_{AI}$ are given by
+\begin{equation}
+H'_{IA} = (H'_{AI})^* = -c\sqrt{\hbar/2\omega V}(e/mc)\langle I|\vect p\cdot\bfsym\epsilon^{(\alpha)}|A\rangle
+\end{equation}
+just as before if the dipole approximation is assumed.
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-7}
+  \caption{The self-energy of a bound electron.}\label{fig:2-7}
+\end{figure}
+
+To obtain the time-dependent amplitudes $c_I$ and $c_A$ we must solve the following coupled differential equations:
+\begin{gather}
+i\hbar\dot c_I = \sum_{\text{photon}}H^{(\text{emis})}_{IA}c_Ae^{i(E_I-E_A)t/\hbar},\\
+i\hbar\dot c_A = \sum_{\text{photon}}\sum_IH^{(\text{abs})}_{AI}c_Ie^{i(E_A-E_I)t/\hbar}.
+\end{gather}
+Since the quantized field operator $\vect A$ has a nonvanishing matrix element between the vacuum state and a single photon state of \emph{any} momentum and polarization, the sum implied by the symbol
+% Source PDF 39
+\origpage{66}%
+$\sum_{\text{photon}}$ is over all possible momenta and polarizations, even those for which the photon energy is \emph{not} equal to $E_I - E_A$.
+
+We are interested in obtaining an expression for the energy shift of state $A$. For this reason we propose to solve (2.226) and (2.227) by making the \emph{ansatz}
+\begin{equation}
+c_A = \exp[-i\Delta E_At/\hbar].
+\end{equation}
+With this ansatz the complete wave function varies as
+\begin{equation}
+\psi\sim u_A(\vect x)\exp[-i(E_A + \Delta E_A)t/\hbar],
+\end{equation}
+so that the time dependence of the wave function is precisely what we expect from a quantum-mechanical state of energy $E_A + \Delta E_A$. Inserting (2.228) into (2.226) and integrating, we have
+\begin{equation}
+\begin{split}
+c_I &= \sum_{\text{photon}}\frac{H'_{IA}}{i\hbar}\int_0^t\exp[i\omega t']\exp\left[-\frac{i\Delta E_At'}{\hbar}\right]\exp\left[\frac{i(E_I - E_A)t'}{\hbar}\right]dt'\\
+&= \sum_{\text{photon}}\frac{H'_{IA}(\exp[i(E_I - E_A - \Delta E_A + \hbar\omega)t/\hbar] - 1)}{E_A + \Delta E_A - E_I - \hbar\omega}.
+\end{split}
+\end{equation}
+To obtain the energy shift for state $A$ we substitute (2.228) and (2.230) into (2.227) and divide by $\exp[-i\Delta E_At/\hbar]$:
+\begin{equation}
+\Delta E_A = \sum_{\text{photon}}\sum_I\frac{|H'_{IA}|^2(1 - \exp[i(E_A + \Delta E_A - E_I - \hbar\omega)t/\hbar])}{E_A + \Delta E_A - E_I - \hbar\omega}.
+\end{equation}
+Since we are computing $\Delta E_A$ to second order in $e$, it is legitimate to drop $\Delta E_A$ on the right-hand side of (2.231). Hence
+\begin{equation}
+\Delta E_A = \sum_{\text{photon}}\sum_I\frac{|H'_{IA}|^2(1 - \exp[i(E_A - E_I - \hbar\omega)t/\hbar])}{E_A - E_I - \hbar\omega}.
+\end{equation}
+
+The time interval during which the perturbation acts may now be made to go to infinity. The expression as it stands, however, indicates oscillation as $t\to\infty$. This is not surprising since we obtained (2.232) from an integral of the form (cf. Eq.~2.230)
+\begin{equation}
+\int_0^te^{ixt'}\,dt',
+\end{equation}
+which is obviously ill defined as $t\to\infty$. However, such an integral can be made convergent by adding a small positive imaginary part to $x$. In this way we obtain a very useful set of relations:
+\begin{equation}
+\begin{split}
+\lim_{t\to\infty}\frac{1 - e^{ixt}}{x} &= -\lim_{\epsilon\to0+}i\int_0^\infty e^{i(x+i\epsilon)t'}\,dt'\\
+&= \lim_{\epsilon\to0+}\frac{1}{x + i\epsilon}\\
+&= \lim_{\epsilon\to0+}\left[\frac{x}{x^2 + \epsilon^2} - \frac{i\epsilon}{x^2 + \epsilon^2}\right]\\
+&= \frac1x - i\pi\delta(x).
+\end{split}
+\end{equation}
+These are directly applicable to (2.233) with $t\to\infty$.
+\origpage{67}%
+
+The energy shift $\Delta E_A$ is now seen to have both a real and an imaginary part:
+\begin{gather}
+\Real(\Delta E_A) = \sum_{\text{photon}}\sum_I\frac{|H'_{IA}|^2}{E_A - E_I - \hbar\omega},\\
+\Imag(\Delta E_A) = -\pi\sum_{\text{photon}}\sum_I|H'_{IA}|^2\delta(E_A - E_I - \hbar\omega).
+\end{gather}
+The photon sum in (2.235) is over photons of all possible momenta and polarizations, and the atomic level sum $\sum_I$ in (2.235) is also unrestricted in the sense that $E_I < E_A$ need not be satisfied (in contrast with a ``real'' emission process). This means that the emission and absorption of the photons in (2.235) do not in general satisfy energy conservation, hence they are not like the emission and absorption processes observed for actual photons (discussed in Section~2--4). Such photons are said to be ``virtual.'' We may imagine that the physical atom is part of the time in a dissociated state ``atom + virtual photon.'' It is the interaction energy associated with the energy-nonconserving emission and absorption of virtual photons of all possible momenta and polarizations that gives rise to the real part of the energy shift.
+
+In sharp contrast with the photon sum in (2.235), the photon sum in (2.236) is over only those photons which satisfy energy conservation $E_A = E_I + \hbar\omega$. In other words the photons that appear in (2.236) are ``real'' as opposed to ``virtual.'' The energy shift $\Delta E_A$ acquires an imaginary part only when it is possible for state $A$ to decay into state $I$ via spontaneous emission without violating energy conservation. More quantitatively, we note that
+\begin{equation}
+-\frac2\hbar\Imag(\Delta E_A) = \sum_{\text{photon}}\sum_I\frac{2\pi}{\hbar}|H'_{IA}|^2\delta(E_A - E_I - \hbar\omega).
+\end{equation}
+But the right-hand side of this expression is precisely the expression for the transition probability for spontaneous emission computed according to the Golden Rule with all the energetically allowed final states summed over (cf. Eqs.~2.114 through 2.117). Hence it is equal to the reciprocal of the mean lifetime of state $A$. Thus we have the very important result
+\begin{equation}
+-\frac2\hbar\Imag[\Delta E_A] = \frac{1}{\tau_A} = \frac{\Gamma_A}{\hbar}.
+\end{equation}
+The physical significance of $\Imag[\Delta E_A]$ is now clear. Going back to (2.229) we see that the complete wave function is given by
+\begin{equation}
+\psi\sim u_A(\vect x)\exp\left[-\frac{i(E_A + \Real[\Delta E_A])t}{\hbar} - \frac{\Gamma_At}{2\hbar}\right].
+\end{equation}
+From this follows the familiar conclusion: the probability of finding the unstable state $A$ decreases as
+\begin{equation}
+|\psi|^2\sim e^{-\Gamma_At/\hbar}.
+\end{equation}
+
+To sum up, the real part of the energy shift $\Delta E_A$ (arising from the emission and absorption of virtual photons) is what we normally call the level shift, whereas the imaginary part of $\Delta E_A$ (arising from the emission and absorption of real photons) characterizes the decay width, or the reciprocal lifetime, of the unstable state in
+% Source PDF 40
+\origpage{68}%
+question. We also note that our earlier phenomenological treatment of radiation damping, given in Section~2--6, is now justified since the second term in the differential equation (2.181) can be viewed as arising from the imaginary part of $\Delta E_A$.
+
+From now on we shall concentrate on only the real part of $\Delta E_A$. (In the following the expression $\Delta E_A$ shall mean its real part.) Inserting the explicit form (2.225) into (2.235), we have
+\begin{equation}
+\Delta E_A = \frac{c^2\hbar}{V}\left(\frac{e}{mc}\right)^2\sum_I\int\frac{d^3kV}{(2\pi)^3}\frac{1}{2\omega}\sum_\alpha\frac{|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2}{E_A - E_I - \hbar\omega}.
+\end{equation}
+The polarization sum and the angular integration are identical with those encountered in our earlier discussion of spontaneous emission (cf. Eqs.~2.130 through 2.132),
+\begin{equation}
+\int d\Omega\sum_\alpha|(\vect p\cdot\bfsym\epsilon^{(\alpha)})_{IA}|^2 = (8\pi/3)|(\vect p)_{IA}|^2.
+\end{equation}
+We are thus left with just the energy integration
+\begin{equation}
+\Delta E_A = \frac{2}{3\pi}\left(\frac{e^2}{4\pi\hbar c}\right)\frac{1}{(mc)^2}\sum_I\int\frac{E_\gamma|(\vect p)_{IA}|^2\,dE_\gamma}{E_A - E_I - E_\gamma},
+\end{equation}
+where $E_\gamma = \hbar\omega = \hbar|\vect k|c$. This energy integration is over all possible values of $E_\gamma$, from zero to infinity. But the integral clearly diverges linearly. We may argue that we cannot take too seriously the contributions from virtual photons of very high energies since the nonrelativistic approximation for the electron must break down for the emission of a photon of $E_\gamma\gtrsim mc^2$. So we replace
+\begin{equation}
+\int_0^\infty dE_\gamma\to\int_0^{E_\gamma^{(\max)}}dE_\gamma,
+\end{equation}
+where $E_\gamma^{(\max)}$ is known as the \emph{cut-off energy}. Unfortunately, the energy shift computed in this way is very sensitive to the arbitrary parameter $E_\gamma^{(\max)}$ which we introduced.
+
+\runin{Mass renormalization.} At this stage it will be advantageous to discuss the self-energy of a free electron of a fixed momentum $\vect p$ due to the process shown in Fig.~\ref{fig:2-7}(b). This time the wave functions for states $A$ and $I$ are represented by $e^{i\vect p\cdot\vect x/\hbar}/\sqrt V$ and $e^{i\vect p'\cdot\vect x/\hbar}/\sqrt V$, respectively. The time-independent perturbation matrix element $H'_{IA}$ in (2.235) is given by
+\begin{equation}
+\begin{split}
+H'_{IA} &= -c\sqrt{\frac{\hbar}{2\omega}}\frac{e}{mc}\frac{1}{V^{3/2}}\int e^{-i\vect p'\cdot\vect x/\hbar}e^{-i\vect k\cdot\vect x}(\vect p\cdot\bfsym\epsilon^{(\alpha)})e^{i\vect p\cdot\vect x/\hbar}\,d^3x\\
+&= -\sqrt{\frac{\hbar}{2\omega}}\frac em\frac{1}{V^{1/2}}\vect p\cdot\bfsym\epsilon^{(\alpha)}\delta_{\vect p',\vect p-\hbar\vect k}.
+\end{split}
+\end{equation}
+The energy denominator is
+\begin{equation}
+E_A - E_I - \hbar\omega = \vect p^2/2m - (\vect p - \hbar\vect k)^2/2m - \hbar\omega\approx-\hbar\omega
+\end{equation}
+in the energy regions where the electron can be treated nonrelativistically. The
+\origpage{69}%
+remaining steps are the same as before. We obtain for the self-energy of the free electron
+\begin{equation}
+\Delta E_{\text{free}} = -\left(\frac{e^2}{4\pi\hbar c}\right)\frac{2\vect p^2}{3\pi(mc)^2}\int_0^{E_\gamma^{(\max)}}dE_\gamma = C\vect p^2,
+\end{equation}
+where
+\begin{equation}
+C = -\left(\frac{e^2}{4\pi\hbar c}\right)\frac{2}{3\pi}\frac{E_\gamma^{(\max)}}{(mc)^2}.
+\end{equation}
+Note that (2.247) is also linearly divergent as $E_\gamma^{(\max)}\to\infty$.
+
+We see that Fig.~\ref{fig:2-7}(b) for the free electron simply gives rise to an energy proportional to $\vect p^2$. To the extent that we can never switch off the electromagnetic interaction, this additional energy cannot be separated from the usual kinetic energy term $\vect p^2/2m$. In fact, the observable kinetic energy is the sum of the kinetic energy in a hypothetical world in which there is no interaction of the type represented by Fig.~\ref{fig:2-7}(b) and the $C\vect p^2$ we computed. Meanwhile, if the electron is regarded as a nonrelativistic particle, the electron mass is given by the energy momentum relation
+\begin{equation}
+\partial E/\partial\vect p^2 = 1/2m,
+\end{equation}
+where $E$ is the energy of a free particle. The observed mass $m_{\text{obs}}$ of the electron is then related to $C$ by
+\begin{equation}
+\vect p^2/2m_{\text{obs}} = \vect p^2/2m_{\text{bare}} + C\vect p^2\approx\vect p^2/[2m_{\text{bare}}(1 - 2m_{\text{bare}}C)],
+\end{equation}
+where $m_{\text{bare}}$ stands for the electron mass we would measure in the absence of the interaction represented by Fig.~\ref{fig:2-7}(b). To summarize, the net effect of Fig.~\ref{fig:2-7}(b) is only to change the definition of the electron mass:
+\begin{equation}
+m_{\text{bare}}\to m_{\text{obs}}\approx\left[1 + \left(\frac{1}{137}\right)\frac{4}{3\pi}\frac{E_\gamma^{(\max)}}{mc^2}\right]m_{\text{bare}}.
+\end{equation}
+The mass we observe in our laboratory is not $m_{\text{bare}}$ but $m_{\text{obs}}$, sometimes known as the \emph{renormalized mass}.\fn{The reader who is familiar with solid-state physics may recognize that the notion of the observed or renormalized mass in the quantum theory of radiation is somewhat like that of the effective mass of an electron in interaction with lattice vibrations of solids.} Note that $\Delta E^{(\text{free})}$ in (2.247) is negative while $\Delta m = m_{\text{obs}} - m_{\text{bare}}$ is positive. From (2.251) we see that for a cut-off $E_\gamma^{(\max)}$ of order $mc^2$, about 0.3\,\% of the observed electron mass is attributed to the self-energy. We cannot, however, attach much significance to this kind of calculation since we obtain a very different expression for the electron self-energy if Dirac's relativistic electron theory is used.
+
+Now let us return to the level shifts of atomic states. When we solve the Schr\"odinger equation to compute the energy levels of an atom, the kinetic energy we use is $\vect p^2/2m_{\text{obs}}$, which already includes the correction term $C\vect p^2$. In estimating the observable energy shifts, we must make sure to subtract that part of the energy which is already accounted for, since we used $\vect p^2/2m_{\text{obs}}$ instead of $\vect p^2/2m_{\text{bare}}$ in computing the unperturbed energy levels. This is the idea of \emph{mass renormalization}
+% Source PDF 41
+\origpage{70}%
+proposed by H.\,A. Kramers. Quantitatively, the \emph{observable} energy shift $\Delta E^{(\text{obs})}_A$ is given by
+\begin{equation}
+\begin{split}
+\Delta E^{(\text{obs})}_A &= \Delta E_A - \langle A|(\vect p^2/2m_{\text{obs}} - \vect p^2/2m_{\text{bare}})|A\rangle\\
+&= \Delta E_A - C\langle A|\vect p^2|A\rangle.
+\end{split}
+\end{equation}
+In other words, what is observable is the difference of the bound-electron self-energy and the free-electron self-energy.
+
+\runin{Bethe's treatment of the Lamb shift.} Stimulated by precise level-shift measurements made possible by the wartime development in microwave techniques, H.\,A. Bethe applied Kramer's idea of mass renormalization in computing the energy shifts of the hydrogen atom due to the interaction shown in Fig.~\ref{fig:2-7}(b). From (2.243) and (2.247) we obtain
+\begin{equation}
+\begin{split}
+\Delta E^{(\text{obs})}_A &= \left(\frac{e^2}{4\pi\hbar c}\right)\frac{2}{3\pi(mc)^2}\int_0^{E_\gamma^{(\max)}}\left(\sum_I\frac{E_\gamma|(\vect p)_{IA}|^2}{E_A - E_I - E_\gamma} + (\vect p^2)_{AA}\right)dE_\gamma\\
+&= \left(\frac{e^2}{4\pi\hbar c}\right)\frac{2}{3\pi(mc)^2}\int_0^{E_\gamma^{(\max)}}\sum_I\frac{|(\vect p)_{IA}|^2(E_A - E_I)}{E_A - E_I - E_\gamma}\,dE_\gamma\\
+&= \left(\frac{e^2}{4\pi\hbar c}\right)\frac{2}{3\pi(mc)^2}\sum_I|(\vect p)_{IA}|^2(E_I - E_A)\log\left(\frac{E_\gamma^{(\max)}}{|E_I - E_A|}\right)\\
+&= \left(\frac{e^2}{4\pi\hbar c}\right)\frac{2}{3\pi(mc)^2}\log\left(\frac{E_\gamma^{(\max)}}{\langle E_I - E_A\rangle_{\text{average}}}\right)\sum_I|(\vect p)_{IA}|^2(E_I - E_A),
+\end{split}
+\end{equation}
+where we have used
+\begin{equation}
+(\vect p^2)_{AA} = \sum_I|(\vect p)_{IA}|^2
+\end{equation}
+and assumed that $E_\gamma^{(\max)}$ is much greater than $E_I - E_A$. Note that $\Delta E^{(\text{obs})}_A$ now depends much less sensitively on $E_\gamma^{(\max)}$. Our expression still diverges as $E_\gamma^{(\max)}\to\infty$, but the divergence is logarithmic rather than linear.
+
+Summing over $I$ is facilitated by the observation that
+\begin{equation}
+\sum_I|(\vect p)_{IA}|^2(E_A - E_I) = -\tfrac12\hbar^2\int|\psi_A|^2\nabla^2V\,d^3x,
+\end{equation}
+which can be proved by means of the following three steps. First, note that for an unperturbed Hamiltonian of the form $(\vect p^2/2m) + V(\vect x)$, we have
+\begin{equation}
+\vect pH_0 - H_0\vect p = -i\hbar\nabla V.
+\end{equation}
+Second, take the matrix element of (2.256) between $I$ and $A$:
+\begin{equation}
+\vect p_{IA}E_A - E_I\vect p_{IA} = -i\hbar(\nabla V)_{IA}.
+\end{equation}
+Third, multiply $\vect p_{AI}$ from the left, sum over $I$, and note that the resulting expression must be real:
+\begin{equation}
+\begin{split}
+\sum_I|(\vect p)_{IA}|^2(E_A - E_I) &= -\sum_Ii\hbar\vect p_{AI}\cdot(\nabla V)_{IA}\\
+&= \sum_Ii\hbar(\nabla V)_{AI}\cdot\vect p_{IA}\\
+&= -(i\hbar/2)[\vect p, \nabla V]_{AA}\\
+&= -(\hbar^2/2)(\nabla^2V)_{AA},
+\end{split}
+\end{equation}
+\origpage{71}%
+which yields (2.255). For the hydrogen atom we have
+\begin{equation}
+\nabla^2V = e^2\delta^{(3)}(\vect x).
+\end{equation}
+Let us also recall that the atomic wave function vanishes at the origin except for $s$ states. The integral that appears in (2.255) is
+\begin{equation}
+\int|\psi_A|^2\nabla^2V\,d^3x = e^2|\psi_A(0)|^2 = \begin{cases}(e^2/\pi n^3a_0^3) & \text{for }s\text{ states},\\ 0 & \text{otherwise},\end{cases}
+\end{equation}
+where
+\begin{equation}
+a_0 = \frac{(\hbar/mc)}{(e^2/4\pi\hbar c)}
+\end{equation}
+is the Bohr radius of the hydrogen atom. The observable energy level shift now becomes
+\begin{equation}
+\Delta E^{(\text{obs})}_A = \frac{8}{3\pi}\left(\frac{e^2}{4\pi\hbar c}\right)^3\left(\frac{e^2}{8\pi a_0}\right)\frac{1}{n^3}\log\left(\frac{E_\gamma^{(\max)}}{\langle E_I - E_A\rangle_{\text{avg}}}\right)
+\end{equation}
+for $s$ states, where we may recall that $(e^2/8\pi a_0)$ is the ionization energy for the ground state of the hydrogen atom (sometimes denoted by $Ry$, the Rydberg energy). For states with $l\ne0$, no observable level shifts are expected.
+
+It is well known that in the Schr\"odinger theory the energy levels of the hydrogen atom depend only on the principal quantum number $n$. As we shall see in Chapter~3, if we solve the hydrogen atom problem using the Dirac equation, the above degeneracy is partially removed by the spin-orbit force, but states with the same $n$ and $j$ are still degenerate. In particular, the $2s\frac12$ and $2p\frac12$ states are exactly degenerate according to the Dirac theory. Although the possible existence of an energy difference between the $2s\frac12$ and $2p\frac12$ states was speculated upon by S.~Pasternack and others even before the 1940's, no precise measurement was made of this energy difference until the development of microwave techniques during the war. In 1947 W.\,E. Lamb and R.\,C. Retherford showed that the radio frequency corresponding to the $2s$--$2p\frac12$ separation is about 1060 Mc, the $2s$ state being the higher of the two.\fn{To appreciate the order of magnitude of the Lamb shift note that the reciprocal wavelength corresponding to 1060 Mc is 0.035 cm$^{-1}$, compared with 27,000 cm$^{-1}$ corresponding to the ionization energy of the ground state.} Bethe derived the formula (2.262) to account for the observation of Lamb and Retherford, usually referred to as the Lamb shift. The average excitation energy $\langle E_I - E_A\rangle_{\text{avg}}$ was estimated numerically for the $2s$ state to be 17.8 times the Rydberg energy, and when $E_\gamma^{(\max)}$ was set to be $mc^2$ (to allow for the breakdown of the whole approach in the relativistic domain), the calculated upward shift for the $2s$ state turned out to be 1040 Mc, in remarkable agreement with observation.
+
+Subsequent relativistic calculations, which will be discussed in Section~4--7, have led to a completely convergent result for this separation.\fn{This is because the self-energy of the free or bound electron is only logarithmically divergent in the relativistic treatment, as first shown by V.\,F. Weisskopf. Crudely speaking, the difference between the two logarithmically divergent expressions that appear in the relativistic approach turns out to be finite just as the difference between the two linearly divergent expressions in (2.253) is only logarithmically divergent.} The \emph{theoretical}
+% Source PDF 42
+\origpage{72}%
+value $1057.7\pm0.2$ Mc is to be compared with the \emph{experimental} value $1057.8\pm0.1$ Mc.\fn{See, however, the first footnote on p.~294.} In any case, the semiquantitative success of Bethe's treatment indicates that the Lamb shift is basically a nonrelativistic low-frequency effect. What is more important, this treatment illustrates how we can extract sensible numbers that can be compared with observation despite the divergence difficulties inherent in the present form of field theory. The idea of mass renormalization which is so basic to the success of Bethe's calculation turns out to play a role just as essential in the more sophisticated relativistic treatment of the Lamb shift.
+
+\problems
+\problem{2--1} The annihilation and creation operators of the electron denoted by $b_{\vect ks}$ and $b^\dagger_{\vect ks}$ are expected to satisfy the anticommutation relation
+\[
+\{b_{\vect ks}, b_{\vect k's'}\} = 0,\qquad\{b_{\vect ks}, b^\dagger_{\vect k's'}\} = \delta_{\vect k\vect k'}\delta_{ss'},
+\]
+where $s$ characterizes the spin state up ($\uparrow$) or down ($\downarrow$). In the Bardeen-Cooper-Schrieffer theory of superconductivity, the annihilation and creation operators for a correlated pair of electrons are defined by
+\[
+c_{\vect k} = b_{-\vect k\downarrow}b_{\vect k\uparrow},\qquad c^\dagger_{\vect k} = b^\dagger_{\vect k\uparrow}b^\dagger_{-\vect k\downarrow}.
+\]
+Show that $[c_{\vect k}, c_{\vect k'}] = 0$, $[c^\dagger_{\vect k}, c^\dagger_{\vect k'}] = 0$. Evaluate $[c_{\vect k}, c^\dagger_{\vect k'}]$.
+
+\problem{2--2} Show that the three independent nonvanishing components of an antisymmetric dyadic
+\[
+\begin{split}
+\vect S_k &= -i\hbar(\bfsym\epsilon^{(i)}\bfsym\epsilon^{(j)} - \bfsym\epsilon^{(j)}\bfsym\epsilon^{(i)})\\
+&= i\hbar(\bfsym\epsilon^{(k)}\times\ \ )
+\end{split}
+\]
+satisfy the angular momentum commutation relation
+\[
+\vect S_i\cdot\vect S_j - \vect S_j\cdot\vect S_i = i\hbar\vect S_k,
+\]
+where $(ijk)$ are cyclic permutations of (1, 2, 3), and $\bfsym\epsilon^{(3)}$ is defined by $\vect k/|\vect k|$. Show also that
+\[
+\vect S_3\cdot\vect u_{\vect k\pm} = \pm\hbar\vect u_{\vect k\pm},\qquad\sum_i^3(\vect S_i\cdot\vect S_i)\vect u_{\vect k\pm} = 2\hbar^2\vect u_{\vect k\pm},
+\]
+where
+\[
+\vect u_{\vect k\pm} = \mp\frac{\bfsym\epsilon^{(1)}\pm i\bfsym\epsilon^{(2)}}{\sqrt2}e^{i\vect k\cdot\vect x}.
+\]
+
+\problem{2--3} When quantized, the neutral scalar field can be expanded as follows:
+\[
+\begin{gathered}
+\phi(\vect x, t) = \sum_{\vect k}c\sqrt{\frac{\hbar}{2\omega V}}(a_{\vect k}(t)e^{i\vect k\cdot\vect x} + a^\dagger_{\vect k}(t)e^{-i\vect k\cdot\vect x});\\
+\omega/c = \sqrt{\vect k^2 + (mc/\hbar)^2},\qquad a_{\vect k}(t) = a_{\vect k}(0)e^{-i\omega t},\\
+[a_{\vect k}, a_{\vect k'}] = [a^\dagger_{\vect k}, a^\dagger_{\vect k'}] = 0,\qquad[a_{\vect k}, a^\dagger_{\vect k'}] = \delta_{\vect k\vect k'}.
+\end{gathered}
+\]
+\origpage{73}%
+(a) Prove the equal-time commutation relation
+\[
+[\phi(\vect x, t), \pi(\vect x', t)] = i\hbar\delta^{(3)}(\vect x - \vect x'),
+\]
+where
+\[
+\pi(\vect x, t) = (1/c^2)(\partial\phi/\partial t).
+\]
+
+(b) Suppose we define the \emph{average field operator} $\bar\phi$ in the neighborhood of the origin by
+\[
+\bar\phi = [1/(2\pi b^2)^{3/2}]\int d^3x\,e^{-r^2/2b^2}\phi(\vect x, t).
+\]
+Show that apart from a numerical factor the vacuum expectation value of $(\bar\phi)^2$ is given by $c\hbar/b^2$, provided $b\ll\hbar/mc$.
+
+\problem{2--4} Consider the photoelectric effect of the ground state of the hydrogen atom.
+
+(a) Using the quantum theory of radiation (as opposed to the semiclassical arguments found in many texts), write the transition matrix element in lowest order.
+
+(b) Show that the differential cross section is
+\[
+\frac{d\sigma}{d\Omega} = 32\left(\frac{e^2}{4\pi\hbar c}\right)\left(\frac{\hbar}{mc}\right)\left(\frac c\omega\right)\frac{1}{(|\vect k_f|a_0)^5}\frac{\sin^2\theta\cos^2\phi}{[1 - (v/c)\cos\theta]^4},
+\]
+if the energy of the incident photon is so large that the final-state wave function of the ejected electron can be approximated by a plane wave. The spherical coordinate variables $\theta$ and $\phi$ are defined in such a way that the incident photon momentum and polarization are along the $z$- and $x$-axes respectively, and $a_0$ stands for the Bohr radius.
+
+\problem{2--5} The phenomenological interaction Hamiltonian responsible for the decay of the $\Sigma^0$ hyperon ($\Sigma^0\to\Lambda + \gamma$) located at $\vect x = 0$ can be taken as
+\[
+\frac{\kappa e\hbar}{(m_\Lambda + m_\Sigma)c}\tau_{\Lambda\Sigma}\bfsym\sigma\cdot(\nabla\times\vect A)\Big|_{\vect x=0},
+\]
+where $\tau_{\Lambda\Sigma}$ is an operator that converts $\Sigma^0$ into $\Lambda$, leaving the spin state unchanged, and $\kappa$ is a dimensionless constant assumed to be of the order of unity.
+
+(a) Show that the angular distribution of the decay is isotropic even when the parent $\Sigma^0$ is polarized.
+
+(b) Find the mean lifetime (in seconds) for $\kappa = 1$ ($m_\Lambda = 1115$ MeV$/c^2$, $m_\Sigma = 1192$ MeV$/c^2$).
+
+\problem{2--6} The metastable $2s$ state of the hydrogen atom turns into the ground state by emitting two photons. The Golden Rule in this case takes the form
+\[
+dw = \frac{2\pi}{\hbar}|T_{fi}|^2\frac{Vd^3k_1}{(2\pi)^3}\frac{Vd^3k_2}{(2\pi)^3}\delta(E_{2s} - E_{1s} - \hbar\omega_1 - \hbar\omega_2)
+\]
+for the emission of photons characterized by $(\vect k_1, \alpha_1)$ and $(\vect k_2, \alpha_2)$. Write out the expression for $T_{fi}$. State explicitly what kind of intermediate states characterized by $(n, l, m)$ give rise to nonvanishing contributions. Simplify your expression as far as you can.
+
+\problem{2--7} Prove that the scattering amplitude of a neutral scalar meson on an infinitely heavy nucleon which has no discrete excited states is zero up to order $g^2$ when the interaction density is given by
+\[
+\Ham = g\phi(\vect x, t)\delta^{(3)}(\vect x - \vect x'),\qquad\vect x' = \text{position of the nucleon}.
+\]
+% Source PDF 43
+\origpage{74}%
+\problem{2--8} A stable, spinless nucleus $A$ of even parity has a spin-one, odd-parity excited state $R$ whose only significant decay mode is $R\to A + \gamma$.
+
+(a) Assuming that excitations to intermediate states other than $R$ are unimportant and ignoring the nuclear Thomson term (due to $\vect A\cdot\vect A$), show that the differential and total scattering cross sections of a $\gamma$-ray by the ground state $A$ are given by
+\[
+\begin{gathered}
+\frac{d\sigma}{d\Omega} = \frac{9}{16}\left(\frac c\omega\right)^2(\bfsym\epsilon^{(\alpha)}\cdot\bfsym\epsilon^{(\alpha')})^2\frac{\Gamma_R^2}{(E_R - E_A - \hbar\omega)^2 + (\Gamma_R^2/4)},\\
+\sigma_{\text{tot}} = \frac32(4\pi\lambdabar^2)\frac{(\Gamma_R^2/4)}{(E_R - E_A - \hbar\omega)^2 + (\Gamma_R^2/4)},
+\end{gathered}
+\]
+where $\lambdabar = c/\omega$. (The second formula can be generalized to resonance scattering involving any multipole transition if we replace 3/2 by $(2J_R + 1)/[2(2J_A + 1)]$.)
+
+(b) Verify that the above expression for the total cross section is equal to $4\pi(c/\omega)\Imag f(\omega)$.
+
+(c) The nucleus C$^{14}$ whose ground state is known to be a $0^+$ state has an excited $1^-$ state (denoted by C$^{14*}$) 6.1 MeV above the ground state. The only decay mode of C$^{14*}$ is known to be C$^{14}$ + $\gamma$. Compute the total cross section at exact resonance and compare it with the cross section for nuclear Thomson scattering due to the C$^{14}$ nucleus as a whole.
+
+\problem{2--9} Assuming that $f(\omega)$ for the scattering of a high-energy photon by the hydrogen atom is given by the Thomson amplitude, derive the sum rule
+\[
+2\pi^2cr_0 = \int_0^\infty\sigma_{\text{tot}}(\omega)\,d\omega.
+\]
+Show that within the framework of the approximations made in this chapter, the above sum rule is equivalent to the well-known Thomas-Reiche-Kuhn sum rule:\fn{Merzbacher (1961) p.~446.}
+\[
+\sum_I\frac{2m\omega_{IA}}{\hbar}|\vect x_{IA}|^2 = 3.
+\]
+
+\problem{2--10} Assuming the validity of perturbation theory, use the fixed-source neutral scalar theory of Problem 2--7 to obtain an expression for the probability of finding one virtual meson of energy ${<}\hbar\omega^{(\max)}$ around the nucleon.
+
+\problem{2--11} Why is it legitimate to ignore Fig.~\ref{fig:2-7}(a) in estimating the Lamb shift?

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\draw[BodyBlue,line width=.9pt] (200:2.6) arc (200:-20:2.6);
+\foreach \a in {160,115,65,20}{
+  \draw[-{Latex[length=3mm,width=2.6mm]},Guide!70!black,line width=2.4pt] ($(\a:2.6)+(\a+90:.45)$) -- ++(\a-90:.95);
+  \fill[ForceRed] (\a:2.6) circle (1.6pt);
+}
+\draw (0.9,.75) circle (5pt); \fill (0.9,.75) circle (1.3pt);
+\node at (0.9,.3) {$\vect B$};
+\end{tikzpicture}

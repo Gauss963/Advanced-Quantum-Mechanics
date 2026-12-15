@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\newcommand{\spinup}[1]{\draw[-{Latex[length=2.2mm]},Guide!70!black,line width=2.6pt] ($(#1)+(-.15,-.3)$)--($(#1)+(-.15,.3)$);}
+\newcommand{\spindn}[1]{\draw[-{Latex[length=2.2mm]},Guide!70!black,line width=2.6pt] ($(#1)+(-.15,.3)$)--($(#1)+(-.15,-.3)$);}
+\newcommand{\decay}[6]{% x, pion, top label, bottom label, top spin, bottom spin
+  \draw[BodyBlue,line width=.9pt] (#1,0) circle (.22);
+  \node[right,font=\footnotesize] at (#1+.2,-.1) {$#2$};
+  \draw[load arrow,->] (#1,.25)--(#1,2.0);
+  \draw[load arrow,->] (#1,-.25)--(#1,-2.0);
+  \node[right] at (#1+.05,1.2) {$#3$};
+  \node[right] at (#1+.05,-1.2) {$#4$};
+  #5{#1,1.2} #6{#1,-1.2}}
+\decay{0}{\pi^+}{\nu_L}{\mu^+}{\spindn}{\spinup}
+\decay{2.8}{\pi^-}{\bar\nu_L}{\mu^-}{\spindn}{\spinup}
+\decay{5.6}{\pi^-}{\mu^-}{\bar\nu_R}{\spinup}{\spindn}
+\decay{8.4}{\pi^-}{\bar\nu_R}{\mu^-}{\spinup}{\spindn}
+\foreach \x/\l in {0/C,2.8/P,5.6/T} \draw[->] (\x+.75,0)--(\x+2.4,0) node[midway,above] {\l};
+\end{tikzpicture}

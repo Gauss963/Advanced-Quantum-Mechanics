@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\newcommand{\spin}[1]{\draw[-{Latex[length=3mm,width=2.8mm]},Guide!70!black,line width=3pt] ($(#1)+(-.22,-.4)$)--($(#1)+(-.22,.4)$);}
+% (a)
+\begin{scope}
+\draw[load arrow,->] (0,.55)--(0,2.8) node[right,pos=.95] {Proton};
+\draw[load arrow,->] (0,-.55)--(0,-2.8) node[right,pos=.95] {$\pi^-$};
+\spin{0,0} \node[left] at (-.5,0) {$\Lambda$};
+\spin{0,1.4}
+\node[right,align=left] at (.4,0) {Probability\\ $|a_s+a_p|^2$};
+\node at (0,-3.3) {(a)};
+\end{scope}
+% (b)
+\begin{scope}[xshift=4.2cm]
+\draw[load arrow,->] (0,.55)--(0,2.8) node[right,pos=.95] {$\pi^-$};
+\draw[load arrow,->] (0,-.55)--(0,-2.8) node[right,pos=.95] {Proton};
+\spin{0,0} \node[left] at (-.5,0) {$\Lambda$};
+\spin{0,-1.4}
+\node[right,align=left] at (.4,0) {Probability\\ $|a_s-a_p|^2$};
+\node at (0,-3.3) {(b)};
+\end{scope}
+\end{tikzpicture}

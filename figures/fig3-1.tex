@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\fill[pattern=north east lines,pattern color=BodyBlue] (0,1.5) rectangle (4.2,1.85);
+\draw[BodyBlue,line width=.9pt] (0,1.5)--(4.2,1.5);
+\fill[pattern=north east lines,pattern color=BodyBlue] (0,-1.85) rectangle (4.2,-1.5);
+\draw[BodyBlue,line width=.9pt] (0,-1.5)--(4.2,-1.5);
+\draw[construction,dashed] (0,0)--(4.2,0);
+\node[left] at (0,1.5) {$E=mc^2$};
+\node[left] at (0,0) {$E=0$};
+\node[left] at (0,-1.5) {$E=-mc^2$};
+\node[above] at (3.2,1.85) {Allowed $E>0$};
+\node[below] at (3.2,-1.85) {Allowed $E<0$};
+\draw[load arrow,<->] (4.7,-1.5)--(4.7,1.5);
+\node[right,fill=white,inner sep=1pt] at (4.75,0) {Forbidden};
+\end{tikzpicture}

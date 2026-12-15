@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\def\up{(0,1)--(2.6,1) .. controls (3.4,1) and (3.8,4) .. (4.6,4) -- (7.6,4)}
+\def\lo{(0,-1)--(2.6,-1) .. controls (3.4,-1) and (3.8,2) .. (4.6,2) -- (7.6,2)}
+% shaded (oscillatory) regions
+\fill[FieldTeal!18] (0,1)--(2.6,1) .. controls (3.4,1) and (3.8,4) .. (4.6,4) -- (7.6,4) -- (7.6,4.6) -- (0,4.6) -- cycle;
+\fill[FieldTeal!18] (0,-1)--(2.6,-1) .. controls (3.4,-1) and (3.8,2) .. (4.6,2) -- (7.6,2) -- (7.6,-1.6) -- (0,-1.6) -- cycle;
+\draw[BodyBlue,line width=1pt] \up; \node[above left] at (7.6,4) {$V$};
+\draw[BodyBlue,line width=1pt,dashed] \lo; \node[above left] at (7.6,2) {$V-2mc^2$};
+\draw (-.2,1.45)--(7.6,1.45); \node[left] at (-.2,1.45) {$E$};
+\node[left] at (-.2,1) {$+mc^2$};
+\node[left] at (-.2,-1) {$-mc^2$};
+\draw[construction,dashed] (2.6,-1.6)--(2.6,4.6);
+\draw[construction,dashed] (4.6,-1.6)--(4.6,4.6);
+\node[above] at (1.3,1.45) {Oscillatory};
+\node[below] at (1.3,1.0) {\textbf{Region I}};
+\node[above] at (3.6,.2) {Damped};
+\node[below] at (3.6,.2) {Region II};
+\node[below] at (6.1,1.95) {Oscillatory};
+\node[below] at (6.1,1.45) {\textbf{Region III}};
+\draw[load arrow,<->] (8.0,1)--(8.0,4) node[midway,right] {$V_{\mathrm{III}}$};
+\draw[construction] (7.6,1)--(8.1,1);
+\end{tikzpicture}

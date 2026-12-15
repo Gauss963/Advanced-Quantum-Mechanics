@@ -53,8 +53,14 @@
 \captionsetup{font=small,labelfont=sc,labelsep=period}
 
 % The book marks footnotes with \ddag, \S, ... restarted on each page (\dag is reserved for Hermitian conjugation).
-\DefineFNsymbols*{book}{\textdaggerdbl\S\textbardbl\P{\textdaggerdbl\textdaggerdbl}{\S\S}}
+\DefineFNsymbols*{book}{\textdaggerdbl\S\textbardbl\P{\textdaggerdbl\textdaggerdbl}{\S\S}{\textbardbl\textbardbl}{\P\P}}
 \setfnsymbol{book}
+% On the first pass perpage resets are not known yet, so the counter can run past
+% the symbol list; wrap around instead of stopping (tectonic halts on that error).
+\makeatletter
+\let\AQM@fnsymbol\@fnsymbol
+\def\@fnsymbol#1{\ifnum#1>8 \AQM@fnsymbol{1}\else\AQM@fnsymbol{#1}\fi}
+\makeatother
 
 % Chapter heading in the style of the book: "CHAPTER 1" then title
 \makeatletter

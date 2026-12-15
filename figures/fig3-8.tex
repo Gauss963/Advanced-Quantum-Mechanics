@@ -1,0 +1,23 @@
+\begin{tikzpicture}[font=\small,line cap=round,el/.style={color=BodyBlue,line width=.95pt}]
+\newcommand{\X}[1]{\node[ForceRed,inner sep=0pt] at (#1) {$\times$};}
+% (a)
+\begin{scope}
+\draw[el] (-.6,-.9) node[below left] {$e^-$} -- (0,0) -- (-.6,.9) node[above left] {$e^-$}; \X{.25,0}
+\node at (-.1,-1.6) {(a) $ie\bar\psi^{(-)}\gamma_\mu\psi^{(+)}A_\mu$};
+\end{scope}
+% (b)
+\begin{scope}[xshift=3.6cm]
+\draw[el] (-.6,-.9) node[below left] {$e^+$} -- (0,0) -- (-.6,.9) node[above left] {$e^+$}; \X{.25,0}
+\node at (-.1,-1.6) {(b) $ie\bar\psi^{(+)}\gamma_\mu\psi^{(-)}A_\mu$};
+\end{scope}
+% (c)
+\begin{scope}[xshift=7.0cm]
+\draw[el] (-.8,-.9) node[below left] {$e^+$} -- (0,.6) -- (.8,-.9) node[below right] {$e^-$}; \X{0,.9}
+\node at (0,-1.6) {(c) $ie\bar\psi^{(+)}\gamma_\mu\psi^{(+)}A_\mu$};
+\end{scope}
+% (d)
+\begin{scope}[xshift=10.6cm]
+\draw[el] (-.8,.9) node[above left] {$e^-$} -- (0,-.6) -- (.8,.9) node[above right] {$e^+$}; \X{0,-.9}
+\node at (0,-1.6) {(d) $ie\bar\psi^{(-)}\gamma_\mu\psi^{(-)}A_\mu$};
+\end{scope}
+\end{tikzpicture}
