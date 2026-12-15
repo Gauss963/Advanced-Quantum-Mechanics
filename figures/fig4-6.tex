@@ -14,7 +14,7 @@
 \node at (1.3,-2.4) {(a)};
 \end{scope}
 % (b) crossed graph
-\begin{scope}[xshift=6cm]
+\begin{scope}[xshift=6.4cm]
 \coordinate (x2) at (0,0); \coordinate (x1) at (2.6,0);
 \draw[fermion] (-.8,-1.6) node[below] {$p_-, s_-$} -- (x2);
 \draw[fermion] (x2) -- node[below,pos=.5,yshift=-1pt] {} (x1);
@@ -24,7 +24,7 @@
 \node at (2.55,1.25) {$k_1, \alpha_1$}; \node at (.05,1.25) {$k_2, \alpha_2$};
 \node[above] at (1.3,.05) {$p_- - k_1$};
 \fill (x2) circle (1.3pt) (x1) circle (1.3pt);
-\node[left] at (x2) {$x_2$}; \node[right] at (x1) {$x_1$};
+\node[above left] at (x2) {$x_2$}; \node[above right] at (x1) {$x_1$};
 \node[below right] at (.05,-.05) {$-e\gamma_\nu$}; \node[below left] at (2.55,-.05) {$-e\gamma_\mu$};
 \node at (1.3,-2.4) {(b)};
 \end{scope}

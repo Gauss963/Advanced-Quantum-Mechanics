@@ -1,20 +1,20 @@
 \begin{tikzpicture}[scale=0.85,font=\small]
 \begin{scope}
-\coordinate (x1) at (0.5,2); \coordinate (x2) at (3.5,2);
-\draw[fermion] (-0.3,0) -- (x1) node[pos=0.3,right]{$p_1$}; \draw[fermion] (x1) -- (-0.3,4) node[pos=0.8,right]{$p_1'$};
-\draw[fermion] (4.3,0) -- (x2) node[pos=0.3,left]{$p_2$}; \draw[fermion] (x2) -- (4.3,4) node[pos=0.8,left]{$p_2'$};
+\coordinate (x1) at (0.5,2); \coordinate (x2) at (4.5,2);
+\draw[fermion] (-0.3,0) -- (x1) node[pos=0.3,left]{$p_1$}; \draw[fermion] (x1) -- (-0.3,4) node[pos=0.8,left]{$p_1'$};
+\draw[fermion] (5.3,0) -- (x2) node[pos=0.3,right]{$p_2$}; \draw[fermion] (x2) -- (5.3,4) node[pos=0.8,right]{$p_2'$};
 \draw[meson] (x1) -- (x2);
 \fill (x1) circle (1.5pt) node[left]{$x_1$}; \fill (x2) circle (1.5pt) node[right]{$x_2$};
-\node[below] at (2,1.95) {$\dfrac{1}{i[(p_1-p_1')^2+\mu^2-i\epsilon]}$};
-\node at (2,-0.7) {(a)};
+\node[below,font=\footnotesize] at (2.5,1.9) {$\dfrac{1}{i[(p_1-p_1')^2+\mu^2-i\epsilon]}$};
+\node at (2.5,-0.7) {(a)};
 \end{scope}
-\begin{scope}[xshift=5.8cm]
-\coordinate (x1) at (0.5,2); \coordinate (x2) at (3.5,2);
-\draw[fermion] (-0.3,0) -- (x1) node[pos=0.3,right]{$p_1$}; \draw[fermion] (x1) -- (3.2,4) node[pos=0.9,below]{$p_2'$};
-\draw[fermion] (4.3,0) -- (x2) node[pos=0.3,left]{$p_2$}; \draw[fermion] (x2) -- (0.8,4) node[pos=0.9,below]{$p_1'$};
+\begin{scope}[xshift=7.4cm]
+\coordinate (x1) at (0.5,2); \coordinate (x2) at (4.5,2);
+\draw[fermion] (-0.3,0) -- (x1) node[pos=0.3,left]{$p_1$}; \draw[fermion] (x1) -- (4.0,4) node[pos=0.9,below right]{$p_2'$};
+\draw[fermion] (5.3,0) -- (x2) node[pos=0.3,right]{$p_2$}; \draw[fermion] (x2) -- (1.0,4) node[pos=0.9,below left]{$p_1'$};
 \draw[meson] (x1) -- (x2);
 \fill (x1) circle (1.5pt) node[left]{$x_1$}; \fill (x2) circle (1.5pt) node[right]{$x_2$};
-\node[below] at (2,1.95) {$\dfrac{1}{i[(p_1-p_2')^2+\mu^2-i\epsilon]}$};
-\node at (2,-0.7) {(b)};
+\node[below,font=\footnotesize] at (2.5,1.9) {$\dfrac{1}{i[(p_1-p_2')^2+\mu^2-i\epsilon]}$};
+\node at (2.5,-0.7) {(b)};
 \end{scope}
 \end{tikzpicture}

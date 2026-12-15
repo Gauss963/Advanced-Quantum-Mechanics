@@ -10,11 +10,11 @@
 \fill (a) circle (1.3pt) (b) circle (1.3pt);
 \node[left] at (b) {$x''$}; \node[right] at (a) {$x'$};
 \node[above] at (1.35,.42) {$K_F(x, x')$};
-\node[below] at (1.45,.2) {$= \sum\frac{m}{EV}u\bar ue^{ip\cdot(x - x')}$};
+\node[below,font=\scriptsize] at (1.6,-.25) {$= \sum\frac{m}{EV}u\bar ue^{ip\cdot(x - x')}$};
 \node at (1.4,-1.9) {(a) $t' > t''$};
 \end{scope}
 % (b) t'' > t'
-\begin{scope}[xshift=6.2cm]
+\begin{scope}[xshift=6.6cm]
 \coordinate (b) at (0,.9); \coordinate (a) at (2.8,.1);
 \draw[fermion] (-.8,-1.4) -- (b);
 \draw[fermion] (b) -- (a);
@@ -24,7 +24,7 @@
 \fill (a) circle (1.3pt) (b) circle (1.3pt);
 \node[above left] at (b) {$x''$}; \node[right] at (a) {$x'$};
 \node[above] at (1.6,.55) {$K_F(x, x')$};
-\node[below] at (1.3,.25) {$= -\sum\frac{m}{EV}v\bar ve^{-ip\cdot(x - x')}$};
+\node[below,font=\scriptsize] at (1.45,-.4) {$= -\sum\frac{m}{EV}v\bar ve^{-ip\cdot(x - x')}$};
 \node at (1.4,-1.9) {(b) $t'' > t'$};
 \end{scope}
 \end{tikzpicture}
