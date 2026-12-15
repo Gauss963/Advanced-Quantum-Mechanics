@@ -1,0 +1,24 @@
+\begin{tikzpicture}[font=\footnotesize,line cap=round]
+% (a) photon k absorbed at the later vertex, k' emitted first
+\begin{scope}
+\coordinate (a) at (0,0); \coordinate (b) at (2.4,0);
+\draw[fermion] (-.8,-1.5) node[below] {$p, s$} -- (a);
+\draw[fermion] (a) -- node[below] {$p - k'$} (b);
+\draw[fermion] (b) -- (3.2,1.6) node[above right] {$p', s'$};
+\draw[photon] (a) -- (-1.0,1.6) node[above] {$k', \alpha'$};
+\draw[photon] (b) -- (3.4,-1.5) node[below] {$k, \alpha$};
+\fill (a) circle (1.3pt) (b) circle (1.3pt);
+\node at (1.2,-2.3) {(a)};
+\end{scope}
+% (b) photon k absorbed first
+\begin{scope}[xshift=5.4cm]
+\coordinate (a) at (0,0); \coordinate (b) at (2.0,.6);
+\draw[fermion] (-.8,-1.5) node[below] {$p, s$} -- (a);
+\draw[fermion] (a) -- node[above left] {$p + k$} (b);
+\draw[fermion] (b) -- (2.8,1.9) node[above right] {$p', s'$};
+\draw[photon] (a) -- (1.2,-1.5) node[below right] {$k, \alpha$};
+\draw[photon] (b) -- (1.0,1.9) node[above] {$k', \alpha'$};
+\fill (a) circle (1.3pt) (b) circle (1.3pt);
+\node at (1.0,-2.3) {(b)};
+\end{scope}
+\end{tikzpicture}

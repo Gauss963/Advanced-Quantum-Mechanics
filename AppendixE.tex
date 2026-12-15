@@ -1,0 +1,241 @@
+% Source PDF 164
+\origpage{315}%
+\chapter[Feynman Integrals; Self-Energy and Anomalous Moment]{Feynman Integrals; the Computations of the Self-Energy and the Anomalous Magnetic Moment of the Electron}
+\label{app:E}
+
+When the energy-momentum of an internal line in a Feynman diagram is not completely fixed, there is a nontrivial integration to be performed in four-dimensional $k$-space. To make an attack on such a four-dimensional integral, R.\,P. Feynman invented a set of very clever tricks.
+
+\runin{Useful formulas.} We first prove
+\begin{gather}
+\int\frac{d^4k}{(2\pi)^4}\frac{1}{(k^2+s-i\epsilon)^3} = \frac{i}{32\pi^2s}, \tag{E.1a}\\
+\int\frac{d^4k}{(2\pi)^4}\frac{k_\mu}{(k^2+s-i\epsilon)^3} = 0, \tag{E.1b}
+\end{gather}
+\addtocounter{equation}{1}%
+from which many other useful formulas can be derived. The second one (E.1b) is obvious, since the integrand is an odd function of $k_\mu$ and the integration is over all values of $\vect k$ and $k_0$. To prove (E.1a) we start with a simpler one-dimensional integral
+\begin{equation}
+\int_{-\infty}^\infty\frac{dk_0}{k^2+s-i\epsilon} = \int_{-\infty}^\infty\frac{dk_0}{|\vect k|^2-k_0^2+s-i\epsilon}.
+\end{equation}
+We can handle this integral by the usual contour method. Noting that there are poles at $k_0=\pm(\sqrt{|\vect k|^2+s}-i\delta)$, we get the result
+\begin{equation}
+\int_{-\infty}^\infty\frac{dk_0}{(k^2+s-i\epsilon)} = \frac{i\pi}{\sqrt{|\vect k|^2+s}}
+\end{equation}
+(whether we close the contour in the upper half-plane or in the lower half-plane). We now differentiate both sides of (E.3) twice with respect to $s$ to obtain
+\begin{equation}
+\int_{-\infty}^\infty\frac{dk_0}{(k^2+s-i\epsilon)^3} = \frac{3i\pi}{8}\frac{1}{(|\vect k|^2+s)^{5/2}}.
+\end{equation}
+The remaining three-dimensional ($\vect k$-space) integration is elementary since the integrand is spherically symmetric. Using
+\begin{equation}
+\begin{split}
+\int\frac{d^3k}{(|\vect k|^2+s)^{5/2}} &= 4\pi\int_0^\infty\frac{|\vect k|^2d|\vect k|}{(|\vect k|^2+s)^{5/2}}\\
+&= \frac{4\pi}{3s},
+\end{split}
+\end{equation}
+we readily obtain (E.1a).
+% Source PDF 165
+\origpage{316}%
+
+We now substitute $k\to k-p$ for the integration variable in (E.1a) and (E.1b); we also let $s\to s-p^2$. We then get variations of (E.1a) and (E.1b) as follows:
+\begin{gather}
+\int\frac{d^4k}{(2\pi)^4}\frac{1}{(k^2-2k\cdot p+s-i\epsilon)^3} = \frac{i}{32\pi^2(s-p^2)}, \tag{E.6a}\\
+\int\frac{d^4k}{(2\pi)^4}\frac{k_\mu}{(k^2-2k\cdot p+s-i\epsilon)^3} = \frac{ip_\mu}{32\pi^2(s-p^2)}, \tag{E.6b}
+\end{gather}
+\addtocounter{equation}{1}%
+which are quite useful. Furthermore, differentiating both sides of (E.6a) and (E.6b) with respect to $s$ and $p_\nu$, we obtain more useful formulas:
+\begin{gather}
+\int\frac{d^4k}{(2\pi)^4}\frac{1}{(k^2-2k\cdot p+s-i\epsilon)^4} = \frac{i}{96\pi^2(s-p^2)^2}, \tag{E.7a}\\
+\int\frac{d^4k}{(2\pi)^4}\frac{k_\mu}{(k^2-2k\cdot p+s-i\epsilon)^4} = \frac{ip_\mu}{96\pi^2(s-p^2)^2}, \tag{E.7b}\\
+\int\frac{d^4k}{(2\pi)^4}\frac{k_\mu k_\nu}{(k^2-2k\cdot p+s-i\epsilon)^4} = \frac{i}{96\pi^2(s-p^2)^2}\left[p_\mu p_\nu+\frac12(s-p^2)\delta_{\mu\nu}\right]. \tag{E.7c}
+\end{gather}
+\addtocounter{equation}{1}%
+In practice the denominator of the integrand of a typical four-dimensional integral is made up of different invariant factors multiplied together, for example, $(k^2-2p\cdot k)(k^2+\Lambda^2)^2$. Such a product can always be rewritten so that formulas (E.6a) through (E.7c) are immediately applicable. To see this we make use of what is known as the \emph{parametrization method} (also introduced to covariant perturbation theory by Feynman.) The simplest relation along this line is
+\begin{equation}
+\frac{1}{ab} = \int_0^1\frac{dx}{[ax+b(1-x)]^2},
+\end{equation}
+which can easily be proved by considering
+\begin{equation}
+\frac{1}{ab} = \frac{1}{b-a}\int_a^b\frac{dz}{z^2}
+\end{equation}
+with $z=ax+b(1-x)$. Differentiating (E.8) with respect to $a$ we get
+\begin{equation}
+\frac{1}{a^2b} = 2\int_0^1\frac{x\,dx}{[ax+b(1-x)]^3}.
+\end{equation}
+A slight generalization of (E.8) is
+\begin{equation}
+\frac{1}{abc} = 2\int_0^1dx\int_0^{1-x}dy\,\frac{1}{[a+(b-a)x+(c-a)y]^3},
+\end{equation}
+the proof of which is left as an exercise for the reader. From this relation we further obtain
+\begin{equation}
+\frac{1}{a^2bc} = 6\int_0^1dx\int_0^{1-x}dy\,\frac{(1-x-y)}{[a+(b-a)x+(c-a)y]^4},\quad\text{etc.}
+\end{equation}
+
+\runin{Electron self-energy.} Let us see how we can apply Feynman's method to compute the electron self-energy. According to (4.385), (4.386), and (4.389) we have
+\begin{equation}
+\delta m = -ie^2\int\frac{d^4k}{(2\pi)^4}\gamma_\mu\frac{[-i\gamma\cdot(p-k)+m]}{-2p\cdot k+k^2}\gamma_\mu\left(\frac{1}{k^2}\right)\left(\frac{\Lambda^2}{k^2+\Lambda^2}\right)\bigg|_{i\gamma\cdot p=-m},
+\end{equation}
+\origpage{317}%
+where the prescription $k^2\to k^2-i\epsilon$ is implicit. But
+\begin{equation}
+\begin{split}
+\gamma_\mu[-i\gamma\cdot(p-k)+m]\gamma_\mu &= 2i\gamma\cdot(p-k)+4m\\
+&= -2i\gamma\cdot k+2m,
+\end{split}
+\end{equation}
+provided that the whole expression is sandwiched by $\bar u^{(s')}(\vect p)$ from the left and $u^{(s)}(\vect p)$ from the right. We can, of course, use (E.11) to combine the three factors in the denominator of (E.13), but instead we choose to use
+\begin{equation}
+\left(\frac{1}{k^2}\right)\left(\frac{\Lambda^2}{k^2+\Lambda^2}\right) = \int_0^{\Lambda^2}dt\,\frac{1}{(k^2+t)^2}
+\end{equation}
+and take advantage of (E.10). We then have
+\begin{equation}
+\begin{split}
+\delta m &= -ie^2\int\frac{d^4k}{(2\pi)^4}\int_0^{\Lambda^2}dt\,\frac{(-2i\gamma\cdot k+2m)}{(-2p\cdot k+k^2)(k^2+t)^2}\\
+&= -ie^2\int\frac{d^4k}{(2\pi)^4}\int_0^{\Lambda^2}dt\int_0^1\frac{2x\,dx(-2i\gamma\cdot k+2m)}{[(k^2+t)x+(k^2-2p\cdot k)(1-x)]^3}\\
+&= -ie^2\int_0^1dx\int_0^{\Lambda^2}dt\int\frac{d^4k}{(2\pi)^4}\frac{(4mx-4i\gamma\cdot kx)}{[k^2-2k\cdot p(1-x)+tx]^3},
+\end{split}
+\end{equation}
+to which (E.6a) and (E.6b) are immediately applicable when we recall that $k^2$ actually means $k^2-i\epsilon$. The $k$-space integration gives
+\begin{equation}
+\begin{split}
+\delta m &= e^2\int_0^1dx\int_0^{\Lambda^2}dt\,\frac{4mx-4i\gamma\cdot px(1-x)}{32\pi^2[tx-p^2(1-x)^2]}\bigg|_{i\gamma\cdot p=-m}\\
+&= \frac{e^2m}{8\pi^2}\int_0^1dx\int_0^{\Lambda^2}dt\,\frac{(2x-x^2)}{tx+m^2(1-x)^2}.
+\end{split}
+\end{equation}
+We integrate over $t$, remembering $\Lambda^2\gg m^2$, as follows:
+\begin{equation}
+\begin{split}
+\int_0^{\Lambda^2}\frac{dt}{tx+m^2(1-x)^2} &= \frac1x\log\left[\frac{\Lambda^2x+m^2(1-x)^2}{m^2(1-x)^2}\right]\\
+&\approx \frac1x\log\left[\frac{\Lambda^2x}{m^2(1-x)^2}\right]\\
+&= \frac1x\left\{\log\left(\frac{\Lambda^2}{m^2}\right)+\log\left[\frac{x}{(1-x)^2}\right]\right\}.
+\end{split}
+\end{equation}
+(When $x$ is extremely close to zero, the approximation we have made breaks down but note that we later integrate over $x$.) The final integration over $x$ is elementary; we end up with
+\begin{equation}
+\delta m \simeq \left(\frac{e^2}{4\pi}\right)\frac{3m}{4\pi}\log\left(\frac{\Lambda^2}{m^2}\right) = \frac{3\alpha m}{2\pi}\log\left(\frac\Lambda m\right)
+\end{equation}
+up to an additive constant, which, of course, is insignificant when it appears together with a divergent expression.\fn{In fact, the actual value of the additive constant is characteristic of the particular form of the cut-off function we have used.} We may mention that this covariant calculation is several times shorter than the original calculation of the same quantity by V.\,F. Weisskopf who used the old-fashioned perturbation theory.
+% Source PDF 166
+\origpage{318}%
+
+\runin{Vertex correction; the anomalous magnetic moment of the electron.} As a second application of Feynman's method, we consider the four-dimensional integral which we encountered in connection with the vertex correction (cf.\ Eq.~4.446). Setting $p^2=p'^2=-m^2$, we get
+\begin{equation}
+\begin{split}
+&\Lambda_\mu(p',p)|_{i\gamma\cdot p'=-m,\,i\gamma\cdot p=-m}\\
+&\quad= ie^2\int\frac{d^4k}{(2\pi)^4}\frac{\gamma_\nu[-i\gamma\cdot(p'-k)+m]\gamma_\mu[-i\gamma\cdot(p-k)+m]\gamma_\nu}{k^2(k^2-2p'\cdot k)(k^2-2p\cdot k)}.
+\end{split}
+\end{equation}
+This integral is divergent at both large and small values of $|k^2|$. We therefore modify the photon propagator as follows:
+\begin{equation}
+\begin{split}
+\frac{1}{k^2}\longrightarrow\left(\frac{1}{k^2+\lambda_{\min}^2}\right)\left(\frac{\Lambda^2}{k^2+\Lambda^2}\right) &\approx \frac{\Lambda^2-\lambda_{\min}^2}{(k^2+\lambda_{\min}^2)(k^2+\Lambda^2)}\\
+&= \frac{1}{k^2+\lambda_{\min}^2}-\frac{1}{k^2+\Lambda^2} = \int_{\lambda_{\min}^2}^{\Lambda^2}\frac{dt}{(k^2+t)^2},
+\end{split}
+\end{equation}
+where $\lambda_{\min}$ is a fictitious ``photon mass'' assumed to be much smaller than $m$. We then have
+\begin{equation}
+\Lambda_\mu(p',p)|_{i\gamma\cdot p'=-m,\,i\gamma\cdot p=-m} = ie^2\int\frac{d^4k}{(2\pi)^4}\int_{\lambda_{\min}^2}^{\Lambda^2}dt\,\frac{N_\mu}{D},
+\end{equation}
+with
+\begin{gather}
+N_\mu = \gamma_\nu[-i\gamma\cdot(p'-k)+m]\gamma_\mu[-i\gamma\cdot(p-k)+m]\gamma_\nu, \tag{E.23a}\\
+D = (k^2+t)^2(k^2-2p\cdot k)(k^2-2p'\cdot k). \tag{E.23b}
+\end{gather}
+\addtocounter{equation}{1}%
+Using (4.341), we can simplify the numerator $N_\mu$:\fn{The reader may wonder why we do not simplify further the third term of (E.24) using $\gamma_\mu(\gamma\cdot b)+(\gamma\cdot b)\gamma_\mu=2b_\mu$. The reason is that eventually we wish to express $\Lambda_\mu(p',p)$ in terms of $q_\nu\sigma_{\nu\mu}$ and $\gamma_\mu$, not in terms of $p_\mu+p_\mu'$ and $\gamma_\mu$.}
+\begin{equation}
+\begin{split}
+N_\mu &= 2\gamma\cdot p\gamma_\mu\gamma\cdot p' - 2(\gamma\cdot p\gamma_\mu\gamma\cdot k+\gamma\cdot k\gamma_\mu\gamma\cdot p')\\
+&\quad-2im[\gamma_\mu\gamma\cdot(p+p'-2k)+\gamma\cdot(p+p'-2k)\gamma_\mu]\\
+&\quad+2\gamma\cdot k\gamma_\mu\gamma\cdot k - 2\gamma_\mu m^2.
+\end{split}
+\end{equation}
+As for the denominator we can combine the various factors in $D$, using (E.12):
+\begin{equation}
+\frac1D = 6\int_0^1dx\int_0^{1-x}dy\,\frac{(1-x-y)}{[k^2+t-(2p\cdot k+t)x-(2p'\cdot k+t)y]^4}.
+\end{equation}
+We propose to perform the indicated integrations in the order $k$, $t$, $y$, and $x$. The $k$-space integration can be performed immediately if we take advantage of (E.7):
+\begin{equation}
+\int\frac{d^4k}{(2\pi)^4}\frac{N_\mu}{[k^2-2k\cdot(px+p'y)+t(1-x-y)]^4} = \frac{iM_\mu}{96\pi^2[t(1-x-y)-(px+p'y)^2]^2},
+\end{equation}
+\origpage{319}%
+where
+\begin{equation}
+\begin{split}
+M_\mu &= 2\gamma\cdot p\gamma_\mu\gamma\cdot p' - 2[\gamma\cdot p\gamma_\mu\gamma\cdot(px+p'y)+\gamma\cdot(px+p'y)\gamma_\mu\gamma\cdot p']\\
+&\quad-2im[\gamma_\mu\gamma\cdot(p+p'-2px-2p'y)+\gamma\cdot(p+p'-2px-2p'y)\gamma_\mu]\\
+&\quad+2[\gamma\cdot(px+p'y)\gamma_\mu\gamma\cdot(px+p'y)]\\
+&\quad-2[t(1-x-y)-(px+p'y)^2]\gamma_\mu - 2m^2\gamma_\mu.
+\end{split}
+\end{equation}
+We can eliminate $p$ and $p'$ in favor of $m$, $q$, and $q^2$, remembering $p'=p+q$, $p\cdot p'=-[m^2+(q^2/2)]$ and keeping in mind that $-i\gamma\cdot p$ ($-i\gamma\cdot p'$) standing on the right (left) can always be replaced by $m$, for example,
+\begin{equation}
+i\gamma\cdot p'|_{\mathrm{right}}\longrightarrow -m+i\gamma\cdot q.
+\end{equation}
+We then have
+\begin{equation}
+\begin{split}
+M_\mu &= \gamma_\mu\{-2t(1-x-y)-4m^2[(x+y)^2-(1-x-y)]-2q^2xy\}\\
+&\quad+im\gamma_\mu\gamma\cdot q[-2x+2(x+y)y]+im\gamma\cdot q\gamma_\mu[2y-2(x+y)x]\\
+&\quad+\gamma\cdot q\gamma_\mu\gamma\cdot q(-2xy+2x+2y-2).
+\end{split}
+\end{equation}
+We further note that the physically observable effects such as the magnetic moment must be independent of the particular gauge which we use for the external potential. So we may as well assume that the external potential satisfies the Lorentz condition which reads in momentum space as follows:
+\begin{equation}
+q_\nu\tilde A_\nu(q) = 0.
+\end{equation}
+This means that we can replace $\gamma_\mu\gamma\cdot q$ by $-\gamma\cdot q\gamma_\mu$ (or vice versa) since the difference is just $2q_\mu$ which gives zero when contracted with $\tilde A_\mu(q)$. Using
+\begin{equation}
+\begin{split}
+\gamma_\mu\gamma\cdot q &\rightleftarrows -\gamma\cdot q\gamma_\mu,\\
+\gamma\cdot q\gamma_\mu\gamma\cdot q &\longrightarrow -q^2\gamma_\mu,
+\end{split}
+\end{equation}
+we can write (E.29) as
+\begin{equation}
+\begin{split}
+M_\mu &= \gamma_\mu\{-2t(1-x-y)-4m^2[(x+y)^2-(1-x-y)]-2q^2(1-x-y)\}\\
+&\quad+\frac{(\gamma\cdot q\gamma_\mu-\gamma_\mu\gamma\cdot q)}{2i}[-2m(x+y)(1-x-y)].
+\end{split}
+\end{equation}
+Recall that $\Lambda_\mu$ is given by
+\begin{equation}
+\begin{split}
+&\Lambda_\mu(p',p)|_{i\gamma\cdot p'=-m,\,i\gamma\cdot p=-m}\\
+&\quad= -\frac{6e^2}{96\pi^2}\int_0^1dx\int_0^{1-x}dy\int_{\lambda_{\min}^2}^{\Lambda^2}dt\,\frac{(1-x-y)M_\mu}{[t(1-x-y)+m^2(x+y)^2+q^2xy]^2}.
+\end{split}
+\end{equation}
+It is now clear that when the $x$-, $y$-, and $t$-integrations are performed, $\Lambda_\mu$ can be written as\fn{This form of $\Lambda_\mu$ can be shown to follow from Lorentz invariance, parity conservation, and charge conservation (gauge invariance) alone.}
+\begin{equation}
+\Lambda_\mu(p',p)|_{i\gamma\cdot p'=-m,\,i\gamma\cdot p=-m} = \gamma_\mu G_1(q^2) + (1/2m)q_\nu\sigma_{\nu\mu}G_2(q^2).
+\end{equation}
+% Source PDF 167
+\origpage{320}%
+As we explained in the main text, the Schwinger correction to the magnetic moment is given by the coefficient of the $q_\nu\sigma_{\nu\mu}$-term at small values of $q^2$. So let us calculate $G_2(0)$:
+\begin{equation}
+G_2(0) = \frac{\alpha}{4\pi}(2m)^2\int_0^1dx\int_0^{1-x}dy\int_{\lambda_{\min}^2}^{\Lambda^2}dt\,\frac{(x+y)(1-x-y)^2}{[t(1-x-y)+m^2(x+y)^2]^2}.
+\end{equation}
+The $t$-integration gives
+\begin{equation}
+\begin{split}
+&\int_{\lambda_{\min}^2}^{\Lambda^2}dt\,\frac{1}{[t(1-x-y)+m^2(x+y)^2]^2} = \frac{1}{1-x-y}\\
+&\quad\times\left[\frac{1}{\lambda_{\min}^2(1-x-y)+m^2(x+y)^2}-\frac{1}{\Lambda^2(1-x-y)+m^2(x+y)^2}\right].
+\end{split}
+\end{equation}
+The integral is completely convergent at the upper limit; we can safely let $\Lambda^2\to\infty$. We may also be tempted to set $\lambda_{\min}^2=0$, but, because the domain of the $x$-$y$ integration includes the point $x=y=0$, it is safer to keep $\lambda_{\min}^2$ at this stage. Thus
+\begin{equation}
+G_2(0) = \frac{\alpha m^2}{\pi}\int_0^1dx\int_0^{1-x}dy\,\frac{(x+y)(1-x-y)}{\lambda_{\min}^2(1-x-y)+m^2(x+y)^2}.
+\end{equation}
+Now this integral is seen to be finite even if $\lambda_{\min}^2=0$, since
+\begin{gather}
+\int_0^1dx\int_0^{1-x}dy = \tfrac12, \tag{E.38a}\\
+\int_0^1dx\int_0^{1-x}dy\,\frac{1}{x+y} = -\int_0^1\log x\,dx = 1. \tag{E.38b}
+\end{gather}
+\addtocounter{equation}{1}%
+It is therefore legitimate to set $\lambda_{\min}^2=0$ after all. This would not be the case if the numerator in (E.37) contained a term independent of $x$ and $y$; in fact, in integrating some of the $\gamma_\mu$ terms in (E.32) it is essential to keep $\lambda_{\min}^2$ to obtain a result that goes as $\log(m^2/\lambda_{\min}^2)$ (which is responsible for the ``infrared catastrophe'' as $\lambda_{\min}\to0$). With $\lambda_{\min}^2=0$, the integral (E.37) can be trivially performed using (E.38). We get
+\begin{equation}
+G_2(0) = \alpha/2\pi,
+\end{equation}
+which is just Schwinger's result.
+
+We emphasize again that the anomalous magnetic moment which we obtain from (E.35) becomes completely independent of the cut-off $\Lambda$ and the fictitious photon mass $\lambda_{\min}$ as we let $\Lambda\to\infty$ and $\lambda_{\min}\to0$. If we are just interested in computing the anomalous moment, it is actually not necessary to modify the photon propagator according to (E.21). We have deliberately calculated it in this way because (a) the method we have used also enables us to calculate $G_1(q^2)$ in a straightforward way, and (b), using this method, we can easily see how the computed value of the magnetic moment of the electron (muon) would be modified if the cut-off $\Lambda$ were not too high compared to the electron (muon) mass (cf.\ Problem 4--17). As we mentioned in the main text, $G_1(0)=L$ (which is also equal to $B$ because of the Ward identity) is logarithmically dependent on both $\Lambda$ and $\lambda_{\min}$;
+% Source PDF 168
+\origpage{321}%
+the logarithmic dependence on $\Lambda$ is readily seen to arise from (E.32) and (E.33) since the integrand contains a term that goes like $1/t$ for large values of $t$. On the other hand, the \emph{difference} $G_1(q^2)-G_1(0)$ [which is the coefficient of the $\gamma_\mu$ part of $\Lambda_\mu^f(p',p)$] depends only on $\lambda_{\min}$ (cf.\ Eq.~4.462). If any strength remains, the reader is encouraged to complete the evaluation of the integral (E.33) by computing the coefficient $L$ and $G_1(q^2)-G_1(0)$ (for small values of $q^2$).

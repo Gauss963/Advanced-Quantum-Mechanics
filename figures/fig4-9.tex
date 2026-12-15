@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex,font=\small,
+  spin/.style={draw=Guide!70!black,line width=2.2pt,-{Latex[length=2.4mm,width=2.4mm]}},
+  mom/.style={draw=ForceRed,line width=.9pt,->}]
+\foreach \x/\s/\lab in {0/1/{\Psi_{RR}},1.6/-1/{\Psi_{LL}}}{
+  \draw[mom] (\x,.15) -- (\x,2.0);
+  \draw[mom] (\x,-.15) -- (\x,-2.0);
+  % spin of the upward photon (top) and of the downward photon (bottom)
+  \draw[spin] (\x-.14,1.0-.35*\s) -- (\x-.14,1.0+.35*\s);
+  \draw[spin] (\x-.14,-1.0+.35*\s) -- (\x-.14,-1.0-.35*\s);
+  \node[right] at (\x+.05,-1.25) {$\lab$};
+}
+\end{tikzpicture}

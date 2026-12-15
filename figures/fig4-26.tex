@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=0.85,font=\small]
+\coordinate (v) at (1,2); \coordinate (a) at (3.2,2); \coordinate (b) at (5.2,2);
+\draw[fermion] (0.2,0) -- (v); \draw[fermion] (v) -- (0,3.6);
+\draw[photon] (v) -- (a);
+\draw[fermion] (a) .. controls (3.8,2.7) and (4.6,2.7) .. (b);
+\draw[fermion] (b) .. controls (4.6,1.3) and (3.8,1.3) .. (a);
+\node at (b) {$\times$};
+\end{tikzpicture}

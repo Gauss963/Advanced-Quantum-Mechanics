@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.85,font=\small]
+\begin{scope}
+\coordinate (a) at (0.8,1.2); \coordinate (b) at (0.8,2.8);
+\draw[fermion] (0,0) -- (a) node[pos=0.4,right]{Proton};
+\draw[fermion] (a) -- (b) node[midway,left]{Neutron};
+\draw[fermion] (b) -- (0,4) node[pos=0.6,right]{Proton};
+\draw[meson] (b) .. controls (1.9,2.6) and (1.9,1.4) .. (a);
+\node at (1.6,2) {$\times$}; \node at (1.6,2.9) {$\pi^+$};
+\node at (0.6,-0.6) {(a)};
+\end{scope}
+\begin{scope}[xshift=4cm]
+\coordinate (a) at (0.6,3.2); \coordinate (b) at (2.2,3.2); \coordinate (x) at (3.0,2);
+\draw[fermion] (2.2,0) -- (x) node[pos=0.5,right]{Proton};
+\draw[fermion] (x) -- (b);
+\draw[fermion] (b) -- (a) node[midway,below]{Neutron};
+\draw[fermion] (a) -- (0,4) node[pos=0.5,left]{Proton};
+\draw[meson] (a) .. controls (1.0,3.9) and (1.8,3.9) .. (b);
+\node at (1.4,4.0) {$\pi^+$};
+\node at (3.25,2) {$\times$};
+\node at (1.4,-0.6) {(b)};
+\end{scope}
+\end{tikzpicture}

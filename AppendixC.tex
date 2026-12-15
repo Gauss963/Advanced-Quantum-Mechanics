@@ -1,0 +1,178 @@
+% Source PDF 160
+\origpage{308}%
+\chapter{Pauli's Fundamental Theorem}
+\label{app:C}
+
+Before we prove Pauli's fundamental theorem that guarantees the representation independence of the gamma matrices, we shall summarize the properties of the gamma matrices obtained in the main text. In Section 3--5 we showed that we can construct sixteen $4\times4$ matrices denoted by $\Gamma_A$ with $A=1,\ldots,16$. They are
+\begin{equation}
+\Gamma_A = 1,\quad\gamma_\mu,\quad\sigma_{\mu\nu},\quad i\gamma_5\gamma_\mu,\quad\text{and}\quad\gamma_5,
+\end{equation}
+each of which satisfies
+\begin{equation}
+\Gamma_A^2 = 1.
+\end{equation}
+Using the anticommutation relation between $\gamma_\mu$ and $\gamma_\nu$ alone (that is, without recourse to any particular representation), we can show by direct inspection the following two additional properties:
+\begin{enumerate}[label=\alph*)]
+\item Define a constant $\eta_{AB}$ by
+\begin{equation}
+\Gamma_A\Gamma_B = \eta_{AB}\Gamma_C.
+\end{equation}
+Then
+\begin{equation}
+\eta_{AB} = +1,\ -1,\ +i\quad\text{or}\quad -i.
+\end{equation}
+\item Matrices $\Gamma_A$ and $\Gamma_B$ either commute or anticommute (that is, $\Gamma_A\Gamma_B=\pm\Gamma_B\Gamma_A$). Moreover, for every $\Gamma_A$ ($\neq1$), there exists at least one $\Gamma_B$ with the property
+\begin{equation}
+\Gamma_B\Gamma_A\Gamma_B = -\Gamma_A.
+\end{equation}
+As examples of property (b), we may mention that (C.5) can be checked for $\Gamma_A=i\gamma_5\gamma_3$ and $\sigma_{12}$ as follows:
+\begin{equation}
+\gamma_5(i\gamma_5\gamma_3)\gamma_5 = -i\gamma_5\gamma_3,\qquad \gamma_2\sigma_{12}\gamma_2 = -\sigma_{12}.
+\end{equation}
+As we already mentioned in the main text (see footnote on p.~106), using property (b) we can readily prove the following which we call property (c).
+\item Any $4\times4$ matrix $X$ can be expanded in a unique linear combination
+\begin{equation}
+X = \sum_{A=1}^{16}x_A\Gamma_A.
+\end{equation}
+\end{enumerate}
+To prove Pauli's fundamental theorem we must first demonstrate what is known as Schur's lemma which is stated as follows:
+\begin{quote}
+Suppose that there is a $4\times4$ matrix with the property
+\begin{equation}
+[X,\gamma_\mu] = 0\quad\text{for every}\quad\gamma_\mu\quad(\mu=1,2,3,4);
+\end{equation}
+then $X$ is a multiple of the identity matrix.
+\end{quote}
+\origpage{309}%
+The proof of this lemma goes as follows. Using property (c) we can expand $X$
+\begin{equation}
+X = x_A\Gamma_A + \sum_{C\neq A}x_C\Gamma_C,
+\end{equation}
+where $\Gamma_A$ ($\neq1$) is any one of the 15 $\Gamma_A$ matrices in (C.1) (excluding the identity matrix). If $X$ commutes with every $\gamma_\mu$, then it must necessarily commute with $\Gamma_B$ with $B=1,\ldots,16$:
+\begin{equation}
+\Gamma_BX = X\Gamma_B,\qquad \Gamma_BX\Gamma_B = X.
+\end{equation}
+Because of property (b), for the particular $\Gamma_A$ appearing in (C.9) we can find (at least one) $\Gamma_B$ such that (C.5) is satisfied. With such $\Gamma_B$ we get
+\begin{equation}
+\begin{split}
+X &= \Gamma_BX\Gamma_B\\
+&= x_A\Gamma_B\Gamma_A\Gamma_B + \sum_{C\neq A}x_C\Gamma_B\Gamma_C\Gamma_B\\
+&= -x_A\Gamma_A + \sum_{C\neq A}(\pm1)x_C\Gamma_C,
+\end{split}
+\end{equation}
+where we have used (C.9), (C.10), and properties (b) and (c). Comparing (C.11) with (C.9) and recalling property (c), we conclude that
+\begin{equation}
+x_A = -x_A = 0.
+\end{equation}
+Now $\Gamma_A$ is arbitrary except that it cannot be the identity matrix. The relation (C.12) then means that, when we expand $X$ as in (C.7) all the expansion coefficients are zero except for the coefficient of the identity matrix. It therefore follows that $X$ is a multiple of the identity matrix. (Of course, $X$ can be identically zero.)
+
+We are now in a position to prove Pauli's fundamental theorem which can be stated as follows:
+\begin{quote}
+Given a set of $4\times4$ matrices $\{\gamma_\mu\}$ and another set of $4\times4$ matrices $\{\gamma_\mu'\}$ with $\mu=1,\ldots,4$ such that
+\begin{equation}
+\{\gamma_\mu,\gamma_\nu\} = 2\delta_{\mu\nu},
+\end{equation}
+and
+\begin{equation}
+\{\gamma_\mu',\gamma_\nu'\} = 2\delta_{\mu\nu},
+\end{equation}
+there exists a nonsingular $4\times4$ matrix $S$ with the property
+\begin{equation}
+\gamma_\mu' = S\gamma_\mu S^{-1}.
+\end{equation}
+Moreover, $S$ is unique up to a multiplicative constant.
+\end{quote}
+To prove this we first define $\Gamma_A'$ in the same way we defined $\Gamma_A$, for example, if $\Gamma_A=i\gamma_5\gamma_4=i\gamma_1\gamma_2\gamma_3$, then $\Gamma_A'=i\gamma_5'\gamma_4'=i\gamma_1'\gamma_2'\gamma_3'$, etc. It is evident that
+\begin{equation}
+\Gamma_A'\Gamma_B' = \eta_{AB}\Gamma_C'
+\end{equation}
+with the same $\eta_{AB}$ as in (C.3). We consider $S$ of the form
+\begin{equation}
+S = \sum_A\Gamma_A'F\Gamma_A,
+\end{equation}
+where $F$ is some (arbitrary) $4\times4$ matrix. Multiplying both sides of (C.17) by $\Gamma_B'$ from the left and $\Gamma_B$ from the right, we get
+\begin{equation}
+\Gamma_B'S\Gamma_B = \sum_A\Gamma_B'\Gamma_A'F\Gamma_A\Gamma_B.
+\end{equation}
+% Source PDF 161
+\origpage{310}%
+Because of (C.2), which also holds for the primed gammas,
+\begin{equation}
+\Gamma_B'\Gamma_A' = \Gamma_B'^{-1}\Gamma_A'^{-1} = (\Gamma_A'\Gamma_B')^{-1} = \eta_{AB}^{-1}\Gamma_C'^{-1} = \eta_{AB}^{-1}\Gamma_C'.
+\end{equation}
+We can therefore rewrite (C.18) as follows:
+\begin{equation}
+\Gamma_B'S\Gamma_B = \sum_A\eta_{AB}^{-1}\Gamma_C'F\eta_{AB}\Gamma_C = \sum_C\Gamma_C'F\Gamma_C.
+\end{equation}
+But, because of (C.17), we get
+\begin{equation}
+\Gamma_B'S\Gamma_B = S.
+\end{equation}
+Note that this is true for any $\Gamma_B$.
+
+We claim that $F$ can be chosen so that $S\neq0$. To prove this, suppose $S$ were zero for every $F$. Choose $F$ so that
+\begin{equation}
+F_{\alpha\beta} = \delta_{\alpha\alpha'}\delta_{\beta\beta'}
+\end{equation}
+for example, for $\alpha'=1$, $\beta'=2$;
+\begin{equation}
+F = \begin{pmatrix}0&1&0&0\\0&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}.
+\end{equation}
+Clearly the assumption $S=0$, together with the choice (C.22), enables us to rewrite (C.17) as
+\begin{equation}
+\sum_A(\Gamma_A')_{\delta\alpha'}(\Gamma_A)_{\beta'\epsilon} = 0
+\end{equation}
+for the $\delta\epsilon$ element of the matrix $S$. Since $S$ is identically zero for every $F$ by assumption, (C.24) must hold for all $\beta'$ and $\epsilon$, which leads to the matrix equation
+\begin{equation}
+\sum_A(\Gamma_A')_{\delta\alpha'}\Gamma_A = 0.
+\end{equation}
+This clearly contradicts the linear independence of the $\Gamma$-matrices. So there must exist $F$ for which $S\neq0$.
+
+Our next task is to prove that $S$ is nonsingular. We construct
+\begin{equation}
+S' = \sum_C\Gamma_CF'\Gamma_C',
+\end{equation}
+where $F'$ is some $4\times4$ matrix. Repeating steps analogous to (C.18) through (C.21), we get
+\begin{equation}
+\Gamma_BS'\Gamma_B' = S'.
+\end{equation}
+Moreover, $F'$ can be so chosen that $S'$ is not zero. Consider
+\begin{equation}
+S'S = \Gamma_BS'\Gamma_B'\Gamma_B'S\Gamma_B = \Gamma_BS'S\Gamma_B.
+\end{equation}
+This is true for every $\Gamma_B$. Hence
+\begin{equation}
+[S'S,\gamma_\mu] = 0.
+\end{equation}
+By Schur's lemma $S'S$ is a multiple of the identity matrix
+\begin{equation}
+S'S = c,
+\end{equation}
+\origpage{311}%
+where $c$ is a constant. Thus
+\begin{equation}
+S^{-1} = S'/c.
+\end{equation}
+Since $S'$ is not zero, we have shown that $S^{-1}$ indeed exists. Coming back to (C.21), we can multiply both sides of (C.21) by $S^{-1}$ from the right:
+\begin{equation}
+\Gamma_B'S\Gamma_BS^{-1} = 1,
+\end{equation}
+or
+\begin{equation}
+S\Gamma_BS^{-1} = \Gamma_B',
+\end{equation}
+which is of the form (C.15). We have thus exhibited the existence of $S$ with the property (C.15).
+
+To prove the uniqueness of $S$, let us assume that there exist $S_1$ and $S_2$ both satisfying (C.33). We then have
+\begin{equation}
+S_1\gamma_\mu S_1^{-1} = S_2\gamma_\mu S_2^{-1}
+\end{equation}
+or
+\begin{equation}
+S_2^{-1}S_1\gamma_\mu = \gamma_\mu S_2^{-1}S_1.
+\end{equation}
+Because of Schur's lemma, $S_2^{-1}S_1$ is seen to be a multiple of the identity matrix. Thus
+\[
+S_1 = aS_2,
+\]
+where $a$ is a multiplicative constant. This concludes the proof of Pauli's fundamental theorem.

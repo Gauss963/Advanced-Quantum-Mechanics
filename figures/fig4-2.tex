@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,cross/.style={font=\footnotesize,inner sep=0pt}]
+% (a) first order: one interaction with the external potential
+\begin{scope}
+\draw[fermion] (-.9,-1.2) -- (0,0);
+\draw[fermion] (0,0) -- (-.9,1.2);
+\fill (0,0) circle (1.3pt); \node[cross] at (.25,0) {$\times$};
+\node at (-.2,-1.7) {(a)};
+\end{scope}
+% (b) second order: two successive interactions
+\begin{scope}[xshift=2.4cm]
+\draw[fermion] (-.9,-1.4) -- (0,-.45);
+\draw[fermion] (0,-.45) -- (0,.45);
+\draw[fermion] (0,.45) -- (-.9,1.4);
+\fill (0,-.45) circle (1.3pt) (0,.45) circle (1.3pt);
+\node[cross] at (.25,-.45) {$\times$}; \node[cross] at (.25,.45) {$\times$};
+\node at (-.2,-1.7) {(b)};
+\end{scope}
+\end{tikzpicture}

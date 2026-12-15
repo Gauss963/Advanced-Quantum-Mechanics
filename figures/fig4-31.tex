@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=0.62,font=\small]
+% (a) vacuum polarization
+\begin{scope}
+\draw[fermion] (0,0)--(0.8,1.6); \draw[fermion] (0.8,1.6)--(0,3.2);
+\draw[photon] (0.8,1.6)--(1.8,1.6);
+\draw[fermion] (1.8,1.6) .. controls (2.2,2.2) and (2.8,2.2) .. (3.2,1.6);
+\draw[fermion] (3.2,1.6) .. controls (2.8,1.0) and (2.2,1.0) .. (1.8,1.6);
+\node at (3.4,1.6) {$\times$}; \node at (1.6,-0.6) {(a)};
+\end{scope}
+% (b) vertex
+\begin{scope}[xshift=4.3cm]
+\draw[fermion] (0,0)--(0.5,0.6); \draw[fermion] (0.5,0.6)--(1.7,1.6); \draw[fermion] (1.7,1.6)--(0.5,2.6); \draw[fermion] (0.5,2.6)--(0,3.2);
+\draw[photon] (0.5,0.6)--(0.5,2.6);
+\node at (1.95,1.6) {$\times$}; \node at (0.8,-0.6) {(b)};
+\end{scope}
+% (c) self energy initial
+\begin{scope}[xshift=7.2cm]
+\draw[fermion] (0,0)--(0.6,0.5); \draw[fermion] (0.6,0.5)--(1.4,1.1); \draw[fermion] (1.4,1.1)--(1.9,1.6); \draw[fermion] (1.9,1.6)--(1.0,3.2);
+\draw[photon] (0.6,0.5) .. controls (0.6,1.3) and (1.2,1.6) .. (1.4,1.1);
+\node at (2.15,1.6) {$\times$}; \node at (0.9,-0.6) {(c)};
+\end{scope}
+% (d) self energy final
+\begin{scope}[xshift=10.2cm]
+\draw[fermion] (0,0)--(1.0,1.6); \draw[fermion] (1.0,1.6)--(0.6,2.2); \draw[fermion] (0.6,2.2)--(0.2,2.8); \draw[fermion] (0.2,2.8)--(0,3.2);
+\draw[photon] (0.6,2.2) .. controls (1.1,2.9) and (0.6,3.3) .. (0.2,2.8);
+\node at (1.25,1.6) {$\times$}; \node at (0.6,-0.6) {(d)};
+\end{scope}
+% (e) mass counter initial
+\begin{scope}[xshift=12.6cm]
+\draw[fermion] (0,0)--(0.5,0.8); \draw[fermion] (0.5,0.8)--(1.0,1.6); \draw[fermion] (1.0,1.6)--(0,3.2);
+\draw[fill=white] (0.5,0.8) circle (3pt);
+\node at (1.25,1.6) {$\times$}; \node at (0.6,-0.6) {(e)};
+\end{scope}
+% (f) mass counter final
+\begin{scope}[xshift=15.0cm]
+\draw[fermion] (0,0)--(1.0,1.6); \draw[fermion] (1.0,1.6)--(0.5,2.4); \draw[fermion] (0.5,2.4)--(0,3.2);
+\draw[fill=white] (0.5,2.4) circle (3pt);
+\node at (1.25,1.6) {$\times$}; \node at (0.6,-0.6) {(f)};
+\end{scope}
+\end{tikzpicture}

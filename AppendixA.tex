@@ -1,0 +1,152 @@
+% Source PDF 157
+\origpage{301}%
+\chapter{Electrodynamics in the Radiation (Coulomb) Gauge}
+\label{app:A}
+
+The purpose of this appendix is to derive the basic Hamiltonian of electrodynamics subject to the requirement that the three-vector potential $\vect A$ satisfies the transversality condition. We shall first show that it is always possible to consider a gauge transformation of the type (1.82) such that in the new gauge the transversality condition
+\begin{equation}
+\nabla\cdot\vect A(\vect x,t) = 0
+\end{equation}
+is satisfied. To see this explicitly we just set
+\begin{equation}
+\begin{split}
+\vect A^{(\mathrm{new})}(\vect x,t) &= \vect A^{(\mathrm{old})}(\vect x,t) + \nabla\chi(\vect x,t),\\
+A_0^{(\mathrm{new})}(\vect x,t) &= A_0^{(\mathrm{old})}(\vect x,t) + (1/c)[\partial\chi(\vect x,t)/\partial t],
+\end{split}
+\end{equation}
+where
+\begin{equation}
+\chi(\vect x,t) = \frac{1}{4\pi}\int\frac{d^3x'}{|\vect x-\vect x'|}\nabla'\cdot\vect A^{(\mathrm{old})}(\vect x',t).
+\end{equation}
+We then have
+\begin{equation}
+\nabla\cdot\vect A^{(\mathrm{new})} = \nabla\cdot(\vect A^{(\mathrm{old})}+\nabla\chi) = 0,
+\end{equation}
+which shows that the transversality condition is satisfied for the new vector potential. On the other hand, from (1.75), which holds quite generally, we get
+\begin{equation}
+\nabla^2A_0 - \frac{1}{c^2}\frac{\partial^2A_0}{\partial t^2} + \frac1c\frac{\partial}{\partial t}\left(\nabla\cdot\vect A+\frac1c\frac{\partial A_0}{\partial t}\right) = -\rho
+\end{equation}
+for the zeroth component of $A_\mu$. When the three-vector potential satisfies the transversality condition, it is seen that $A_0$ is determined by Poisson's equation
+\begin{equation}
+\nabla^2A_0(\vect x,t) = -\rho(\vect x,t),
+\end{equation}
+which does not contain any time derivative. The solution to this differential equation satisfying the boundary condition $A_0\to0$ at infinity is
+\begin{equation}
+A_0(\vect x,t) = \frac{1}{4\pi}\int\frac{\rho(\vect x',t)\,d^3x'}{|\vect x-\vect x'|}.
+\end{equation}
+We wish to emphasize that $A_0$ in (A.7) is an \emph{instantaneous} Coulomb potential in the sense that the value of $A_0$ at $t$ is determined by the charge distribution at the \emph{same} instant of time; in particular, it should not be confused with the \emph{retarded} Coulomb potential
+\begin{equation}
+A_0(\vect x,t) = \frac{1}{4\pi}\int d^3x'\left.\frac{\rho(\vect x',t')}{|\vect x-\vect x'|}\right|_{t'=t-|\vect x-\vect x'|/c}
+\end{equation}
+\origpage{302}%
+which we obtain by solving the D'Alembertian equation for $A_0$.\fn{Note that the D'Alembertian equation for $A_0$ follows from (A.5) when the vector potential satisfies the Lorentz condition, not the transversality condition. For the derivation of (A.8) see, for example, Panofsky and Phillips (1958), pp.~212--214.} To summarize what we have done so far:
+\begin{enumerate}[label=\alph*)]
+\item we can always choose the vector potential so that the transversality condition (A.1) is satisfied;
+\item if $\vect A$ satisfies the transversality condition, then $A_0$ is given by (A.7).
+\end{enumerate}
+The gauge in which $\vect A$ satisfies (A.1) and $A_0$ is given by (A.7) is called the radiation (or Coulomb) gauge.
+
+The total Hamiltonian for the charged particles and the electromagnetic field is given by the space integral of
+\begin{equation}
+\Ham = \Ham_{\mathrm{em}} + \Ham_{\mathrm{matter}} + \Ham_{\mathrm{int}}.
+\end{equation}
+For the Hamiltonian density of the electromagnetic field we have, from (1.73),
+\begin{equation}
+\begin{split}
+\Ham_{\mathrm{em}} &= \frac{\partial\Lag_{\mathrm{em}}}{\partial(\partial A_\mu/\partial x_4)}\frac{\partial A_\mu}{\partial x_4} - \Lag_{\mathrm{em}}\\
+&= \frac12(|\vect B|^2+|\vect E|^2) - i\vect E\cdot\nabla A_4\\
+&= \frac12(|\vect B|^2+|\vect E|^2) - \rho A_0 + \nabla\cdot(A_0\vect E),
+\end{split}
+\end{equation}
+where the last term of the last line is of no significance since it vanishes when we evaluate $\int\Ham_{\mathrm{em}}\,d^3x$. As for the interaction part of the Hamiltonian density, we write it as
+\begin{equation}
+\Ham_{\mathrm{int}} = -j_\mu A_\mu/c,
+\end{equation}
+where $j_\mu$ is the charge-current (four-vector) density. Combining (A.10) and (A.11), we get
+\begin{equation}
+\begin{split}
+H_{\mathrm{em}}+H_{\mathrm{int}} &= \int(\Ham_{\mathrm{em}}+\Ham_{\mathrm{int}})\,d^3x\\
+&= \frac12\int(|\vect B|^2+|\vect E|^2)\,d^3x - \int[(\vect j\cdot\vect A)/c]\,d^3x.
+\end{split}
+\end{equation}
+At first sight this appears to be a very strange result because the $\rho A_0$ term has completely disappeared. We shall come back to this ``puzzle'' in a moment.
+
+Our next task is to show that the Hamiltonian (A.12) can be written in a somewhat different form when we work in the radiation gauge. First, we recall that, quite generally, the electric field $\vect E$ is derivable from
+\begin{equation}
+\vect E = -\nabla A_0 - \frac1c\frac{\partial\vect A}{\partial t}.
+\end{equation}
+We claim that in the radiation gauge the irrotational and the solenoidal part of $\vect E$ defined by
+\begin{equation}
+\begin{gathered}
+\vect E = \vect E_\parallel + \vect E_\perp,\\
+\nabla\times\vect E_\parallel = 0,\qquad \nabla\cdot\vect E_\perp = 0.
+\end{gathered}
+\end{equation}
+\origpage{303}%
+are uniquely given by
+\begin{equation}
+\vect E_\parallel = -\nabla A_0,\qquad \vect E_\perp = -\frac1c\frac{\partial\vect A^{(\perp)}}{\partial t},
+\end{equation}
+where the superscript $(\perp)$ is to remind us of the transversality condition (A.1). This can be proved by noting: (a) $\nabla\times(\nabla A_0)$ vanishes, (b) the divergence of $\partial\vect A^{(\perp)}/\partial t$ vanishes because of the transversality condition (A.1), and (c) the decomposition of $\vect E$ into $\vect E_\parallel$ and $\vect E_\perp$ is unique.
+
+Meanwhile we can show that the space integral of $|\vect E|^2$ is actually given by
+\begin{equation}
+\int|\vect E|^2\,d^3x = \int|\vect E_\perp|^2\,d^3x + \int\rho A_0\,d^3x
+\end{equation}
+in the radiation gauge. To prove this we first note that
+\begin{equation}
+\begin{split}
+\int|\vect E|^2\,d^3x &= \int[|\vect E_\perp|^2 - 2(\nabla A_0)\cdot\vect E_\perp + |\vect E_\parallel|^2]\,d^3x\\
+&= \int|\vect E_\perp|^2\,d^3x + 2\int A_0(\nabla\cdot\vect E_\perp)\,d^3x + \int|\vect E_\parallel|^2\,d^3x\\
+&= \int(|\vect E_\perp|^2+|\vect E_\parallel|^2)\,d^3x.
+\end{split}
+\end{equation}
+Furthermore,
+\begin{equation}
+\begin{split}
+\int|\vect E_\parallel|^2\,d^3x &= \int(\nabla A_0)\cdot(\nabla A_0)\,d^3x\\
+&= \int\nabla\cdot(A_0\nabla A_0)\,d^3x - \int A_0\nabla^2A_0\,d^3x\\
+&= \int\rho A_0\,d^3x.
+\end{split}
+\end{equation}
+Combining (A.17) and (A.18), we see that the space integral of $|\vect E|^2$ is indeed given by (A.16). Coming back to the expression for the Hamiltonian given by (A.12), we note that the $\rho A_0$-term which, we thought, had disappeared is actually buried in the space integral of $|\vect E|^2$:
+\begin{equation}
+H_{\mathrm{em}}+H_{\mathrm{int}} = \frac12\int(|\vect B|^2+|\vect E_\perp|^2)\,d^3x + \int\left(\frac12\rho A_0-\frac1c\vect j\cdot\vect A^{(\perp)}\right)d^3x.
+\end{equation}
+Note, however, that the $\rho A_0$-term now appears with a factor $\frac12$.
+
+We are finally in a position to eliminate $A_0$ altogether (or equivalently $\vect E_\parallel$) from the Hamiltonian. Using (A.7), we can write the $\rho A_0$-term of (A.19) as
+\begin{equation}
+\frac12\int\rho A_0\,d^3x = \frac12\int d^3x\int d^3x'\,\frac{\rho(\vect x,t)\rho(\vect x',t)}{4\pi|\vect x-\vect x'|}.
+\end{equation}
+Hence
+\begin{equation}
+\begin{split}
+H_{\mathrm{em}}+H_{\mathrm{int}} &= \frac12\int(|\vect B|^2+|\vect E_\perp|^2)\,d^3x\\
+&\quad+\frac12\int d^3x\int d^3x'\,\frac{\rho(\vect x,t)\rho(\vect x',t)}{4\pi|\vect x-\vect x'|} - \frac1c\int\vect j\cdot\vect A^{(\perp)}\,d^3x
+\end{split}
+\end{equation}
+% Source PDF 158
+\origpage{304}%
+or, in terms of $\vect A^{(\perp)}$, $\vect j$, and $\rho$ only,
+\begin{equation}
+\begin{split}
+H_{\mathrm{em}}+H_{\mathrm{int}} &= \frac12\int\left(|\nabla\times\vect A^{(\perp)}|^2+\left|\frac1c\frac{\partial\vect A^{(\perp)}}{\partial t}\right|^2\right)d^3x\\
+&\quad-\frac1c\int\vect j\cdot\vect A^{(\perp)}\,d^3x + \frac12\int d^3x\int d^3x'\,\frac{\rho(\vect x,t)\rho(\vect x',t)}{4\pi|\vect x-\vect x'|}.
+\end{split}
+\end{equation}
+In this form the electrostatic potential $A_0$ (or the irrotational part of $\vect E$) has been completely eliminated in favor of the instantaneous Coulomb interaction. This means that we can forget about the dynamical degrees of freedom associated with $A_0$ or $\vect E_\parallel$. In quantizing the Maxwell field it is sufficient to quantize just the transverse vector potential $\vect A^{(\perp)}$ provided we work in the radiation gauge. This procedure was first advocated by E.~Fermi in 1932.
+
+From (A.21) and (A.22) we see that the only term in the interaction Hamiltonian which involves the electromagnetic potential explicitly is the space integral of $-(1/c)\vect j\cdot\vect A^{(\perp)}$. In nonrelativistic quantum mechanics this is given just by the difference
+\begin{equation}
+\sum_i\frac{1}{2m_i}\left(\vect p^{(i)}-\frac{e_i\vect A^{(\perp)}}{c}\right)^2 - \sum_i\frac{(\vect p^{(i)})^2}{2m_i}.
+\end{equation}
+As for the Coulomb part, we can use the familiar form
+\begin{equation}
+\rho = \sum_ie_i\delta^{(3)}(\vect x-\vect x^{(i)})
+\end{equation}
+to obtain
+\begin{equation}
+\frac12\int d^3x\int d^3x'\,\frac{\rho(\vect x,t)\rho(\vect x',t)}{4\pi|\vect x-\vect x'|} = \sum_{i>j}\frac{e_ie_j}{4\pi|\vect x^{(i)}-\vect x^{(j)}|} + \frac12\sum_i\frac{e_i^2}{4\pi|\vect x^{(i)}-\vect x^{(i)}|}.
+\end{equation}
+The last term which represents the interaction of a charged particle with the Coulomb field due to the same charged particle is infinite; hence it is usually dropped. However, in discussing the self-energy of the Dirac electron, it is necessary to include the relativistic analog of this term, as shown in Section 4--7.

@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=0.85,font=\small]
+% (a)
+\begin{scope}
+\coordinate (a1) at (0,0); \coordinate (x1) at (0.6,2.2); \coordinate (b1) at (-0.6,4.4);
+\coordinate (a2) at (3.6,-0.4); \coordinate (x2) at (3.0,1.6); \coordinate (b2) at (3.8,4.4);
+\draw[fermion] (a1) -- (x1); \draw[fermion] (x1) -- (b1);
+\draw[fermion] (a2) -- (x2); \draw[fermion] (x2) -- (b2);
+\draw[meson] (x2) -- (x1);
+\fill (x1) circle (1.5pt) node[left] {$x_1$}; \fill (x2) circle (1.5pt) node[right] {$x_2$};
+\node[below] at (a1) {1}; \node[above] at (b1) {$1'$}; \node[below] at (a2) {2}; \node[above] at (b2) {$2'$};
+\node[right] at (0.2,1.0) {$\psi^{(+)}_{(x_1)}$}; \node[right] at (0.0,3.6) {$\bar\psi^{(-)}_{(x_1)}$};
+\node[left] at (3.3,0.4) {$\psi^{(+)}_{(x_2)}$}; \node[left] at (3.4,3.4) {$\bar\psi^{(-)}_{(x_2)}$};
+\node[above] at (1.8,2.1) {$\langle0|\phi^{(+)}_{(x_1)}\phi^{(-)}_{(x_2)}|0\rangle$};
+\node at (1.6,-1.1) {(a)};
+\end{scope}
+% (b)
+\begin{scope}[xshift=6.3cm]
+\coordinate (a1) at (0,0); \coordinate (x1) at (0.6,2.4); \coordinate (b2) at (3.8,4.4);
+\coordinate (a2) at (3.6,-0.4); \coordinate (x2) at (3.0,1.6); \coordinate (b1) at (-0.2,4.4);
+\draw[fermion] (a1) -- (x1); \draw[fermion] (x1) -- (b2);
+\draw[fermion] (a2) -- (x2); \draw[fermion] (x2) -- (b1);
+\draw[meson] (x2) -- (x1);
+\fill (x1) circle (1.5pt) node[left] {$x_1$}; \fill (x2) circle (1.5pt) node[right] {$x_2$};
+\node[below] at (a1) {1}; \node[above] at (b1) {$1'$}; \node[below] at (a2) {2}; \node[above] at (b2) {$2'$};
+\node[right] at (0.2,1.0) {$\psi^{(+)}_{(x_1)}$}; \node[right] at (3.6,3.9) {$\bar\psi^{(-)}_{(x_1)}$};
+\node[left] at (3.3,0.4) {$\psi^{(+)}_{(x_2)}$}; \node[left] at (0.9,3.9) {$\bar\psi^{(-)}_{(x_2)}$};
+\node[below] at (1.8,1.7) {$\langle0|\phi^{(+)}_{(x_1)}\phi^{(-)}_{(x_2)}|0\rangle$};
+\node at (1.6,-1.1) {(b)};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[font=\footnotesize,line cap=round,cross/.style={font=\footnotesize,inner sep=0pt}]
+% (a) photon emitted before the Coulomb interaction
+\begin{scope}
+\coordinate (a) at (0,0); \coordinate (b) at (2.0,0);
+\draw[fermion] (-.7,-1.4) node[below] {$p, s$} -- (a);
+\draw[fermion] (a) -- node[below] {$p - k$} (b);
+\draw[fermion] (b) -- (2.8,1.5) node[above right] {$p', s'$};
+\draw[photon] (a) -- (-1.0,1.5) node[above] {$k, \epsilon^{(\alpha)}$};
+\fill (a) circle (1.2pt) (b) circle (1.2pt); \node[cross] at (2.25,-.1) {$\times$};
+\end{scope}
+% (b) photon emitted after the Coulomb interaction
+\begin{scope}[xshift=5.2cm]
+\coordinate (a) at (0,0); \coordinate (b) at (2.0,0);
+\draw[fermion] (-.7,-1.4) node[below] {$p, s$} -- (a);
+\draw[fermion] (a) -- node[below] {$p' + k$} (b);
+\draw[fermion] (b) -- (2.8,1.5) node[above right] {$p', s'$};
+\draw[photon] (b) -- (1.0,1.5) node[above] {$k, \epsilon^{(\alpha)}$};
+\fill (a) circle (1.2pt) (b) circle (1.2pt); \node[cross] at (-.22,.12) {$\times$};
+\end{scope}
+\end{tikzpicture}

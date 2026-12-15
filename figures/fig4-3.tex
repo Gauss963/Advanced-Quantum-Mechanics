@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,font=\small,
+  spin/.style={draw=Guide!70!black,line width=2.2pt,-{Latex[length=2.6mm,width=2.6mm]}}]
+\foreach \sh/\flip/\lab in {0/0/(a),5.2/1/(b)}{
+\begin{scope}[xshift=\sh cm]
+\draw[fermion] (-2.2,0) -- (0,0);
+\draw[fermion] (0,0) -- (55:2.6);
+\draw[construction] (0,0) -- (1.6,0);
+\draw[angle arc] (.7,0) arc (0:55:.7); \node at (27:1.0) {$\theta$};
+\draw[spin] (-1.9,.28) -- (-1.0,.28);
+\ifnum\flip=0
+  \draw[spin] ($(55:1.25)+(145:.28)$) -- ($(55:2.05)+(145:.28)$);
+\else
+  \draw[spin] ($(55:2.05)+(145:.28)$) -- ($(55:1.25)+(145:.28)$);
+\fi
+\node at (0,-.7) {\lab};
+\end{scope}}
+\end{tikzpicture}

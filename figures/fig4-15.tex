@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex,font=\small,
+  path/.style={color=BodyBlue,line width=.9pt}]
+\foreach \sh/\lab/\fe in {0/{(a) $K_{\mathrm{ret}}(x, x')$}/1,4.6/{(b) $K_F(x, x')$}/0}{
+\begin{scope}[xshift=\sh cm]
+\draw[Guide,thin] (0,0) circle (1.55);
+% contour along the real axis with small detours around p0 = -E and p0 = E
+\ifnum\fe=1
+  \draw[path] (-1.55,0) -- (-.75,0) arc (180:0:.15) -- (.45,0) arc (180:0:.15) -- (1.55,0);
+\else
+  \draw[path] (-1.55,0) -- (-.75,0) arc (180:360:.15) -- (.45,0) arc (180:0:.15) -- (1.55,0);
+\fi
+\draw[path,->] (-.2,0) -- (.05,0);
+\fill[ForceRed] (-.6,0) circle (1.1pt) (.6,0) circle (1.1pt);
+\node[below] at (-.6,-.12) {$-E$}; \node[below] at (.6,-.12) {$E$};
+\node[above right] at (45:1.5) {$t' > t$};
+\node[below right] at (-45:1.5) {$t > t'$};
+\node at (0,-2.05) {\lab};
+\end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.8,font=\small]
+\begin{scope}
+\draw[BodyBlue,line width=.8pt] (0,0)--(0.9,2)--(0,4); \draw[BodyBlue,line width=.8pt] (3.2,0)--(2.3,2)--(3.2,4);
+\draw[pattern=north east lines,pattern color=Guide] (1.6,2.15) ellipse (0.85 and 0.35);
+\node[fill=white,inner sep=1pt] at (1.6,2.15) {Coulomb};
+\node at (1.6,1.5) {(instantaneous)};
+\node at (1.6,-0.6) {(a)};
+\end{scope}
+\node at (3.7,2.2) {$+$};
+\begin{scope}[xshift=4.2cm]
+\draw[BodyBlue,line width=.8pt] (0,0)--(0.9,2)--(0,4); \draw[BodyBlue,line width=.8pt] (3.2,0)--(2.3,2)--(3.2,4);
+\draw[photon] (0.9,2)--(2.3,2);
+\node[above] at (1.6,2.15) {Transverse};
+\node[below,align=center] at (1.6,1.9) {photons\\(two types)};
+\node at (1.6,-0.6) {(b)};
+\end{scope}
+\node at (7.9,2.2) {$=$};
+\begin{scope}[xshift=8.4cm]
+\draw[BodyBlue,line width=.8pt] (0,0)--(0.9,2)--(0,4); \draw[BodyBlue,line width=.8pt] (3.2,0)--(2.3,2)--(3.2,4);
+\draw[photon] (0.9,2)--(2.3,2);
+\node[above] at (1.6,2.15) {Covariant};
+\node[below,align=center] at (1.6,1.9) {photons\\(four types)};
+\node at (1.6,-0.6) {(c)};
+\end{scope}
+\end{tikzpicture}

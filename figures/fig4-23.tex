@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9,font=\small]
+\begin{scope}
+\coordinate (a) at (0.8,1.6); \coordinate (b) at (2.4,1.6);
+\draw[fermion] (0,0) -- (a); \draw[fermion] (a) -- (b); \draw[fermion] (b) -- (3.2,3.4);
+\draw[photon] (a) .. controls (1.1,2.5) and (2.1,2.5) .. (b);
+\fill (a) circle (1.5pt); \fill (b) circle (1.5pt);
+\node at (1.6,-0.6) {(a)};
+\end{scope}
+\begin{scope}[xshift=4.2cm]
+\coordinate (c) at (0.8,1.8);
+\draw[fermion] (0,0) -- (c); \draw[fermion] (c) -- (1.6,3.6);
+\draw[fill=white] (c) circle (3pt) node[right=3pt]{$-i(-\delta m)$};
+\node at (0.8,-0.6) {(b)};
+\end{scope}
+\end{tikzpicture}

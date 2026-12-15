@@ -1,0 +1,107 @@
+% Source PDF 162
+\origpage{312}%
+\chapter{Formulas and Rules in Covariant Perturbation Theory}
+\label{app:D}
+
+\runin{I.} Definition of the $\Mat$-matrix:
+\[
+S_{fi} = \delta_{fi} - i(2\pi)^4\delta^{(4)}(P_f^{(\mathrm{tot})}-P_i^{(\mathrm{tot})})\sqrt{\prod_{\mathrm{ext}}(n_j/V)}\,\Mat_{fi},
+\]
+where
+\[
+n_j = \begin{cases}m_j/E_j & \text{for fermion}\\ 1/2E_j & \text{for boson.}\end{cases}
+\]
+
+\runin{II.} Relation of $\Mat_{fi}$ to transition probabilities and cross sections (``covariant Golden Rule''):
+\begin{enumerate}[label=\alph*)]
+\item Decay $1\to2+3+\ldots+n$. The differential decay rate $dw$ is
+\[
+dw = \frac{1}{2E_1}|\Mat_{fi}|^2\Bigl[\prod_{\substack{\mathrm{ext}\\ \mathrm{fermions}}}(2m_{\mathrm{fermi}})\Bigr]\frac{d^3p_2}{(2\pi)^32E_2}\cdots\frac{d^3p_n}{(2\pi)^32E_n}(2\pi)^4\delta^{(4)}\Bigl(p_1-\sum_{j=2}^np_j\Bigr).
+\]
+To eliminate the $\delta^{(4)}$ function first integrate over the (three-) momentum of one of the final-state particles, and then use
+\[
+d^3p_k\,\delta\Bigl(E_1-\sum_{j=2}^nE_j\Bigr) = \frac{|\vect p_k|^2d\Omega_k}{\bigl(\partial(\sum_{j=2}^nE_j)/\partial|\vect p_k|\bigr)_{\theta_k,\phi_k}} = \frac{|\vect p_k|^2d|\vect p_k|\,d\phi_k}{\bigl(\partial(\sum_{j=2}^nE_j)/\partial(\cos\theta_k)\bigr)_{|\vect p_k|,\phi_k}}.
+\]
+For $1\to2+3$ the (partial) decay rate is given in the rest frame of particle 1 by
+\[
+\Gamma(1\to2+3) = \frac12\frac{1}{(4\pi)^2}\frac{|\vect p_{\mathrm{fin}}|}{m_1^2}\int d\Omega\sum_{\substack{\mathrm{final}\\ \mathrm{spin}}}|\Mat_{fi}|^2\prod_{\substack{\mathrm{ext}\\ \mathrm{fermions}}}(2m_{\mathrm{fermi}}),
+\]
+where $|\vect p_{\mathrm{fin}}|=|\vect p_2|=|\vect p_3|$.
+\item Differential cross section for $1+2\to3+4+\cdots+n$ when the momenta of particles 1 and 2 are collinear:
+\[
+\begin{split}
+d\sigma = \frac{1}{v_{\mathrm{rel}}}\frac{1}{2E_1}\frac{1}{2E_2}|\Mat_{fi}|^2&\Bigl[\prod_{\substack{\mathrm{ext}\\ \mathrm{fermions}}}(2m_{\mathrm{fermi}})\Bigr]\frac{d^3p_3}{(2\pi)^32E_3}\cdots\frac{d^3p_n}{(2\pi)^32E_n}\\
+&\times(2\pi)^4\delta^{(4)}\Bigl(p_1+p_2-\sum_{j=3}^np_j\Bigr);
+\end{split}
+\]
+\[
+v_{\mathrm{rel}}E_1E_2 = \begin{cases}E_{\mathrm{tot}}|\vect p_{\mathrm{in}}| & \text{in the \textsc{cm} system } (|\vect p_{\mathrm{in}}|=|\vect p_1|=|\vect p_2|)\\ m_2|\vect p_1| & \text{in the rest system of particle 2 (lab system)}\\ \sqrt{(p_1\cdot p_2)^2-(m_1m_2)^2} & \text{in general.}\end{cases}
+\]
+\origpage{313}%
+For $1+2\to3+4$, the differential cross section in the \textsc{cm}-system is given by
+\[
+\left(\frac{d\sigma}{d\Omega}\right)_{\textsc{cm}} = \frac14\frac{1}{(4\pi)^2}\frac{1}{E_{\mathrm{tot}}^2}\frac{|\vect p_{\mathrm{fin}}|}{|\vect p_{\mathrm{in}}|}|\Mat_{fi}|^2\prod_{\substack{\mathrm{ext}\\ \mathrm{fermions}}}(2m_{\mathrm{fermi}}).
+\]
+One may sum over the final spin (polarization) states. If the initial particles are unpolarized, one may sum over the initial spin states and divide by the number of the spin states of the initial system.
+\end{enumerate}
+
+\newcommand{\dline}[1]{\tikz[baseline=-.6ex]{#1}}
+\runin{III.} Rules for writing $-i\Mat_{fi}$:
+\begin{enumerate}[label=\alph*)]
+\item \emph{External lines}\\
+$\epsilon_\mu^{(\alpha)}$ for each absorbed photon (or spin-one boson) \dline{\draw[photon] (0,-.15)--(.5,.15); \fill (.5,.15) circle (1.3pt);}\\
+$\epsilon_\mu^{(\alpha)}$ for each emitted photon (or spin-one boson) \dline{\draw[photon] (0,-.15)--(.5,.15); \fill (0,-.15) circle (1.3pt);}\\
+(If $\epsilon_\mu^{(\alpha)}$ represents circular polarization, it should be complex-conjugated when it appears in the final state.)\\
+1 for each spinless boson absorbed or emitted \dline{\draw[meson] (0,-.15)--(.4,.15); \fill (.4,.15) circle (1.3pt); \draw[meson] (.6,-.15)--(1,.15); \fill (.6,-.15) circle (1.3pt);}\\
+$u^{(s)}(\vect p)$ for each absorbed spin-$\frac12$ fermion \dline{\draw[fermion] (0,-.15)--(.5,.15); \fill (.5,.15) circle (1.3pt);}\\
+$\bar v^{(s)}(\vect p)=(-1)^s\bar u^{(5-s)}(-\vect p)$ for each absorbed spin-$\frac12$ antifermion \dline{\draw[fermion] (.5,.15)--(0,-.15); \fill (.5,.15) circle (1.3pt);}\\
+$\bar u^{(s)}(\vect p)$ for each emitted spin-$\frac12$ fermion \dline{\draw[fermion] (0,-.15)--(.5,.15); \fill (0,-.15) circle (1.3pt);}\\
+$v^{(s)}(\vect p)=(-1)^su^{(5-s)}(-\vect p)$ for each emitted spin-$\frac12$ antifermion \dline{\draw[fermion] (.5,.15)--(0,-.15); \fill (0,-.15) circle (1.3pt);}
+\item \emph{Vertex factors}
+\begin{align*}
+-e\gamma_\mu &\quad\text{if }\Ham_{\mathrm{int}}=-ie\bar\psi\gamma_\mu\psi A_\mu\\
+-iG &\quad\text{if }\Ham_{\mathrm{int}}=G\bar\psi\psi\phi\\
+G\gamma_5 &\quad\text{if }\Ham_{\mathrm{int}}=iG\bar\psi\gamma_5\psi\phi,\ \text{etc.}
+\end{align*}
+In general, take $-i\Ham_{\mathrm{int}}$ (more precisely $i\Lag_{\mathrm{int}}$) and replace the field operators by the appropriate free-particle wave functions. Omit $e^{\pm ip\cdot x}$ and the factors already taken care of by external lines (for example, $\epsilon_\mu^{(\alpha)}$ and $u^{(s)}(\vect p)$) and normalization constants ($\sqrt{m/EV}$). The remainder is the \emph{vertex factor}.\fn{If the interaction density involves derivatives of field operators, $\Ham_{\mathrm{int}}$ differs from $-\Lag_{\mathrm{int}}$. It can be shown (using an argument originally given by P.\,T. Matthews for the case of the pseudovector coupling of a pseudoscalar field) that the vertex factor in the Feynman diagram should be read directly from $i\Lag_{\mathrm{int}}$ rather than from $-i\Ham_{\mathrm{int}}$. In this connection we may remark that it is possible to formulate an $S$ matrix expansion using $\Lag_{\mathrm{int}}$ (without recourse to $\Ham_{\mathrm{int}}$). See Bogoliubov and Shirkov (1959), pp.~206--226.}
+\item \emph{Internal lines}
+\begin{align*}
+&\text{Photon (``covariant photon''):}\quad \frac{\delta_{\mu\nu}}{i(q^2-i\epsilon)} && \dline{\draw[photon] (0,0)--(1.8,0); \fill (0,0) circle (1.3pt) (1.8,0) circle (1.3pt);}\\
+&\text{Spin-one boson:}\quad \frac{1}{i(q^2+\mu^2-i\epsilon)}\left(\delta_{\mu\nu}+\frac{q_\mu q_\nu}{\mu^2}\right) && \dline{\draw[photon] (0,0)--(1.8,0); \fill (0,0) circle (1.3pt) (1.8,0) circle (1.3pt);}\\
+&\text{Spinless boson:}\quad \frac{1}{i(q^2+\mu^2-i\epsilon)} && \dline{\draw[meson] (0,0)--(1.8,0); \fill (0,0) circle (1.3pt) (1.8,0) circle (1.3pt);}\\
+&\text{Spin-}\tfrac12\text{ fermion:}\quad \frac{-i\gamma\cdot q+m}{i(q^2+m^2-i\epsilon)} && \dline{\draw[fermion] (0,0)--(1.8,0); \fill (0,0) circle (1.3pt) (1.8,0) circle (1.3pt);}
+\end{align*}
+% Source PDF 163
+\origpage{314}%
+\item \emph{Caution}
+\begin{enumerate}[label=\roman*)]
+\item Assume energy-momentum conservation at each vertex. Integrate with $d^4q/(2\pi)^4$ over an \emph{undetermined} four-momentum (that is, four-momentum not fixed by energy-momentum conservation). If the internal four-momentum is already fixed, no integration is necessary.
+\item For each closed fermion loop take the trace with a factor $(-1)$.
+\item Put together the various pieces so that as we read from the right to the left, we just ``follow the arrow.''
+\item Multiply each matrix element corresponding to a particular diagram by the permutation factor $\delta_P$. For example, $\delta_P$ is $+1$ and $-1$ for the direct and the exchange term of fermion-fermion scattering, $-1$ and $+1$ for the direct and the annihilation term of fermion-antifermion scattering. The sign of the matrix element is of physical significance only when interference between two or more diagrams is considered or when we are constructing an effective potential.
+\end{enumerate}
+\end{enumerate}
+
+\runin{IV.} Properties of free-particle spinors (\emph{see also} Appendix B, Section IV):
+\begin{gather*}
+(i\gamma\cdot p+m)u^{(s)}(\vect p)=0,\qquad \bar u^{(s)}(\vect p)(i\gamma\cdot p+m)=0,\\
+(-i\gamma\cdot p+m)v^{(s)}(\vect p)=0,\qquad \bar v^{(s)}(\vect p)(-i\gamma\cdot p+m)=0,\\
+(p'-p)_\nu\bar u'\sigma_{\nu\mu}u = i(p'+p)_\mu\bar u'u + (m'+m)\bar u'\gamma_\mu u,\\
+(p'-p)_\mu\bar u'i\gamma_5\gamma_\mu u = (m'+m)\bar u'\gamma_5u,\\
+\sum_{s=1}^2u_\alpha^{(s)}(\vect p)\bar u_\beta^{(s)}(\vect p) = \left(\frac{-i\gamma\cdot p+m}{2m}\right)_{\alpha\beta},\\
+\sum_{s=1}^2v_\alpha^{(s)}(\vect p)\bar v_\beta^{(s)}(\vect p) = -\left(\frac{i\gamma\cdot p+m}{2m}\right)_{\alpha\beta}.
+\end{gather*}
+If $u^{(w)}(\vect p)$ and $v^{(w)}(\vect p)$ are free-particle spinors satisfying
+\[
+i\gamma_5\gamma\cdot w\,u^{(w)}(\vect p) = u^{(w)}(\vect p),\qquad i\gamma_5\gamma\cdot w\,v^{(w)}(\vect p) = v^{(w)}(\vect p),
+\]
+then
+\begin{gather*}
+u_\alpha^{(w)}(\vect p)\bar u_\beta^{(w)}(\vect p) = \left[\left(\frac{-i\gamma\cdot p+m}{2m}\right)\left(\frac{1+i\gamma_5\gamma\cdot w}{2}\right)\right]_{\alpha\beta},\\
+v_\alpha^{(w)}(\vect p)\bar v_\beta^{(w)}(\vect p) = \left[-\left(\frac{i\gamma\cdot p+m}{2m}\right)\left(\frac{1+i\gamma_5\gamma\cdot w}{2}\right)\right]_{\alpha\beta},
+\end{gather*}
+where
+\begin{gather*}
+w\cdot p=0,\qquad w^2=|\vect w|^2-w_0^2=1,\qquad [i\gamma_5\gamma\cdot w,i\gamma\cdot p]=0,\\
+w = \begin{cases}(\hat{\vect n},0) & \text{in the rest frame,}\\ (\hat{\vect n},0) & \text{for transverse polarization,}\\ \left(\dfrac{E\hat{\vect p}}{m},\dfrac{i|\vect p|}{m}\right) & \text{for longitudinal polarization.}\\ \left(\hat{\vect n}+\dfrac{\vect p(\vect p\cdot\hat{\vect n})}{m(E+m)},\dfrac{i\vect p\cdot\hat{\vect n}}{m}\right) & \text{in general.}\end{cases}
+\end{gather*}

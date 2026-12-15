@@ -1,0 +1,95 @@
+% Source PDF 159
+\origpage{305}%
+\chapter{Gamma Matrices}
+\label{app:B}
+
+\runin{I.} Our notation (also used by Pauli, K\"all\'en, Rose, Mandl, Akhietzer and Berestetzkii, etc.) is given below:
+\begin{gather*}
+\{\gamma_\mu,\gamma_\nu\} = 2\delta_{\mu\nu},\\
+\text{where}\quad \mu,\nu=1,2,\cdots4,\qquad \gamma_\mu^\dagger=\gamma_\mu;\\
+\gamma_5 = \gamma_1\gamma_2\gamma_3\gamma_4 = \frac{1}{4!}\epsilon_{\mu\nu\lambda\sigma}\gamma_\mu\gamma_\nu\gamma_\lambda\gamma_\sigma;\\
+\{\gamma_5,\gamma_\mu\} = 0,\\
+\text{where}\quad \mu=1,\cdots4,\qquad \gamma_5^\dagger=\gamma_5,\qquad \gamma_5^2=1;\\
+a\cdot b = \vect a\cdot\vect b + a_4b_4 = \vect a\cdot\vect b - a_0b_0,\qquad a_\mu=(\vect a,a_4)=(\vect a,ia_0);\\
+\gamma_k = -i\beta\alpha_k \overset{\textsc{dp}}{=} \begin{pmatrix}0 & -i\sigma_k\\ i\sigma_k & 0\end{pmatrix},\qquad k=1,2,3,\\
+\gamma_4 = \beta \overset{\textsc{dp}}{=} \begin{pmatrix}I & 0\\ 0 & -I\end{pmatrix},\\
+\gamma_5 \overset{\textsc{dp}}{=} -\begin{pmatrix}0 & I\\ I & 0\end{pmatrix},\\
+\sigma_{\mu\nu} = \frac{[\gamma_\mu,\gamma_\nu]}{2i} = -i\gamma_\mu\gamma_\nu\qquad(\mu\neq\nu),\\
+\sigma_{ij} = -\gamma_5\alpha_k = \Sigma_k \overset{\textsc{dp}}{=} \begin{pmatrix}\sigma_k & 0\\ 0 & \sigma_k\end{pmatrix}\qquad(ijk\text{ cyclic}),\\
+\sigma_{k4} = -\sigma_{4k} = -\gamma_5\sigma_{ij} = \alpha_k \overset{\textsc{dp}}{=} \begin{pmatrix}0 & \sigma_k\\ \sigma_k & 0\end{pmatrix}\qquad(ijk\text{ cyclic}),\\
+i\gamma_5\gamma_k \overset{\textsc{dp}}{=} \begin{pmatrix}\sigma_k & 0\\ 0 & -\sigma_k\end{pmatrix},\\
+i\gamma_5\gamma_4 \overset{\textsc{dp}}{=} i\begin{pmatrix}0 & I\\ -I & 0\end{pmatrix}.
+\end{gather*}
+For free-particle wave functions
+\[
+\left(\gamma_\mu\frac{\partial}{\partial x_\mu}+\frac{mc}{\hbar}\right)\psi = 0,\qquad (i\gamma\cdot p+mc)u^{(s)}(\vect p) = 0.
+\]
+% Source PDF 160
+\origpage{306}%
+
+\runin{II.} Notation used by Messiah, Bjorken and Drell, Schweber, etc.:
+\begin{gather*}
+\{\gamma^\mu,\gamma^\nu\} = 2g^{\mu\nu},\qquad \mu,\nu=0,1,2,3;\\
+g_{\mu\nu}=g^{\mu\nu},\qquad g_{00}=1,\qquad g_{kk}=-1,\qquad g_{\mu\nu}=0\ \text{if}\ \mu\neq\nu;\\
+\gamma^{0\dagger}=\gamma^0,\qquad \gamma^{k\dagger}=-\gamma^k;\\
+a\cdot b = a^\mu b_\mu = a_0b_0-\vect a\cdot\vect b,\qquad a^\mu=(a_0,\vect a),\\
+a_\mu = g_{\mu\nu}a^\nu = (a_0,-\vect a);\\
+\gamma^0 = \beta \overset{\textsc{dp}}{=} \begin{pmatrix}I & 0\\ 0 & -I\end{pmatrix},\qquad \gamma^k = \beta\alpha_k \overset{\textsc{dp}}{=} \begin{pmatrix}0 & \sigma_k\\ -\sigma_k & 0\end{pmatrix}.
+\end{gather*}
+For free-particle wave functions,
+\[
+\left(-i\gamma^\mu\frac{\partial}{\partial x^\mu}+\frac{mc}{\hbar}\right)\psi = 0,\qquad (\gamma\cdot p-mc)u^{(s)}(\vect p) = 0.
+\]
+
+\runin{III.} Useful relations (\emph{our notation only}):
+\begin{gather*}
+(\gamma\cdot a)(\gamma\cdot b) = 2a\cdot b - (\gamma\cdot b)(\gamma\cdot a),\\
+(\bfsym\gamma\cdot\vect a)(\bfsym\gamma\cdot\vect b) = (\bfsym\alpha\cdot\vect a)(\bfsym\alpha\cdot\vect b) = \vect a\cdot\vect b + i\bfsym\Sigma\cdot(\vect a\times\vect b),\\
+\gamma_4[(\gamma\cdot a)(\gamma\cdot b)\cdots(\gamma\cdot l)]^\dagger\gamma_4 = (-\gamma\cdot l)\cdots(-\gamma\cdot b)(-\gamma\cdot a),
+\end{gather*}
+if $a=(\vect a,ia_0)$ with $a_k$ and $a_0$ real, etc.;
+\[
+\left.\begin{aligned}
+\gamma_\mu\gamma_\mu &= 4\\
+\gamma_\mu(\gamma\cdot a)\gamma_\mu &= -2\gamma\cdot a\\
+\gamma_\mu(\gamma\cdot a)(\gamma\cdot b)\gamma_\mu &= 2(\gamma\cdot a)(\gamma\cdot b)+2(\gamma\cdot b)(\gamma\cdot a)\\
+&= 4a\cdot b\\
+\gamma_\mu(\gamma\cdot a)(\gamma\cdot b)(\gamma\cdot c)\gamma_\mu &= -2(\gamma\cdot c)(\gamma\cdot b)(\gamma\cdot a)
+\end{aligned}\right\}\ \mu\text{-indices summed;}
+\]
+\begin{align*}
+&\Tr(\underbrace{\gamma_\mu\gamma_\nu\cdots\gamma_\rho}_{\text{odd number}}) = 0,\\
+&\Tr(\gamma_5\underbrace{\gamma_\mu\cdots}_{\substack{\text{less than }4\gamma\text{ (for }4\gamma\text{ nonvanishing}\\\text{only if all four are different)}}}) = 0,\\
+&\Tr(\Gamma_A) = 0,\\
+&\text{where}\\
+&\Gamma_A = \gamma_\mu,\ \sigma_{\mu\nu},\ i\gamma_5\gamma_\mu,\ \gamma_5,\\
+&\Tr[(\gamma\cdot a)(\gamma\cdot b)] = 4a\cdot b,\\
+&\Tr[(\gamma\cdot a)(\gamma\cdot b)(\gamma\cdot c)(\gamma\cdot d)] = 4[(a\cdot b)(c\cdot d)-(a\cdot c)(b\cdot d)+(a\cdot d)(b\cdot c)].
+\end{align*}
+
+\runin{IV.} Free-particle wave functions in the Dirac-Pauli representation:
+\begin{enumerate}[label=\alph*)]
+\item For $E=\sqrt{|\vect p|^2c^2+m^2c^4}>0$,
+\[
+\psi^{(1,2)} = \sqrt{\frac{mc^2}{EV}}\,u^{(1,2)}(\vect p)\exp[i(\vect p\cdot\vect x/\hbar)-(iEt/\hbar)],
+\]
+\origpage{307}%
+where
+\[
+u^{(1)}(\vect p) = \sqrt{\frac{E+mc^2}{2mc^2}}\begin{pmatrix}1\\ 0\\ p_3c/(E+mc^2)\\ (p_1+ip_2)c/(E+mc^2)\end{pmatrix},\]\[
+u^{(2)}(\vect p) = \sqrt{\frac{E+mc^2}{2mc^2}}\begin{pmatrix}0\\ 1\\ (p_1-ip_2)c/(E+mc^2)\\ -p_3c/(E+mc^2)\end{pmatrix}.
+\]
+\item For $E=-\sqrt{|\vect p|^2c^2+m^2c^4}<0$,
+\[
+\psi^{(3,4)} = \sqrt{\frac{mc^2}{|E|V}}\,u^{(3,4)}(\vect p)\exp[i(\vect p\cdot\vect x/\hbar)+(i|E|t/\hbar)],
+\]
+where
+\[
+u^{(3)}(\vect p) = \sqrt{\frac{|E|+mc^2}{2mc^2}}\begin{pmatrix}-p_3c/(|E|+mc^2)\\ -(p_1+ip_2)c/(|E|+mc^2)\\ 1\\ 0\end{pmatrix},\]\[
+u^{(4)}(\vect p) = \sqrt{\frac{|E|+mc^2}{2mc^2}}\begin{pmatrix}-(p_1-ip_2)c/(|E|+mc^2)\\ p_3c/(|E|+mc^2)\\ 0\\ 1\end{pmatrix}.
+\]
+\item For ``positron spinors''
+\[
+v^{(1)}(\vect p) = -u^{(4)}(-\vect p),\qquad v^{(2)}(\vect p) = u^{(3)}(-\vect p).
+\]
+\end{enumerate}

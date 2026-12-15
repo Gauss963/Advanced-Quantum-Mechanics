@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.75,font=\small]
+\newcommand{\moller}[1]{%
+\begin{scope}[xshift=#1]
+\draw[BodyBlue,line width=.8pt] (0,0)--(0.7,1.8)--(0,3.6); \draw[BodyBlue,line width=.8pt] (2.6,0)--(1.9,1.8)--(2.6,3.6);
+\draw[photon] (0.7,1.8)--(1.9,1.8);
+\end{scope}}
+\moller{0cm}
+\node at (3.2,1.8) {$\longrightarrow$};
+\moller{3.8cm}
+\node at (7.0,2.1) {$+$};
+\begin{scope}[xshift=7.6cm]
+\draw[BodyBlue,line width=.8pt] (0,0)--(0.7,1.8)--(0,3.6); \draw[BodyBlue,line width=.8pt] (4.2,0)--(3.5,1.8)--(4.2,3.6);
+\draw[photon] (0.7,1.8)--(1.5,1.8); \draw[photon] (2.7,1.8)--(3.5,1.8);
+\draw[fermion] (1.5,1.8) .. controls (1.8,2.4) and (2.4,2.4) .. (2.7,1.8);
+\draw[fermion] (2.7,1.8) .. controls (2.4,1.2) and (1.8,1.2) .. (1.5,1.8);
+\end{scope}
+\end{tikzpicture}

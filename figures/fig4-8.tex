@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Latex,font=\small,
+  pol/.style={draw=Guide!70!black,line width=2.2pt,-{Latex[length=2.6mm,width=2.6mm]}},
+  mom/.style={draw=ForceRed,line width=1.6pt,-{Latex[length=2.6mm,width=2.4mm]}}]
+% oblique axes: x toward the viewer (down-left), y to the right, z up
+\foreach \sh/\lab in {0/a,6.2/b}{
+\begin{scope}[xshift=\sh cm]
+\draw[Guide] (0,0) -- (0,2.6) node[above,text=black] {$z$-axis};
+\draw[Guide,dashed] (0,0) -- (0,-1.6);
+\draw[Guide] (0,0) -- (-1.4,-1.4) node[below left,text=black] {$x$-axis};
+\draw[Guide,dashed] (0,0) -- (1.2,1.2);
+\draw[Guide] (0,0) -- (2.6,-.55) node[below right,text=black] {$y$-axis};
+\draw[Guide,dashed] (0,0) -- (-1.8,.38);
+\end{scope}}
+% (a) photon 1 moving along +z
+\draw[mom] (0,0) -- (0,1.5) node[right] {$\vect k$};
+\draw[pol] (0,0) -- (-.95,-.95) node[left=2pt] {$\bfsym\epsilon^{(1)}(\vect k)$};
+\draw[pol] (0,0) -- (1.6,-.34) node[below=3pt] {$\bfsym\epsilon^{(2)}(\vect k)$};
+\node at (.3,-2.1) {(a)};
+% (b) photon 2 moving along -z
+\begin{scope}[xshift=6.2cm]
+\draw[mom] (0,0) -- (0,-1.4) node[right] {$-\vect k$};
+\draw[pol] (0,0) -- (-.95,-.95) node[left=2pt] {$\bfsym\epsilon^{(1)}(-\vect k)$};
+\draw[pol] (0,0) -- (-1.5,.32) node[above=2pt] {$\bfsym\epsilon^{(2)}(-\vect k)$};
+\node at (.3,-2.1) {(b)};
+\end{scope}
+\end{tikzpicture}

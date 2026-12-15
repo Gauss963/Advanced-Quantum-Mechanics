@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Latex,font=\small,
+  contour/.style={color=BodyBlue,line width=.9pt,postaction={decorate},
+    decoration={markings,mark=at position .25 with {\arrow{Latex[length=2mm]}},mark=at position .75 with {\arrow{Latex[length=2mm]}}}}]
+% (a) t > t': close in the lower half plane
+\begin{scope}
+\draw[Guide] (-2.4,0) -- (2.4,0) node[right] {$\mathrm{Re}(p_0)$-axis};
+\draw[Guide] (0,-2.3) -- (0,2.0) node[above] {$\mathrm{Im}(p_0)$-axis};
+\draw[contour] (-1.9,0) -- (1.9,0) arc (0:-180:1.9);
+\node[ForceRed] at (-1.1,.18) {$\times$}; \node[ForceRed] at (1.1,-.18) {$\times$};
+\draw[->,Guide] (-2.0,.9) node[left,text=black] {$p_0 = -E + i\delta$} -| (-1.1,.35);
+\node[below right] at (.05,-.2) {$p_0 = E - i\delta$};
+\node at (0,-2.75) {(a) $t > t'$};
+\end{scope}
+% (b) t' > t: close in the upper half plane
+\begin{scope}[xshift=6.6cm]
+\draw[Guide] (-2.4,0) -- (2.4,0) node[right] {$\mathrm{Re}(p_0)$-axis};
+\draw[Guide] (0,-2.3) -- (0,2.3) node[above] {$\mathrm{Im}(p_0)$-axis};
+\draw[contour] (-1.9,0) -- (1.9,0) arc (0:180:1.9);
+\node[ForceRed] at (-1.1,.18) {$\times$}; \node[ForceRed] at (1.1,-.18) {$\times$};
+\draw[->,Guide] (-.7,1.25) node[left,text=black] {$p_0 = -E + i\delta$} -| (-1.1,.35);
+\node[below right] at (.05,-.2) {$p_0 = E - i\delta$};
+\node at (0,-2.75) {(b) $t' > t$};
+\end{scope}
+\end{tikzpicture}

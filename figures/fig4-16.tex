@@ -1,0 +1,23 @@
+\begin{tikzpicture}[font=\footnotesize,line cap=round]
+% (a) ordinary scattering, t > t'
+\begin{scope}
+\coordinate (v) at (.9,0);
+\draw[fermion] (0,-1.6) -- (v);
+\draw[fermion] (v) -- (0,1.6) node[right=2pt] {$x = (\vect x, it)$};
+\fill (v) circle (1.3pt);
+\node[left] at (.75,0) {$-e\gamma_\mu A_\mu^{(e)}$};
+\node[right] at (v) {$x' = (\vect x', it')$};
+\node at (.6,-2.1) {(a)};
+\end{scope}
+% (b) pair annihilation, t < t'
+\begin{scope}[xshift=4.4cm]
+\coordinate (v) at (.8,.9);
+\draw[fermion] (0,-1.6) -- (v);
+\draw[fermion] (v) -- (1.6,-.7);
+\fill (v) circle (1.3pt);
+\node[above] at (.6,1.0) {$-e\gamma_\mu A_\mu^{(e)}$};
+\node[right] at (.95,.85) {$x' = (\vect x', it')$};
+\node[right] at (1.6,-.7) {$x = (\vect x, it)$};
+\node at (.6,-2.1) {(b)};
+\end{scope}
+\end{tikzpicture}

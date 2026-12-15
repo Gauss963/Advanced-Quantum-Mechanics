@@ -1,0 +1,20 @@
+\begin{tikzpicture}[font=\footnotesize,line cap=round,cross/.style={font=\footnotesize,inner sep=0pt}]
+% (a)
+\begin{scope}
+\coordinate (a) at (0,0); \coordinate (b) at (2.0,0);
+\draw[fermion] (-.8,1.5) node[above right] {$p_+, s_+$} -- (a);
+\draw[fermion] (a) -- node[below] {$-p_+ + k$} (b);
+\draw[fermion] (b) -- (2.8,1.5) node[above right] {$p_-, s_-$};
+\draw[photon] (-.4,-1.5) node[below right] {$k, \epsilon^{(\alpha)}$} -- (a);
+\fill (a) circle (1.2pt) (b) circle (1.2pt); \node[cross] at (2.25,-.1) {$\times$};
+\end{scope}
+% (b)
+\begin{scope}[xshift=4.8cm]
+\coordinate (a) at (0,0); \coordinate (b) at (2.0,0);
+\draw[fermion] (-.8,1.5) node[above right] {$p_+, s_+$} -- (a);
+\draw[fermion] (a) -- node[below] {$p_- - k$} (b);
+\draw[fermion] (b) -- (2.8,1.5) node[above right] {$p_-, s_-$};
+\draw[photon] (1.6,-1.5) node[below right] {$k, \epsilon^{(\alpha)}$} -- (b);
+\fill (a) circle (1.2pt) (b) circle (1.2pt); \node[cross] at (-.25,-.1) {$\times$};
+\end{scope}
+\end{tikzpicture}

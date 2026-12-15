@@ -1,0 +1,44 @@
+\begin{tikzpicture}[font=\footnotesize,line cap=round]
+% (a) t1 > t2: virtual electron propagates from x2 to x1
+\begin{scope}
+\coordinate (x2) at (0,0); \coordinate (x1) at (4.4,.6);
+\draw[fermion] (-1.2,-1.9) -- node[left,pos=.55] {$e^-$} (x2);
+\draw[fermion] (x2) -- node[below,pos=.5] {Virtual $e^-$} (x1);
+\draw[fermion] (x1) -- node[right,pos=.45] {$e^+$} (5.7,-1.4);
+\draw[photon] (x2) -- (-1.7,2.6);
+\draw[photon] (x1) -- (5.6,3.2);
+\fill (x2) circle (1.4pt) (x1) circle (1.4pt);
+\node[below right] at (x2) {$x_2$}; \node[below left] at (x1) {$x_1$};
+\node[left] at (-.05,.05) {$-e(\gamma_\nu)_{\gamma\delta}$};
+\node[right] at (4.5,.7) {$-e(\gamma_\mu)_{\alpha\beta}$};
+\node[above] at (2.3,.75) {$\langle0|\psi_\beta^{(+)}(x_1)\bar\psi_\gamma^{(-)}(x_2)|0\rangle$};
+\node[below] at (-1.4,-1.95) {$\psi_\delta^{(+)}(x_2)\to\sqrt{\dfrac{m}{E_-V}}u_\delta e^{ip_-\cdot x_2}$};
+\node[below] at (5.9,-1.45) {$\bar\psi_\alpha^{(+)}(x_1)\to\sqrt{\dfrac{m}{E_+V}}\bar v_\alpha e^{ip_+\cdot x_1}$};
+\node[above] at (-1.7,2.6) {$\dfrac{1}{\sqrt{2\omega_2V}}\epsilon_\nu^{(\alpha_2)}e^{-ik_2\cdot x_2}$};
+\node[right] at (-1.0,1.55) {$\left(\text{or }\dfrac{1}{\sqrt{2\omega_1V}}\epsilon_\nu^{(\alpha_1)}e^{-ik_1\cdot x_2}\right)$};
+\node[above] at (5.6,3.2) {$\dfrac{1}{\sqrt{2\omega_1V}}\epsilon_\mu^{(\alpha_1)}e^{-ik_1\cdot x_1}$};
+\node[right] at (5.4,2.2) {$\left(\text{or }\dfrac{1}{\sqrt{2\omega_2V}}\epsilon_\mu^{(\alpha_2)}e^{-ik_2\cdot x_1}\right)$};
+\node at (2.2,-3.1) {(a) $t_1 > t_2$};
+\end{scope}
+% (b) t2 > t1: virtual positron propagates from x1 to x2
+\begin{scope}[yshift=-8.2cm]
+\coordinate (x2) at (0,.6); \coordinate (x1) at (4.4,0);
+\draw[fermion] (-1.2,-1.4) -- node[left,pos=.55] {$e^-$} (x2);
+\draw[fermion] (x2) -- node[below,pos=.5] {Virtual $e^+$} (x1);
+\draw[fermion] (x1) -- node[right,pos=.45] {$e^+$} (5.7,-1.9);
+\draw[photon] (x2) -- (-1.6,3.2);
+\draw[photon] (x1) -- (5.6,2.6);
+\fill (x2) circle (1.4pt) (x1) circle (1.4pt);
+\node[below right] at (x2) {$x_2$}; \node[below left] at (x1) {$x_1$};
+\node[left] at (-.05,.65) {$-e(\gamma_\nu)_{\gamma\delta}$};
+\node[right] at (4.5,.1) {$-e(\gamma_\mu)_{\alpha\beta}$};
+\node[above] at (2.2,.75) {$-\langle0|\bar\psi_\gamma^{(+)}(x_2)\psi_\beta^{(-)}(x_1)|0\rangle$};
+\node[below] at (-1.4,-1.45) {$\psi_\delta^{(+)}(x_2)\to\sqrt{\dfrac{m}{E_-V}}u_\delta e^{ip_-\cdot x_2}$};
+\node[below] at (5.9,-1.95) {$\bar\psi_\alpha^{(+)}(x_1)\to\sqrt{\dfrac{m}{E_+V}}\bar v_\alpha e^{ip_+\cdot x_1}$};
+\node[above] at (-1.6,3.2) {$\dfrac{1}{\sqrt{2\omega_2V}}\epsilon_\nu^{(\alpha_2)}e^{-ik_2\cdot x_2}$};
+\node[right] at (-.9,2.15) {$\left(\text{or }\dfrac{1}{\sqrt{2\omega_1V}}\epsilon_\nu^{(\alpha_1)}e^{-ik_1\cdot x_2}\right)$};
+\node[above] at (5.6,2.6) {$\dfrac{1}{\sqrt{2\omega_1V}}\epsilon_\mu^{(\alpha_1)}e^{-ik_1\cdot x_1}$};
+\node[right] at (5.35,1.6) {$\left(\text{or }\dfrac{1}{\sqrt{2\omega_2V}}\epsilon_\mu^{(\alpha_2)}e^{-ik_2\cdot x_1}\right)$};
+\node at (2.2,-3.1) {(b) $t_2 > t_1$};
+\end{scope}
+\end{tikzpicture}

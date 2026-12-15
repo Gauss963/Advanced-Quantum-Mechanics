@@ -1,0 +1,20 @@
+\begin{tikzpicture}[line cap=round]
+% (a) three photons emitted from three vertices on the fermion line
+\begin{scope}
+\coordinate (a) at (0,0); \coordinate (b) at (1.2,0); \coordinate (c) at (2.4,0);
+\draw[fermion] (-.8,-1.4) -- (a);
+\draw[BodyBlue,line width=.95pt] (a) -- (c);
+\draw[fermion] (c) -- (3.2,-1.4);
+\draw[photon] (a) -- (-.8,1.5); \draw[photon] (b) -- (1.2,1.6); \draw[photon] (c) -- (3.2,1.5);
+\fill (a) circle (1.2pt) (b) circle (1.2pt) (c) circle (1.2pt);
+\end{scope}
+% (b) a crossed configuration
+\begin{scope}[xshift=5.2cm]
+\coordinate (a) at (0,0); \coordinate (b) at (1.2,0); \coordinate (c) at (2.4,0);
+\draw[fermion] (-.8,-1.4) -- (a);
+\draw[BodyBlue,line width=.95pt] (a) -- (c);
+\draw[fermion] (c) -- (3.2,-1.4);
+\draw[photon] (a) -- (-.8,1.5); \draw[photon] (b) -- (2.5,1.6); \draw[photon] (c) -- (1.6,1.6);
+\fill (a) circle (1.2pt) (b) circle (1.2pt) (c) circle (1.2pt);
+\end{scope}
+\end{tikzpicture}

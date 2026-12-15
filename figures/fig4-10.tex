@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\fill (0,0) circle (1.6pt);
+\draw[load arrow] (-.15,0) -- node[above] {$\gamma$} (-2.6,0);
+\draw[load arrow] (.15,0) -- node[above] {$\gamma$} (2.6,0);
+\draw[section hatch] (-3.15,-.45) rectangle (-2.65,.45);
+\draw[section hatch] (2.65,-.45) rectangle (3.15,.45);
+\node[below] at (-2.9,-.5) {Scatterer}; \node[below] at (2.9,-.5) {Scatterer};
+\draw[BodyBlue,line width=.9pt,->] (-3.0,.5) -- (-4.2,1.7);
+\draw[BodyBlue,line width=.9pt,->] (3.0,.5) -- (4.2,1.7);
+\draw[angle arc,->] (5.0,-.45) arc (-90:200:.42 and .55);
+\node[right] at (5.45,0) {$90^\circ$ rotation};
+\end{tikzpicture}
